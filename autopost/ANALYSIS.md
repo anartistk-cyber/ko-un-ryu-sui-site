@@ -214,3 +214,21 @@
 - 検証: sitemap 43URL／vite build／prerender／publish-gate すべて終了コード0。
 - 数字（Search Console・GA4）は未取得。
 - 次回: 日曜は地域・暮らし＋週次レビュー（既存記事の改善1〜2件）。
+
+## 実行ログ 2026-11-29（日・自動実行）
+- 曜日／テーマ：日＝地域・暮らし／実家から通う？一人暮らし？交通費と家賃補助の考え方（今週の軸「年末に向けて」の最終日。暮らし目線で切り口を新しくした）。
+- 準備: origin/main に揃えて作業（add_repo/register_repo_rootのツールは無く、スコープ済みのためそのまま）。`npm ci` を実施。
+- 調査: WebSearchはこの回は未実施（無人実行・既存の調査結果を踏襲）。izumiotsu-kurashi-hataraku-minikata（駅近・休み・住まい）・tsukin-kishiwada-izumi-sakai（通勤）と重複しないよう、暮らし方別（実家通勤／一人暮らし）に絞った。他2サイトの直近タイトルとの被りなし。
+- 記事追加: kurashikata-kotsuhi-yachin-hojo-minikata ／ 狙い: 美容師 家賃補助 交通費 泉大津 新卒 一人暮らし ／ 事実はFACTS.mdのみ（新卒28万の内訳・交通費または家賃補助1万円一律・要相談・どちらか一方、パート/学生バイトの交通費は別、駅からの距離、早番遅番、月火定休）。家賃補助の手続き・物件・通勤時間は未確認のため書かず「見学・相談時にご案内」とした。
+- タグ: 行雲流水／美容師求人／泉大津／泉州／家賃補助／交通費／新卒（7個）。
+- 画像・動画: バナー（make-banner）＋本文写真1枚（FLOWCLOUD外観）＋動画1本（FLOWCLOUD外観・glow受付・夜の外観の写真から約15秒・279KB・AI生成なし）。
+- カバー済みテーマに追加: kurashikata-kotsuhi-yachin-hojo-minikata（地域・暮らし／交通費と家賃補助の暮らし方別）
+- 週次レビュー（既存記事の改善）: ①izumiotsu-kurashi-hataraku-minikata ②tsukin-kishiwada-izumi-sakai のctasに新記事を追加（内部リンク）。FACTSとの照合：月20時間／90名／19:00最終受付などの古い表記は全記事で該当なし（「年中無休」は注意喚起の文脈のみ）。dateは変更なし。
+- Instagram投稿・下書きは作らない（11/22指示）。
+- 検証: sitemap 44URL／vite build／prerender／publish-gate すべて終了コード0。
+- 数字（Search Console・GA4）は未取得（クラウドのみの実行）。推測しない。
+
+### 今週の振り返り（11/23〜11/29）
+- 追加記事: kengaku-hikaku-memo-minikata（月）／fuyu-cut-wig-renshu-minikata（火）／nenmatsu-hataraku-kakunin-minikata（木）／cast-taiken-1jikan-minikata（土）／kurashikata-kotsuhi-yachin-hojo-minikata（日）の計5本。曜日テーマ・タグ・画像1＋動画1を毎回付けた。
+- 検索・閲覧の数字は未取得。次の週（11/30〜）の軸は「冬のうるおい・乾燥」（採用は冬のサロンの仕事：技術・シャンプー等、FACTSの範囲）。
+- 来週の改善案: ①和泉・堺・高石の地域別（通勤時間は未確認のため暮らし・休み目線で） ②FAQに交通費・家賃補助の記事リンク ③Chrome接続時にSC・GA4を曜日テーマ別に集計。
