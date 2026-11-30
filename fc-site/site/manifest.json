@@ -18,7 +18,7 @@
   },
   {
    "path": "company/index.html",
-   "sha256": "bdfc7340f35cf6ec76d4f70e1023112cc4dab38e93cbd56819a5c13f1a1e86d2"
+   "sha256": "b4b878ae2572da47957234e8974d5d99b6182a9af34bdf5ef2282697c1a48ca8"
   },
   {
    "path": "cota-products/index.html",
@@ -63,6 +63,10 @@
   {
    "path": "fc/img/card-headspa-erabikata-40-50.jpg",
    "sha256": "a857d0fe59bf59dcb5da0e3a3c6f9cc0844e3495d5a3e06dd735cdeb4dd79b12"
+  },
+  {
+   "path": "fc/img/card-hirogari-matomaranai-40-50.jpg",
+   "sha256": "1d1b56562f3756d680f06201a07a83181c61f0364a5f4917d208808ad6705f31"
   },
   {
    "path": "fc/img/card-tsuya-40-50.jpg",
@@ -274,7 +278,7 @@
   },
   {
    "path": "hair-care-40-50/index.html",
-   "sha256": "d3760223f9cb16a13103d4612fdafda9b7a38835cd9254fcd8587ef6382acb3b"
+   "sha256": "9a2aacdf560ebcc0b73b944c87ef3bee51db2496d8801ea4bdf3b627329b3f5a"
   },
   {
    "path": "hair-donation/index.html",
@@ -282,23 +286,23 @@
   },
   {
    "path": "hair-quality/index.html",
-   "sha256": "0277ffeea85a70eaf5c2c8db461c95481ee2dce7cceba75af1b1bed1a4eb6f92"
+   "sha256": "dc0a9c8bbfc7b75d72dde559313dafd3e78b6394062d549f1b58a98c7bd5c44e"
   },
   {
    "path": "headspa/index.html",
-   "sha256": "516bddb34a5898edef06d85a41eaabfbdacba330d3bbd22d655233cf61ca5c78"
+   "sha256": "f5d809b058603666e5537932a749eb13cec4ff085544c6cb826b6a5a6b1a7cbb"
   },
   {
    "path": "index.html",
-   "sha256": "d785cbf2acedfd7deb305b90d82801b9ae72a5e994bec10745e7de3e82eaf1d1"
+   "sha256": "7dad1e3a3d27c272ab4f41b3d2f59c6c09e6d392738bfab85b7527d47061bfd5"
   },
   {
    "path": "llms-full.txt",
-   "sha256": "f8623e6c8bbd353e6630fe58231b3b4b3eaa035fc19899cb20c56df6bc1d14fa"
+   "sha256": "8716a1bde0fe7ebcf62bf743ed6094cad4aaf6cc1a9d6278c24f48d31e940684"
   },
   {
    "path": "llms.txt",
-   "sha256": "fa117c0db3340f59e3244aa3cf15fa904cbe4d678a58f51b93f2b83fc0334998"
+   "sha256": "58d802cbc3391b16b2dc158268275d4b8569361c2c22bcff052f1dda9eb43c3e"
   },
   {
    "path": "men/index.html",
@@ -330,31 +334,35 @@
   },
   {
    "path": "salon-blog/color-taishoku-40-50/index.html",
-   "sha256": "95dfe1ce30cdb94eccb15609581dab2c68894d805cd2c56e6172434b14858d1e"
+   "sha256": "b1e0355393d7451acbf821f0cc1626bc86aa2067f626ccaddf85d4d462936706"
   },
   {
    "path": "salon-blog/cut-erabikata-izumiotsu-40-50/index.html",
-   "sha256": "6566cf31b166ec7b6e872308af4e56c794a6e99fbf1a61717297dc1e569f0a68"
+   "sha256": "8013ebc733cd8ddb19f4fdfbabd2fbd47c018d74adf496c63238512b86f9b6d1"
+  },
+  {
+   "path": "salon-blog/fuyu-hirogari-matomaranai-40-50/index.html",
+   "sha256": "fc889810e505212d5d83409e32f9994a00facb7cd21e1ef420c96f18b62e6440"
   },
   {
    "path": "salon-blog/fuyu-kansou-pasatsuki-40-50/index.html",
-   "sha256": "355e882517b0800080a09f274306c2208d930cfa30d65779ec9f7bebfbd875d7"
+   "sha256": "701a14dacce740d3f9ac3c3abcaaa9b0dcc101a5df1ce7e4868b1cfd7ca95332"
   },
   {
    "path": "salon-blog/hairset-soudan-nenmatsu-40-50/index.html",
-   "sha256": "6aa9d98863ab1e5213c16fe18f466595db6c310a877e8aa1eacc3ac7b604426f"
+   "sha256": "901aa8634eabe705b4fe4221a9f32472e017f41afb283f938240a91d139b5ef7"
   },
   {
    "path": "salon-blog/hari-koshi-hosoi-ke-40-50/index.html",
-   "sha256": "e3acc95ecc70385a83d2b7d6d5b31744a2670f8df2b772f8e83ca93a36c5146a"
+   "sha256": "0832bded24f192bb7d4148e97b535cc1009e7f9fefed2baf4af99f5f2d17edb6"
   },
   {
    "path": "salon-blog/headspa-erabikata-40-50/index.html",
-   "sha256": "246ab2c7ca55f066034de78692722a65835c6b96c912c6e8835d0cd334da68e6"
+   "sha256": "0e21c845a41384516b12c54238da5fb92f3be5d7903b882be2ddbc02ca7075f2"
   },
   {
    "path": "salon-blog/headspa-shampoo-kukan/index.html",
-   "sha256": "3a8bb23a22abc42711cfed5914bfc3edaf4a6d111d1c517e01caeb517f9eba52"
+   "sha256": "164cdb7c7afabb0bb269fba1b85020c6855c1e3286e410d1bda7e84e3476ff4c"
   },
   {
    "path": "salon-blog/home-hair-care-cota-store/index.html",
@@ -362,15 +370,15 @@
   },
   {
    "path": "salon-blog/index.html",
-   "sha256": "5a4075f87bdbff925813fcbadbd4a86786128e7cccf78e9d2684cef114f52bba"
+   "sha256": "3d1b25d0030d2d92f13fa9b39bbd3b26ae3be79168ac455739593719864031a6"
   },
   {
    "path": "salon-blog/kuse-uneri-straight-40-50/index.html",
-   "sha256": "ae728fa1c3bc4b1705c75bf8f69add91ef37aba7ab12c9cbcdd34c2176ed5a82"
+   "sha256": "ad8958ba967888a38c3a44f551b938715268412d94ab588a7c231f55eddd0aa7"
   },
   {
    "path": "salon-blog/kyugyobi-2026-11-12/index.html",
-   "sha256": "4d4ba226a6447e4c7d865bbfc80cd022c215a28d1cc9642fce4435f948eaf7e8"
+   "sha256": "5891577967238cfcb62a32e82e048fd89699dc8f76ed345118c1f41229b33496"
   },
   {
    "path": "salon-blog/nenmatsu-hair-plan-40-50/index.html",
@@ -378,7 +386,7 @@
   },
   {
    "path": "salon-blog/nenmatsu-nenshi-2026-2027/index.html",
-   "sha256": "588fb890e26f4524a990871d411ee3210fb6218a53c32bb1eda7383105d2eb06"
+   "sha256": "8e16068ed6c3c3b857b1ee935ada0fe22ec0d043853b5f1b3da486924ffbbdfd"
   },
   {
    "path": "salon-blog/serum-color-40-50/index.html",
@@ -390,23 +398,23 @@
   },
   {
    "path": "salon-blog/tenpan-campaign-2026-12/index.html",
-   "sha256": "951c16e07edbe267f97ed1439fdbc4b9e17ed5c68533a867bed2f28f25978762"
+   "sha256": "1d2f14e7f953c554a05701098623e0034dfa874f7837b2c214aa661522559463"
   },
   {
    "path": "salon-blog/toppe-peta-volume-40-50/index.html",
-   "sha256": "b7f81ffea84256d47c953ca4a8efd1d67f66f48fe0e20092577b81e9da7ca141"
+   "sha256": "183b88d796718b045809ee114b7d1a43f8fd17617585a02750c35febe081ce1e"
   },
   {
    "path": "salon-blog/tsuya-nakunatta-40-50/index.html",
-   "sha256": "b82be50c3473fbcffbd70c4bedb7bd21e01be6e1d5610fa4e61b70fdb56bc664"
+   "sha256": "72d6aa633a4a6d01f6957412ae1cb35bce0263b9d071967eb74c310d23bdad7b"
   },
   {
    "path": "salon-blog/yoyaku-junbi-40-50/index.html",
-   "sha256": "465c1a886d67cc5417abea7e3419333c01c4ac85e396444264d61bed766c256d"
+   "sha256": "e3f03dd5f4e68610f9089604b1cb5016f62f55f691ceb408e8d1f0751cd4b1cc"
   },
   {
    "path": "sitemap-fc.xml",
-   "sha256": "32e7231dabfac955bc8f34303cc942e6bcc3b631bd71e886cb378fa414b3b0f9"
+   "sha256": "303f4add0cbbe0196bd0734958ff9ddf28c436c1e6eceac6439825a8c49f1268"
   },
   {
    "path": "straight/index.html",
