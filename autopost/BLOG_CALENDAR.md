@@ -35,6 +35,7 @@
 | 2026-11-28 | 土 | 採用 | 体験・見学（キャスト体験は1時間から・朝礼と準備） | cast-taiken-1jikan-minikata | 美容学生 サロン見学 キャスト体験 | #行雲流水 #サロン見学 #美容師体験 #キャスト体験 | taiken-guide・lesson-taiken-yoru-minikata・hayaban-osoban |
 | 2026-11-28 | 土 | glow | スタイル・おでかけ（ライブ・推し活・遠出の前の髪の相談） | odekake-live-oshikatsu-hair-young | 泉大津 ヘアセット 10代 20代 / ライブ 髪 美容室 | #ヘアスタイル #ヘアアレンジ #glow泉大津 #泉大津美容室 | 内部リンク：maegami-cut-soudan-young・hair-set-seijinshiki-glow・color-first-counseling-glow・short-layer-asa-raku・menu。Instagram(@glow_.osaka)を本文で案内 |
 | 2026-11-29 | 日 | 採用 | 地域・暮らし（実家から通う？一人暮らし？交通費と家賃補助の考え方） | kurashikata-kotsuhi-yachin-hojo-minikata | 美容師 家賃補助 交通費 泉大津 新卒 | #行雲流水 #泉大津 #泉州 #家賃補助 #交通費 | izumiotsu-kurashi-hataraku-minikata・tsukin-kishiwada-izumi-sakai・hogosha-biyoushi-shuushoku-shinpai |
+| 2026-11-30 | 月 | 採用 | 就職活動の見方（美容学生の就活の流れと時期・見学→面接→採用） | shuukatsu-nagare-jiki-minikata | 美容学生 就職活動 いつから 流れ サロン見学 | #行雲流水 #美容学生 #就活 #就職活動の流れ #サロン見学 | kengaku-hikaku-memo-minikata／gakusei-kengaku-kakunin／taiken-guide |
 
 ## 要確認（食い違い・未確認の事実）
 （なし）
