@@ -194,7 +194,7 @@ const companyRows = [
 
 
 const experienceCards = [
-  ["01", "キャスト体験", "8:30〜17:30の間で、1時間からOK。実際の現場で、働く雰囲気を体感できます。"],
+  ["01", "キャスト体験", "8:30〜17:30の間で、5時間。実際の現場で、働く雰囲気を体感できます。※謝礼として5,000円をお渡しします。", "謝礼 5,000円"],
   ["02", "レッスン体験", "19:20〜20:20。第2土曜：コミュニケーションレッスン／第3土曜：ケアレッスン／第4日曜：合同レッスン。"],
   ["03", "ゲスト体験", "お客様としてサロンを体験。ヘッドスパ＋ブロー 7,700円、カラー＋ブロー 7,700円〜。"],
 ];
@@ -453,16 +453,29 @@ export default function Home() {
         </section>
 
         <section className="experience-section section" id="experience" aria-labelledby="experience-title">
-          <div className="section-heading split-heading">
-            <div>
-              <Eyebrow>EXPERIENCE</Eyebrow>
-              <h2 id="experience-title">選べる体験会。<br />まずは1時間から。</h2>
-            </div>
+          <div className="exp-hero">
+            <Eyebrow>CAST EXPERIENCE ♡ 選べる体験会</Eyebrow>
+            <h2 id="experience-title" className="exp-title">
+              <span><mark>技術ではなく人</mark>、</span>
+              <span>圧倒的に<em>あなたに寄り添い</em>、</span>
+              <span><em>人間力</em>で選ばれる美容師に<i aria-hidden="true">♪</i></span>
+            </h2>
+            <ol className="exp-steps" aria-label="初任給から、お給料34万円〜までの道すじ">
+              <li><small>入社・初任給</small><b>27万円〜<sup>※</sup></b></li>
+              <li><small>1年で</small><b>デビューを目指す<br />カリキュラム</b></li>
+              <li><small>3年で</small><b>100万スタイリスト<br />システム</b></li>
+              <li><small>お給料</small><b>34万円〜<i aria-hidden="true">♪</i></b></li>
+            </ol>
+            <p className="exp-note">※ 初任給27万円〜は、固定残業代3万円（15時間分、超過分は別途支給）を含む月給です。別途、交通費または家賃補助（一律1万円・要相談）があります。1年でのデビューは目標で、全員の保証ではありません。お給料は固定残業代を含む目安で、昇格は指名技術売上などに応じます。</p>
+          </div>
+          <div className="exp-lead">
+            <h3>キャスト体験・レッスン体験・ゲスト体験、<br className="sp-only" />選べます。</h3>
             <p>体験会は随時（1〜6時間）。公式LINEからご希望の体験と日時をお送りください。その他の日程はご相談ください。</p>
           </div>
           <div className="merit-grid">
-            {experienceCards.map(([num, title, text]) => (
+            {experienceCards.map(([num, title, text, badge]) => (
               <article className="merit-card" key={num}>
+                {badge && <span className="exp-badge">{badge}</span>}
                 <span className="card-number">{num}</span>
                 <h3>{title}</h3>
                 <p>{text}</p>
