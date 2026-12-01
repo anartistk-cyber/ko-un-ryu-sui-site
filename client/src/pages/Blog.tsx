@@ -15,7 +15,7 @@ const fmt = (d: string) => d.replace(/-/g, ".");
 
 export function BlogIndex() {
   return (
-    <SubPage title="教育・働き方・見学の記事｜行雲流水 採用情報" description="教育、シフト、給与、学生アルバイト、体験の流れ。応募前に知っておきたいことをテーマ別にまとめています。" path="/blog/">
+    <SubPage title="教育・働き方・見学の記事｜行雲流水 採用情報" description="行雲流水（FLOWCLOUD・glow）の採用ブログ。教育・レッスン、早番・遅番のシフト、給与の内訳、学生アルバイト、見学・体験の流れまで、応募前に知っておきたいことをテーマ別にまとめています。" path="/blog/">
       <main className="job-detail-main">
         <section className="job-detail-hero">
           <p>STAFF BLOG</p>
