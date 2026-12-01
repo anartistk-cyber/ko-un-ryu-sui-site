@@ -6,31 +6,31 @@
   },
   {
    "path": "area/index.html",
-   "sha256": "2789540dfe44d4c1551b38d8d890ab4deb3902e43a171ad672a3f7de072cc9e5"
+   "sha256": "cfc3cd6c44c78003a5e6e512cbaf0d1be42547efb56a4c3d30b87efdc136d3cb"
   },
   {
    "path": "cast/index.html",
-   "sha256": "37adb16cbfa6a6c5129fe73a29fb804757e2771b9640e200ae62e106ce1efd77"
+   "sha256": "bdac75b0cf9d792481714696c9748af8af7ea66836b0df12637bfa7b99a1b39a"
   },
   {
    "path": "color/index.html",
-   "sha256": "4fc247dfbb74a3a2aa75b07c02cf591f096d7988cd418b72f8b756c9c65c3ad8"
+   "sha256": "884890c63806cfb11810cd0235c96cd08065817fdafb58526363b2e020d16740"
   },
   {
    "path": "cota-products/index.html",
-   "sha256": "c751be349fcfeb5bd70f671faad6dc0f7ddfe48a43731b98e36d30d68b486e5f"
+   "sha256": "ad4b09580f1080bf02527bd99cc958730bae67410987aea2d45c3e96dae4b406"
   },
   {
    "path": "coupon/index.html",
-   "sha256": "571f8b2c6d2b0210b08e41f9f099a38825b1ff874f12add5c02d9f5c9a4ce4d5"
+   "sha256": "3a88c8ee4e0714b8b61d4c2ea8040cacf0efd27247464c8a014c32ee64e1e332"
   },
   {
    "path": "cut/index.html",
-   "sha256": "8269f0e2530ea9c013480f48ca46d052a9140e7929c07167c145e6d8428f43e2"
+   "sha256": "16fa84c06c8ad91592d164896bf0937ad376a9e6812f7d1d2a17bda593d313b2"
   },
   {
    "path": "faq/index.html",
-   "sha256": "f89bb2b0d2d5e5cee18dc236cc0465c57bb2bb9f238b07ceaccbd937437e53d0"
+   "sha256": "ffc0da8795107e74f522648674cf678f85ac068e1282184daef1144e9eec2b31"
   },
   {
    "path": "favicon.ico",
@@ -38,7 +38,7 @@
   },
   {
    "path": "first/index.html",
-   "sha256": "978cc3e0d5c0db0def488a0d7343a903f428179b2dc6e47f8144b8fffccf2a98"
+   "sha256": "9428d7673e8d1e3576b3898b34be8752a4062dac3814a5fa1cb319bed1523c96"
   },
   {
    "path": "gl/apple-touch-icon.png",
@@ -67,6 +67,10 @@
   {
    "path": "gl/img/card-fuyu-odekake-style-young.jpg",
    "sha256": "83316da988d268e5144361e0b07784abcc9ca2565618a924689ed073d72616a4"
+  },
+  {
+   "path": "gl/img/card-hair-iron-kizu-asa-young.jpg",
+   "sha256": "7b84a38af2e7b3e4f87e2d9bf02d551ca8b3f33f1e7c941a06a079ebb5cbc3ad"
   },
   {
    "path": "gl/img/card-maegami-cut-soudan-young.jpg",
@@ -322,127 +326,131 @@
   },
   {
    "path": "hair-donation/index.html",
-   "sha256": "31d1eb342b881f417c1f2de07a58eecd7f30d03a1953ae56ada86c4e5334dfa3"
+   "sha256": "f3cd97dc1d303506b3c311aec2f7528f516309e76200c82ce5fd37370f9cef7a"
   },
   {
    "path": "hair-quality/index.html",
-   "sha256": "ec0856fd15c6b9e6766bd355d4eb91f54fbdc37d5c19bfa44ffea0fedc4fb882"
+   "sha256": "aecedee84af374b3573a330f11c015dff5661b69e5cf338e0ad7ba0064e2bb48"
   },
   {
    "path": "headspa/index.html",
-   "sha256": "e6f554c3671e9a3da12343987a57bf775a951be198f4da22699fa683a7932159"
+   "sha256": "0ed5b5a36bc1b678a493b4be6515778647eb7621d2ed275bc7bdd8195f93f246"
   },
   {
    "path": "index.html",
-   "sha256": "57c42436d7a0303e3cbf68f3a69e0a5971bdf53da2e74e6fddfe88638544897c"
+   "sha256": "0e7150d4a9456318e9096f5af4560a11d56cb659e19ea30d2c11d2a351eeeec7"
   },
   {
    "path": "journal/access-parking/index.html",
-   "sha256": "d8e843d611e131a6c99b1245f1443e29ac1f37bd90221f65e47d699a7c616dfc"
+   "sha256": "a445cecde25d96a9a05559c6bc4a3943ff4b651cb7dd05ae55cdbb33ec0d335d"
   },
   {
    "path": "journal/bleach-shukumou-kyosei-soudan-young/index.html",
-   "sha256": "51512586d64f4e74ed5e1e758dd683f876d3025e6b77935650512b31479da144"
+   "sha256": "58b1b5d23c20fc3c0179bad0a6e60a5516eb3aff04f27e7cb2668d645dbbf68a"
   },
   {
    "path": "journal/color-first-counseling-glow/index.html",
-   "sha256": "8b10c5f7a14fdbef49bbc48384f476e06868f23e929bfeca28d352ef38c46823"
+   "sha256": "f05bfdab1911b09847cfb374c3185b778fb777c5fdc89eeef237c9fd7fab9d22"
   },
   {
    "path": "journal/first-perm-counseling-glow/index.html",
-   "sha256": "a318887bf1df0e79cb29b5a8abfd31307b0f51c345915e74168db99f45b87684"
+   "sha256": "414e551202b070377fb4d6afdc0808998dca594df6f50581e2660f54f06ce1a5"
   },
   {
    "path": "journal/first-salon-counseling/index.html",
-   "sha256": "c1496ac3f6adbeb2df66275fbebaf32644587600cae30d935d4c5b8450036c1d"
+   "sha256": "9d96275dcb29c652f6bb3a36de811d97d93efb70be5ecc5181bed11045a97dbd"
   },
   {
    "path": "journal/fuyu-kansou-pasa-young/index.html",
-   "sha256": "28d61118dc191a68c89fdfc78d186ff672328c00466958b9b52da659774c50e1"
+   "sha256": "7a8f5855521aca09bec3b9f235e766b4edf6a1f9475786dd0916447f53932398"
   },
   {
    "path": "journal/fuyu-odekake-style-young/index.html",
-   "sha256": "13f320f8f86ae35846cf233df2be5b1d9ea621065271efee061b4c887e87e21d"
+   "sha256": "ceec8885f07b9ce84fea2b450fc0bc2f7cf2983c6343f8f8420682a6c63084c1"
+  },
+  {
+   "path": "journal/hair-iron-kizu-asa-young/index.html",
+   "sha256": "cd668bd7a6fd846fbe4e55e403c5527a2739374faed28c47d2012be2a57f4fb0"
   },
   {
    "path": "journal/hair-quality-erabikata-young/index.html",
-   "sha256": "dbdc8ec193ecaded0c366ac658b808c8a30a390786372920045abcf0ac948623"
+   "sha256": "29cbd0aa1d038c90709a246bbbacfc2bd0153e852fc4b24946733b7bf816d66a"
   },
   {
    "path": "journal/hair-set-seijinshiki-glow/index.html",
-   "sha256": "68d6ea834e02c4990f9065831a55fbf25b46a3da40a669374867df4b1e8a876e"
+   "sha256": "0e5f9ab918429c577a7a84a4e001ba8f93317122f56b451d677a7ecabddcecb9"
   },
   {
    "path": "journal/head-spa-first-time-young/index.html",
-   "sha256": "2ce90c25396edc35f4e6f93efa5ae32e1cbc851f123d8969957e7d9389f6243e"
+   "sha256": "590e68fe65995dd397d821a57e78c0db06ad439c480c33fc021af6b03cccefe1"
   },
   {
    "path": "journal/highlight-top-only-young/index.html",
-   "sha256": "7041ba539a752d10960f52c65203ae0ca23eb4dc03298d7de1bade952186f756"
+   "sha256": "70f7494567c88b6608bee797cbe93d735694b6c269e00effb8823624b7e7d4a7"
   },
   {
    "path": "journal/home-hair-care-cota-store-glow/index.html",
-   "sha256": "08d52ae0493de943b1f1bdc8f51e2228e7755ecf520d7cd2c4f69df28ea7f8a9"
+   "sha256": "592a11d2c167545e3588e381d13eacf00a839f735f82e17be95f97bff2140f7f"
   },
   {
    "path": "journal/index.html",
-   "sha256": "6980f47a2b5a94ddf98d62897a8effd979705b210b7945176069de38278c67b6"
+   "sha256": "53458618653bf8c73aa6c00a19451da0d5de916477f039eada1eb61335541373"
   },
   {
    "path": "journal/kuse-hiroga-straight-young/index.html",
-   "sha256": "5e323baf4a6e915524694b8d99940732e8ab39d7c8c85756e9bca3aec3edb1f8"
+   "sha256": "f32c6bc589e469ace67463c7597e4f3abc277e7606508bd7fa3ea522f450b37b"
   },
   {
    "path": "journal/maegami-cut-soudan-young/index.html",
-   "sha256": "e6f65afa87c5abfc2fd91c4798349e420ab76e8eafa030bc84cf6b9f1a362e87"
+   "sha256": "8210454efa8cb43ebe3cfbd752d1169cc108ee8637ff2dab7c1f85f6005c3669"
   },
   {
    "path": "journal/nenmatsu-nenshi-2026-2027/index.html",
-   "sha256": "5f44b99a620ff8819ccf6f7ff4a3ce0ca859b9fb95b656d4a3f1f5a9e6f1b7f3"
+   "sha256": "5111080e1c1017f46ac9bf825d1450973d9bd07d87b5520e7e2a86ec2683a9c9"
   },
   {
    "path": "journal/nobashikake-matomaranai-young/index.html",
-   "sha256": "de752c2cf0bdba73ca379f8aa60022bdcf7a041e604e61a2662da65703e3d721"
+   "sha256": "760c30ef24ce83ee23d700a51d2e7b40703b3484c95fd9daee462c1652cedfdb"
   },
   {
    "path": "journal/odekake-live-oshikatsu-hair-young/index.html",
-   "sha256": "2fab5714f40dc09d9e6c3806b96ab1547c2f2847145d91f0a36013bd8da0081c"
+   "sha256": "4d845c53963829d5168113148b8d4d7bbbf30ff4963438df1ecd7cd26069d092"
   },
   {
    "path": "journal/serum-color-fuyu-young/index.html",
-   "sha256": "d19afab455ff823eff31a21df121a992b1ff4822c5a9f30f02b531b193006516"
+   "sha256": "42ea3d3a6b457a2e46afe70369ff5f607c0be0d7b6c30a918faf233c8e9af2ac"
   },
   {
    "path": "journal/short-layer-asa-raku/index.html",
-   "sha256": "0cdd5e3689550b04f5e6dd8dc85f702b2eed2806c62dd6cfa13538b99ac5aed9"
+   "sha256": "cd108dd044f66d4e1c403273ef8369c2c379e32c0d87d24d565db98e7f8fb052"
   },
   {
    "path": "journal/sugao-care-young/index.html",
-   "sha256": "7edf1ee6ac10d42323ab1c88a1d9502dd35fc359e9d71e818a46ebd6dec2b249"
+   "sha256": "7eb42a1476b725acb95a153b8655758d7788f2658e1d2bb57d1a7f09fc99eacf"
   },
   {
    "path": "journal/tenpan-campaign-2026-12/index.html",
-   "sha256": "72f344a883d0cf63ea5cea9ead041496ed30ade648f3bf2fa109a19bc521bc63"
+   "sha256": "b25492ecb4aa2c8513e14e4bf4bbdda35db139a44dfebd65af22314a4efce399"
   },
   {
    "path": "llms-full.txt",
-   "sha256": "5a9f926de9e8e2bf2922386fe0425a26a9c158f18d2d77683a4b5b1f8a2c2c4f"
+   "sha256": "fe3d5f422feb1628dd6025bfc35e22aed0607c4bcd2731c07713a85c697d5528"
   },
   {
    "path": "llms.txt",
-   "sha256": "138ccba16e0b8d9fc06015cb2df8d2d16b93a150d3efbddb60639649ef556e85"
+   "sha256": "e4b00eacd35749910de4dfe59aeee5f5bd1ac426d317dc9fee7b9d0abdceb9d6"
   },
   {
    "path": "men/index.html",
-   "sha256": "369aa132c23fef567c2c14fbefaaee9fcf74baafbccd57bfe1f426cb1b31c6d3"
+   "sha256": "33983d7141af1fb4fdcb730375de96b9a4b09a472591cca4317f964af27f6511"
   },
   {
    "path": "menu/index.html",
-   "sha256": "5b7db8803e344ada7dd84ac0030740d0b25cfa1c19b33e33a0fb0378ba14b2ce"
+   "sha256": "d7a5d821dab0cceebfe1a8677f44d3c94adbb5c4f8a9e6b7f830fd9b02e94111"
   },
   {
    "path": "privacy/index.html",
-   "sha256": "ad2b1d67918ba718b1914b81680448fa6c4344e33c28254e5bf9f2ade70bedf1"
+   "sha256": "906727818414a9a06da33cb3391968b66925e802b26aa42401ae5b4515f9dbe7"
   },
   {
    "path": "robots.txt",
@@ -450,27 +458,27 @@
   },
   {
    "path": "short-perm/index.html",
-   "sha256": "06225ebd50174354d433cf71de369417747138af43aded0b8dbf332ea3d10c75"
+   "sha256": "eba4abc145300309e7e976cada4433097d2940392edce0a11dea7cfe23a2d613"
   },
   {
    "path": "sitemap-gl.xml",
-   "sha256": "d4238cd9bd6fc41c95d1c9bc5e3614c82218a5659ceb658598209e9dc8e1c380"
+   "sha256": "555f82cc5b309eae4206cfcad09d352b68279d47c5bc578c628d066865b9febd"
   },
   {
    "path": "straight/index.html",
-   "sha256": "14bcae1af3cf6c3d5855dd97bcf7a1087bf3a61889581677bc97702c71fb9ee2"
+   "sha256": "f81e942efbf512aa8096da1e421d267e20b5ab70130bd5223137f993af3794f4"
   },
   {
    "path": "style/index.html",
-   "sha256": "db6199bf411e804a891d20761cfea784d974fd217da08dc4b325d1e425907319"
+   "sha256": "b08f60ea8b311c2cf2f6abf0adfbc93d85e84074b6e9fc8633219e1ca79a2483"
   },
   {
    "path": "voice/index.html",
-   "sha256": "ec9b96df4f851c3e0458fdab40e03661602569668dd20c169100dcda504b6323"
+   "sha256": "cf1f188d17702075d949c8522133c705e7c46150c617832bea60a6cbe85cf516"
   },
   {
    "path": "young/index.html",
-   "sha256": "de0c34a132cb60d1a84d5d2ebebe11604842370490c7c58f3875433b357c51a8"
+   "sha256": "b40060c6b99460b20d9afd2b37b89679e5c90db5cea9cd8dc9e7342be83e54f9"
   }
  ]
 }

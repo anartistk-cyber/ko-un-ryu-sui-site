@@ -38,6 +38,7 @@
 | 2026-11-30 | 月 | 採用 | 就職活動の見方（美容学生の就活の流れと時期・見学→面接→採用） | shuukatsu-nagare-jiki-minikata | 美容学生 就職活動 いつから 流れ サロン見学 | #行雲流水 #美容学生 #就活 #就職活動の流れ #サロン見学 | kengaku-hikaku-memo-minikata／gakusei-kengaku-kakunin／taiken-guide |
 | 2026-11-30 | 月 | FLOWCLOUD | 髪のお悩み解決（冬の広がり・まとまりにくさ・乾かし方の見直し） | fuyu-hirogari-matomaranai-40-50 | 40代 50代 髪 広がる 冬 / 泉大津 美容室 まとまらない | #髪のお悩み #40代ヘアケア #50代ヘアケア #FLOWCLOUD #泉大津美容室 | 内部リンク：fuyu-kansou-pasatsuki-40-50・kuse-uneri-straight-40-50・home-hair-care-cota-store・nenmatsu-hair-plan-40-50・menu・hair-quality・headspa。Instagram(@flowcloud_osaka)を本文で案内 |
 | 2026-12-01 | 火 | 採用 | 教育・技術（教育費の見方：講習費・ウィッグ・道具・コタアカデミー） | kyoiku-hiyo-koshuhi-minikata | 美容師 教育 講習費 ウィッグ 道具 新卒 | #行雲流水 #美容師の成長 #レッスン #講習費 #コタアカデミー | fuyu-cut-wig-renshu-minikata / one-year-debut-curriculum / shougakukin-hensai-salon-erabi |
+| 2026-12-01 | 火 | glow | 髪のお悩み解決（毎朝のヘアアイロンと髪の傷み） | hair-iron-kizu-asa-young | 泉大津 ヘアアイロン 傷み 10代 20代 / 毛先 パサつき 美容室 | #髪のお悩み #glow泉大津 #泉大津美容室 | 内部リンク：short-layer-asa-raku・sugao-care-young・fuyu-kansou-pasa-young・menu。Instagram(@glow_.osaka)を本文で案内 |
 
 ## 要確認（食い違い・未確認の事実）
 （なし）
