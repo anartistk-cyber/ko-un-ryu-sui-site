@@ -3,6 +3,7 @@ import { useEffect, useMemo, type ReactNode } from "react";
 import { Link } from "wouter";
 import { TBD } from "../components/Pending";
 import { trackClick, track } from "../lib/track";
+import { imgDims } from "../lib/imgDims";
 import { MatchStrip } from "../components/MatchCta";
 import { lineConsultHref } from "../lib/line";
 
@@ -246,7 +247,7 @@ export default function JobPosting({ type }: { type: JobType }) {
 
       <header className="job-detail-header">
         <Link href="/" className="privacy-brand" aria-label="行雲流水 採用サイト トップへ">
-          <img src={logoPath} alt="株式会社 行雲流水 ko-un-ryu-sui ロゴ" />
+          <img src={logoPath} alt="株式会社 行雲流水 ko-un-ryu-sui ロゴ" {...imgDims(logoPath)} />
           <span />
           <small>RECRUITMENT</small>
         </Link>

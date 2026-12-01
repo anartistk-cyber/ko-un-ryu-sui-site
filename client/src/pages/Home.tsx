@@ -23,6 +23,7 @@ import {
 } from "lucide-react";
 import { Link } from "wouter";
 import { posts } from "../data/posts";
+import { imgDims } from "../lib/imgDims";
 
 const logoPath = "/images/company-logo_s210.jpg";
 const representativePhoto = "/images/representative-fujitsu-kazuhiko_e45df51f.jpg";
@@ -341,7 +342,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"岸和田・堺・和泉など、泉大津以外から通えますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"勤務地は泉大津市のFLOWCLOUDとglowです。岸和田・高石・和泉・堺・泉佐野・貝塚など南大阪・泉州エリアから通う方も、お住まいと通勤手段を伺って一緒に確認します。\"}}, {\"@type\": \"Question\", \"name\": \"どの美容専門学校の学生でも相談できますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"学校名は問いません。通信課程など対象か分からない場合も、お問い合わせください。\"}}, {\"@type\": \"Question\", \"name\": \"年間休日と有給休暇はどうなりますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"年間休日は104日、年末年始休暇は4日です。年次有給休暇は入社6か月以降に10日〜付与され、合計の年間休日は118日〜になります。\"}}, {\"@type\": \"Question\", \"name\": \"社会保険はありますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"社会保険完備です（健康保険〈介護保険を含む〉、厚生年金保険、雇用保険、労災保険）。\"}}, {\"@type\": \"Question\", \"name\": \"給与に残業代は含まれますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"コンシェルジュの月給は270,000円〜（基本給240,000円＋固定残業代30,000円〈15時間分〉）で、これに交通費または家賃補助10,000円が加わり総支給280,000円〜です。固定残業代の超過分は別途支給します。\"}}, {\"@type\": \"Question\", \"name\": \"試用期間はありますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"正社員の募集では試用期間はなく、6か月の有期雇用として採用します。\"}}, {\"@type\": \"Question\", \"name\": \"応募前にサロンを見学できますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"サロン見学・相談を受け付けています。公式LINEまたはメールフォームからご連絡ください。\"}}]}" }} />
       <header className={`site-header ${scrolled ? "site-header-scrolled" : ""}`}>
         <a className="brand" href="#top" aria-label="行雲流水 採用サイト トップへ">
-          <img src={logoPath} alt="株式会社 行雲流水 ko-un-ryu-sui ロゴ" />
+          <img src={logoPath} alt="株式会社 行雲流水 ko-un-ryu-sui ロゴ" {...imgDims(logoPath)} />
           <span className="brand-divider" />
           <span className="brand-sub">RECRUITMENT</span>
         </a>
@@ -502,7 +503,7 @@ export default function Home() {
                 <small>“らしさ”を輝かせる力で、美と幸せの環を広げ続けます。</small>
               </div>
               <div className="leader-card">
-                <div className="leader-photo"><img loading="lazy" decoding="async" src={representativePhoto} alt="株式会社行雲流水 代表 藤津一弥" /></div>
+                <div className="leader-photo"><img loading="lazy" decoding="async" src={representativePhoto} alt="株式会社行雲流水 代表 藤津一弥" {...imgDims(representativePhoto)} /></div>
                 <div className="leader-profile"><span>REPRESENTATIVE / KAZUYA FUJITSU</span><h3>藤津 一弥 <small>代表</small></h3><p>行雲流水にいたから夢が叶った。今が幸せだと思ってほしい。美容師って最高って思ってほしい。仲間の夢の数が多いほど会社は大きくなっていく。信用信頼できる仲間が多いほど幸せな人生を送れる。</p><p className="leader-message">美容が好きな方！夢を叶えたい方！一緒に成長しましょう！共に学び、共に成長できる仲間を募集しています。必ず、なりたい自分になれる！全力で応援します。</p><small className="leader-career">オーナースタイリスト／美容師歴27年。美容国際ライセンスHIQ LEVEL2取得、DADA DESIGN ACADEMY卒業、BOWアカデミー トレーナー、クリムラ技塾 初級講師、南大阪美容志塾 講師、志塾サロン会 レクチャラー、南大阪の美容師さんの交流の場 主宰。</small></div>
               </div>
             </div>
@@ -562,10 +563,10 @@ export default function Home() {
 
           <article className="salon-card salon-flow">
             <div className="salon-gallery" aria-label="FLOWCLOUDの店舗写真">
-              <img loading="lazy" decoding="async" className="salon-gallery-main" src={flowCloudExteriorPhoto} alt="FLOWCLOUDの外観" />
+              <img loading="lazy" decoding="async" className="salon-gallery-main" src={flowCloudExteriorPhoto} alt="FLOWCLOUDの外観" {...imgDims(flowCloudExteriorPhoto)} />
               <div className="salon-gallery-side">
                 <SalonReel src={flowCloudReel} poster={flowCloudReelPoster} label="FLOWCLOUDのサロンリール動画" muted={activeReelSound !== "flow"} onToggleSound={() => setActiveReelSound(activeReelSound === "flow" ? null : "flow")} />
-                <img loading="lazy" decoding="async" className="salon-gallery-detail" src={flowCloudInteriorPhoto} alt="FLOWCLOUDの落ち着いたカウンセリング空間" />
+                <img loading="lazy" decoding="async" className="salon-gallery-detail" src={flowCloudInteriorPhoto} alt="FLOWCLOUDの落ち着いたカウンセリング空間" {...imgDims(flowCloudInteriorPhoto)} />
               </div>
               <div className="salon-gallery-logo"><img loading="lazy" decoding="async" width={1020} height={689} src={flowCloudLogo} alt="FLOWCLOUD ロゴ" /></div>
               <small>FLOWCLOUD<br />SALON 01</small>
@@ -586,10 +587,10 @@ export default function Home() {
 
           <article className="salon-card salon-glow">
             <div className="salon-gallery" aria-label="glowの店舗写真">
-              <img loading="lazy" decoding="async" className="salon-gallery-main" src={glowReceptionPhoto} alt="glowのレセプションとロゴ" />
+              <img loading="lazy" decoding="async" className="salon-gallery-main" src={glowReceptionPhoto} alt="glowのレセプションとロゴ" {...imgDims(glowReceptionPhoto)} />
               <div className="salon-gallery-side">
                 <SalonReel src={glowReel} poster={glowReelPoster} label="glowのサロンリール動画" muted={activeReelSound !== "glow"} onToggleSound={() => setActiveReelSound(activeReelSound === "glow" ? null : "glow")} />
-                <img loading="lazy" decoding="async" className="salon-gallery-detail" src={glowSalonInteriorPhoto} alt="glowのセット面" />
+                <img loading="lazy" decoding="async" className="salon-gallery-detail" src={glowSalonInteriorPhoto} alt="glowのセット面" {...imgDims(glowSalonInteriorPhoto)} />
               </div>
               <div className="salon-gallery-logo"><img loading="lazy" decoding="async" width={1326} height={1009} src={glowLogo} alt="glow ロゴ" /></div>
               <small>glow<br />SALON 02</small>
@@ -672,16 +673,16 @@ export default function Home() {
             <p>サロンの中で集まり、話し、視点を持ち寄る。実際の写真から、行雲流水の学びの時間と空間をご紹介します。</p>
           </div>
           <div className="training-photo-grid">
-            <figure className="training-photo-main"><img loading="lazy" decoding="async" src={trainingSalonPhoto} alt="店内でキャストが集まる研修・ミーティングの様子" /><figcaption><span>01 / IN-SALON SESSION</span><strong>店内で、言葉と技術を持ち寄る。</strong></figcaption></figure>
-            <figure className="training-photo-side"><img loading="lazy" decoding="async" src={teamMeetingPhoto} alt="キャストがテーブルを囲むミーティングの様子" /><figcaption><span>02 / MEETING</span><strong>それぞれの気づきを、チームへ。</strong></figcaption></figure>
-            <figure className="training-photo-detail"><img loading="lazy" decoding="async" src={shampooBoothPhoto} alt="FLOWCLOUDのシャンプーブース" /><figcaption><span>03 / CARE SPACE</span><strong>お客様のための、静かな技術空間。</strong></figcaption></figure>
+            <figure className="training-photo-main"><img loading="lazy" decoding="async" src={trainingSalonPhoto} alt="店内でキャストが集まる研修・ミーティングの様子" {...imgDims(trainingSalonPhoto)} /><figcaption><span>01 / IN-SALON SESSION</span><strong>店内で、言葉と技術を持ち寄る。</strong></figcaption></figure>
+            <figure className="training-photo-side"><img loading="lazy" decoding="async" src={teamMeetingPhoto} alt="キャストがテーブルを囲むミーティングの様子" {...imgDims(teamMeetingPhoto)} /><figcaption><span>02 / MEETING</span><strong>それぞれの気づきを、チームへ。</strong></figcaption></figure>
+            <figure className="training-photo-detail"><img loading="lazy" decoding="async" src={shampooBoothPhoto} alt="FLOWCLOUDのシャンプーブース" {...imgDims(shampooBoothPhoto)} /><figcaption><span>03 / CARE SPACE</span><strong>お客様のための、静かな技術空間。</strong></figcaption></figure>
           </div>
         </section>
 
         <section className="gallery-section section" aria-labelledby="gallery-title">
           <div className="section-heading"><Eyebrow>OUR DAILY LIFE</Eyebrow><h2 id="gallery-title">こんな毎日を、<br />一緒に過ごします。</h2></div>
           <div className="gallery-grid">
-            {galleryPhotos.map(([src, alt, cap]) => <figure key={src}><img src={src} alt={alt} loading="lazy" /><figcaption>{cap}</figcaption></figure>)}
+            {galleryPhotos.map(([src, alt, cap]) => <figure key={src}><img src={src} alt={alt} loading="lazy" {...imgDims(src)} /><figcaption>{cap}</figcaption></figure>)}
           </div>
         </section>
 
@@ -691,13 +692,13 @@ export default function Home() {
             <p>一緒に学び、笑い、仕事をする仲間がいる。行雲流水で働くメンバー自身の言葉から、チームの空気とお客様への向き合い方をお届けします。</p>
           </div>
           <div className="team-photo-grid">
-            <figure className="team-photo team-photo-tall"><img loading="lazy" decoding="async" src={teamSalonPhoto} alt="サロン内で集まるキャストの様子" /><figcaption><span>SALON TIME</span><strong>サロンで過ごす、チームの時間。</strong></figcaption></figure>
-            <figure className="team-photo"><img loading="lazy" decoding="async" src={teamDinnerPhoto} alt="食事会で集まるキャストの様子" /><figcaption><span>TEAM DINNER</span><strong>仕事の外にも、話せる時間がある。</strong></figcaption></figure>
-            <figure className="team-photo"><img loading="lazy" decoding="async" src={teamEventPhoto} alt="キャストが集まるイベントの様子" /><figcaption><span>TEAM EVENT</span><strong>互いの挑戦を、みんなで称える。</strong></figcaption></figure>
+            <figure className="team-photo team-photo-tall"><img loading="lazy" decoding="async" src={teamSalonPhoto} alt="サロン内で集まるキャストの様子" {...imgDims(teamSalonPhoto)} /><figcaption><span>SALON TIME</span><strong>サロンで過ごす、チームの時間。</strong></figcaption></figure>
+            <figure className="team-photo"><img loading="lazy" decoding="async" src={teamDinnerPhoto} alt="食事会で集まるキャストの様子" {...imgDims(teamDinnerPhoto)} /><figcaption><span>TEAM DINNER</span><strong>仕事の外にも、話せる時間がある。</strong></figcaption></figure>
+            <figure className="team-photo"><img loading="lazy" decoding="async" src={teamEventPhoto} alt="キャストが集まるイベントの様子" {...imgDims(teamEventPhoto)} /><figcaption><span>TEAM EVENT</span><strong>互いの挑戦を、みんなで称える。</strong></figcaption></figure>
           </div>
           <div className="staff-voice-grid" aria-label="キャスト紹介">
             <article className="staff-voice-card">
-              <div className="staff-voice-photo"><img loading="lazy" decoding="async" src={shionPhoto} alt="キャスト しおん" /></div>
+              <div className="staff-voice-photo"><img loading="lazy" decoding="async" src={shionPhoto} alt="キャスト しおん" {...imgDims(shionPhoto)} /></div>
               <div className="staff-voice-content">
                 <p className="staff-voice-label">STAFF VOICE / 01</p>
                 <h3>しおん <small>スタイリスト</small></h3>
@@ -712,7 +713,7 @@ export default function Home() {
               </div>
             </article>
             <article className="staff-voice-card staff-voice-card-reverse">
-              <div className="staff-voice-photo"><img loading="lazy" decoding="async" src={ayunaPhoto} alt="キャスト あゆな" /></div>
+              <div className="staff-voice-photo"><img loading="lazy" decoding="async" src={ayunaPhoto} alt="キャスト あゆな" {...imgDims(ayunaPhoto)} /></div>
               <div className="staff-voice-content">
                 <p className="staff-voice-label">STAFF VOICE / 02</p>
                 <h3>あゆな <small>スタイリスト</small></h3>
@@ -723,7 +724,7 @@ export default function Home() {
               </div>
             </article>
             <article className="staff-voice-card">
-              <div className="staff-voice-photo"><img loading="lazy" decoding="async" src={moePhoto} alt="キャスト もえ" /></div>
+              <div className="staff-voice-photo"><img loading="lazy" decoding="async" src={moePhoto} alt="キャスト もえ" {...imgDims(moePhoto)} /></div>
               <div className="staff-voice-content">
                 <p className="staff-voice-label">STAFF VOICE / 03</p>
                 <h3>もえ <small>スタイリスト</small></h3>
@@ -907,7 +908,7 @@ export default function Home() {
 
       <footer className="site-footer">
         <div className="footer-top">
-          <div className="footer-brand"><img loading="lazy" decoding="async" src={logoPath} alt="株式会社 行雲流水 ko-un-ryu-sui ロゴ" /><p>FLOWCLOUD / glow 採用サイト</p></div>
+          <div className="footer-brand"><img loading="lazy" decoding="async" src={logoPath} alt="株式会社 行雲流水 ko-un-ryu-sui ロゴ" {...imgDims(logoPath)} /><p>FLOWCLOUD / glow 採用サイト</p></div>
           <div className="footer-links"><a href="#about">私たちについて</a><a href="#salons">店舗紹介</a><a href="#growth">教育・給与</a><a href="#guideline">募集要項</a><a href="#experience">体験会</a><a href="#access">アクセス</a><a href="#instagram">Instagram</a><a href="#company">会社概要</a><a href="/faq">よくある質問</a><a href="/workstyle">働き方（休み・教育）</a><a href="/visit">見学・体験の流れ</a><a href={matchHref} target="_blank" rel="noopener noreferrer">採用マッチング診断</a><a href="/type-shindan/">美容師タイプ診断</a><a href="/type-shindan/types/">美容師の8タイプ一覧</a><a href="/blog/">記事一覧</a><a href="https://www.flowcloud.net/" target="_blank" rel="noreferrer">FLOWCLOUD公式</a><a href="https://glow-izumiotsu.jp/" target="_blank" rel="noreferrer">glow公式</a><a href={googleBusinessUrl} target="_blank" rel="noreferrer">Googleのページ</a><a href="/recruit/">募集職種一覧</a><a href="/recruit/newgrad">新卒採用</a><a href="/area">勤務エリア</a><a href="/school">美容学校の学生の方へ</a><a href="/recruit/student">高校生・美容学生</a><a href="/recruit/career">中途採用</a><a href="#contact">サロン見学・応募</a><Link href="/privacy">個人情報の取扱い</Link></div>
           <div className="footer-company"><p>株式会社 行雲流水</p><span>代表：藤津一弥<br />掲載拠点：大阪府泉大津市<br />設立：2020年4月1日<br />TEL：0725-90-5699</span></div>
         </div>

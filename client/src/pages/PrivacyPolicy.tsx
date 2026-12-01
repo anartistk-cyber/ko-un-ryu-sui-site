@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { TBD } from "../components/Pending";
 import { useEffect } from "react";
 import { Link } from "wouter";
+import { imgDims } from "../lib/imgDims";
 
 // ヒートマップ（Microsoft Clarity）。client/.env の VITE_CLARITY_ID が空の間は、スクリプトも追記文も出ない
 const CLARITY_ID = import.meta.env.VITE_CLARITY_ID || "";
@@ -24,7 +25,7 @@ export default function PrivacyPolicy() {
     const title = "採用に関する個人情報の取扱い｜株式会社行雲流水";
     const url = "https://ko-un-ryu-sui.com/privacy";
     document.title = title;
-    document.querySelector<HTMLMetaElement>('meta[name="description"]')?.setAttribute("content", "見学・体験・採用応募で取得する情報の利用目的、保管と管理、お問い合わせ方法をご案内します。");
+    document.querySelector<HTMLMetaElement>('meta[name="description"]')?.setAttribute("content", "採用への応募・見学・体験のお申込みで取得する情報と利用目的、委託先、保管期間（選考終了後、最長1年を目安）、アクセス解析・診断コンテンツの取扱い、お問い合わせ窓口をご案内します。");
     document.querySelector<HTMLMetaElement>('meta[property="og:title"]')?.setAttribute("content", title);
     document.querySelector<HTMLMetaElement>('meta[property="og:url"]')?.setAttribute("content", url);
     document.querySelector<HTMLLinkElement>('link[rel="canonical"]')?.setAttribute("href", url);
@@ -34,7 +35,7 @@ export default function PrivacyPolicy() {
     <div className="privacy-page">
       <header className="privacy-header">
         <Link href="/" className="privacy-brand" aria-label="行雲流水 採用サイト トップへ">
-          <img src={logoPath} alt="株式会社 行雲流水 ko-un-ryu-sui ロゴ" />
+          <img src={logoPath} alt="株式会社 行雲流水 ko-un-ryu-sui ロゴ" {...imgDims(logoPath)} />
           <span />
           <small>RECRUITMENT</small>
         </Link>

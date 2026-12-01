@@ -6,6 +6,7 @@ import { TBD } from "../components/Pending";
 import { trackClick } from "../lib/track";
 import { relatedPosts } from "../lib/related";
 import type { ReactNode } from "react";
+import { imgDims } from "../lib/imgDims";
 
 function rich(s: string): ReactNode[] {
   return s.split(/\[\[(.+?)\]\]/).map((part, i) => (i % 2 ? <TBD key={i}>{part}</TBD> : part));
@@ -88,7 +89,7 @@ export function BlogPost({ slug }: { slug: string }) {
         )}
         <article className="blog-body">
           {post.body.map((b, i) => {
-            const node = "h" in b ? <h2 key={i} id={`sec-${i}`}>{b.h}</h2> : "p" in b ? <p key={i}>{rich(b.p)}</p> : "img" in b ? <img key={i} className="blog-photo" src={b.img} alt={b.alt} loading="lazy" /> : "video" in b ? <video key={i} className="blog-photo" src={b.video} poster={b.poster} controls playsInline preload="none" aria-label={b.alt} /> : <ul key={i}>{b.ul.map(li => <li key={li}>{rich(li)}</li>)}</ul>;
+            const node = "h" in b ? <h2 key={i} id={`sec-${i}`}>{b.h}</h2> : "p" in b ? <p key={i}>{rich(b.p)}</p> : "img" in b ? <img key={i} className="blog-photo" src={b.img} alt={b.alt} loading="lazy" {...imgDims(b.img)} /> : "video" in b ? <video key={i} className="blog-photo" src={b.video} poster={b.poster} controls playsInline preload="none" aria-label={b.alt} /> : <ul key={i}>{b.ul.map(li => <li key={li}>{rich(li)}</li>)}</ul>;
             if (i !== midIdx) return node;
             return (
               <div key={i}>

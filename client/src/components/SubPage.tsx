@@ -4,6 +4,7 @@ import { ArrowLeft, Sparkles } from "lucide-react";
 import { MATCH_ENTRY } from "../lib/match";
 import { MatchStrip } from "./MatchCta";
 import { trackClick } from "../lib/track";
+import { imgDims } from "../lib/imgDims";
 import { lineConsultHref } from "../lib/line";
 
 export const SITE = "https://ko-un-ryu-sui.com";
@@ -37,7 +38,7 @@ export function SubPage({ children, title, description, path, image }: { childre
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbs) }} />
       <header className="job-detail-header" onClick={trackClick}>
         <Link href="/" className="privacy-brand" aria-label="行雲流水 採用サイト トップへ">
-          <img src={logoPath} alt="株式会社 行雲流水 ko-un-ryu-sui ロゴ" />
+          <img src={logoPath} alt="株式会社 行雲流水 ko-un-ryu-sui ロゴ" {...imgDims(logoPath)} />
           <span />
           <small>RECRUITMENT</small>
         </Link>
