@@ -111,6 +111,11 @@ h3{font-size:16px;font-weight:700;color:var(--deep)}
 .qrimg svg{display:block;width:100%;height:100%}
 .share,.visit{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line);padding-top:14px}
 .visit .btn{text-align:center;text-decoration:none;font-size:15px;padding:12px 8px}
+/* 2026-12-01 つぎの一歩（採用マッチング→公式LINE→見学）をはっきり見せる */
+.visit{border:2px solid var(--accent);border-radius:16px;padding:14px;background:rgba(255,255,255,.72)}
+.visit .step2{margin:0;font-weight:900;font-size:12px;letter-spacing:.16em;color:var(--deep)}
+.visit .lead{margin:0;font-size:14px;line-height:1.75}
+.visit .btn{font-size:16px;padding:14px 8px}
 .share .row{display:flex;gap:8px}
 .share .row .btn{flex:1;font-size:15px;padding:12px 8px}
 
@@ -291,8 +296,9 @@ body.res .wrap{padding-bottom:100px}
         </div>
       </details>
       <div class="visit" id="visit">
-        <p class="lead">LINEはまだ…という方へ。お名前と職種だけで、サロン見学を申し込めます。話を聞くだけでも大丈夫です。</p>
-        <a class="btn ghost" id="visitBtn" href="/match/" target="_blank" rel="noopener">サロン見学を申し込む</a>
+        <p class="step2">STEP 2</p>
+        <p class="lead"><strong>つぎは、採用マッチングで見学を申し込もう</strong><br>お名前・ふりがな・職種だけで、サロン見学を申し込めます。話を聞くだけでも大丈夫です。申し込んだあとは、公式LINEで受付番号を送るだけ。</p>
+        <a class="btn" id="visitBtn" href="/match/?from=type" target="_blank" rel="noopener">採用マッチングで見学を申し込む ▶</a>
       </div>
       <button class="btn ghost" id="retryBtn" type="button">もう一度診断する</button>
     </div>

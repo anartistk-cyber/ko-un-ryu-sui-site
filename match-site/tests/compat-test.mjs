@@ -125,7 +125,7 @@ for (const p of ['/', '/index.html']) {
 }
 for (const p of ['/diagnosis.js', '/privacy', '/privacy/']) {
   // /privacy だけは、置き場所の変更に合わせて文面の1か所（「ChatGPT Sites」→「エックスサーバー（日本国内のレンタルサーバー）」、2026-11-24 に「必須はお名前と職種だけ」の案内）を意図して直してある。それ以外は同一であること。
-  const fixWorker = p.startsWith('/privacy') ? t => t.replace('ChatGPT Sitesを', 'エックスサーバー（日本国内のレンタルサーバー）を').replace('お名前（漢字・ふりがな）、学校名、学年、Instagram ID（任意）、興味のある職種', 'お名前、興味のある職種（この2つが必須です。ふりがな・学校名・学年・Instagram ID・相談内容は任意です）') : undefined;
+  const fixWorker = p.startsWith('/privacy') ? t => t.replace('ChatGPT Sitesを', 'エックスサーバー（日本国内のレンタルサーバー）を').replace('お名前（漢字・ふりがな）、学校名、学年、Instagram ID（任意）、興味のある職種', 'お名前、ふりがな、興味のある職種（この3つが必須です。学校名・学年・Instagram ID・相談内容は任意です）') : undefined;
   const r = await both(`GET ${p}`, 'GET', p, {}, { compareType: false, fixWorker });
 }
 console.log('== funnel ==');
@@ -263,7 +263,13 @@ async function view(side, html) {
     links: [...document.querySelectorAll('a')].map(a => a.getAttribute('href')).join('|'),
     html: document.body.innerHTML.replace(/\s+/g, ' '),
   }); });
-  await pg.close(); return r;
+  await pg.close();
+  // 2026-12-01：管理画面の集計に「受付のあと、LINEで受付番号を送るボタンを押した」の行を足した（元の版には無い）。PHP 側だけ、比べるときに取り除く。
+  if (side === 'php') {
+    r.text = r.text.replace(/受付のあと、LINEで受付番号を送るボタンを押した\s*\d+件\s*/g, '');
+    r.html = r.html.replace(/<dt>[^<]*受付のあと、LINEで受付番号を送るボタンを押した[^<]*<\/dt>\s*<dd>\s*\d+件\s*<\/dd>\s*/g, '');
+  }
+  return r;
 }
 async function compareView(label, p) {
   const { w, x } = await sideCall(label, 'GET', p);

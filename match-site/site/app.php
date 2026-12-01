@@ -183,7 +183,7 @@ function parse_application(mixed $input): ?array
         $raw = array_key_exists($key, $input) && $input[$key] !== null ? $input[$key] : '';
         if (!is_string($raw)) { return null; }
         $value = js_trim($raw);
-        if (js_length($value) > $limit || ($value === '' && $key === 'name')) { return null; } // 2026-11-24 から、必須はお名前と職種だけ（ふりがな・学校名・学年・Instagram・相談内容は任意）
+        if (js_length($value) > $limit || ($value === '' && ($key === 'name' || $key === 'kana'))) { return null; } // 2026-12-01 から、必須はお名前・ふりがな・職種（学校名・学年・Instagram・相談内容は任意）。2026-11-24〜12-01 はお名前と職種だけ
         $result[$key] = $value;
     }
     return $result;
@@ -310,7 +310,7 @@ try {
     if ($path === '/api/funnel' && $method === 'POST') {
         try { $input = json_decode(read_body(), true, 64, JSON_THROW_ON_ERROR); } catch (Throwable) { $input = null; }
         if (!is_array($input) || !is_string($input['visitId'] ?? null) || preg_match(UUID_RE, $input['visitId']) !== 1
-            || !in_array($input['event'] ?? null, ['diagnosis_completed', 'diagnosis_to_form', 'direct_to_form'], true)) {
+            || !in_array($input['event'] ?? null, ['diagnosis_completed', 'diagnosis_to_form', 'direct_to_form', 'after_line_click'], true)) {
             json_out(400, ['error' => 'invalid event']);
         }
         $events = $input['event'] === 'diagnosis_to_form' ? ['diagnosis_completed', $input['event']] : [$input['event']];
@@ -457,6 +457,7 @@ try {
         $totals = one("SELECT COUNT(CASE WHEN funnel.event='diagnosis_completed' THEN 1 END) AS completed,
   COUNT(CASE WHEN funnel.event='diagnosis_to_form' THEN 1 END) AS from_diagnosis,
   COUNT(CASE WHEN funnel.event='direct_to_form' THEN 1 END) AS direct,
+  COUNT(CASE WHEN funnel.event='after_line_click' THEN 1 END) AS after_line,
   COUNT(CASE WHEN funnel.event='diagnosis_completed' AND NOT EXISTS (
     SELECT 1 FROM recruit_funnel AS opened WHERE opened.visit_id=funnel.visit_id
     AND opened.event IN ('diagnosis_to_form','direct_to_form')

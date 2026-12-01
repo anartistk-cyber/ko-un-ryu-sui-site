@@ -408,6 +408,7 @@ function adminCard(row) {
         <dt>診断結果から見学・相談への進行率</dt><dd>${conversion}</dd>
         <dt>診断結果から見学・相談へ</dt><dd>${totals.from_diagnosis}件</dd>
         <dt>診断結果を経由せず見学・相談へ</dt><dd>${totals.direct}件</dd>
+        <dt>受付のあと、LINEで受付番号を送るボタンを押した</dt><dd>${totals.after_line}件</dd>
       </dl><p>公開後の累計です。同じタブでは操作ごとに1件として数えます。フォームへの移動は送信前に集計します。</p></main>
       <p>受付番号を検索して、LINE通知と診断結果を照合できます。</p>
       <form method="get" action="/admin"><label>受付番号 <input name="receipt" value="${escape(query)}"></label> <button>検索</button> <a href="/admin">全件表示</a></form>

@@ -2,7 +2,7 @@
  "files": [
   {
    "path": "app.php",
-   "sha256": "2591a17742fc325af856ec4037bdfdc3cec1967b48173a0e4dc9389571eb97fd"
+   "sha256": "5e483ed1f364209585a1570c75cb99bbf1a5a4b1c0f89e9505a2290a42cf21a9"
   },
   {
    "path": "diagnosis.js",
@@ -10,15 +10,15 @@
   },
   {
    "path": "index.html",
-   "sha256": "f5a517726f8b1410402740e640742225a031390f87b6d78b88a0aa03a157774a"
+   "sha256": "3fd422aad6dd0ccccbff62b924f36889732e72f2644de2b389399d2ffb27cf19"
   },
   {
    "path": "lib/admin.js",
-   "sha256": "b4a3718966de516a1bc938a44b1a333c443a0e8580c99854e71a98877f6fbdb3"
+   "sha256": "178660dfe30010efb9b9c85752e43c3c53cbc0cb2fa62a6b29689f06e52c9e71"
   },
   {
    "path": "privacy.html",
-   "sha256": "0648ae03b851a66352f3f67860c36db75605697caf8cd9aa9ea9bc1156160906"
+   "sha256": "2515d4cb72c2ff44e2a37f131c2006dbf99fd62ccd8c0ec98948e339df7fdd7c"
   },
   {
    "path": "qr.js",

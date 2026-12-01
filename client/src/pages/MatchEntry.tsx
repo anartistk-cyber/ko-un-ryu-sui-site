@@ -15,7 +15,9 @@ export default function MatchEntry() {
     // 完成済みHTMLの書き出し（プリレンダ）や自動テストのブラウザでは、移らずに画面をそのまま残す。
     if (navigator.webdriver) return;
     // 0.9秒待つのは、GA4のページビューを確実に送るため。replace なので「戻る」で転送ページに戻って堂々巡りにならない。
-    const t = window.setTimeout(() => window.location.replace(MATCH_APP_URL), 900);
+    // タイプ診断から来た人には、診断ページ側で「おつかれさま」の一言を出すため from=type だけを引き継ぐ（それ以外の値は渡さない）。
+    const from = new URLSearchParams(window.location.search).get("from") === "type" ? "?from=type" : "";
+    const t = window.setTimeout(() => window.location.replace(MATCH_APP_URL + from), 900);
     return () => window.clearTimeout(t);
   }, []);
 
