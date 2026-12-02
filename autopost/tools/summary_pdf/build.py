@@ -32,7 +32,7 @@ def kv(shop,metric):
     return next(r for r in kpi if r['shop']==shop and r['metric']==metric)
 def tile(shop,metric,unit,fmt):
     r=kv(shop,metric)
-    return f'<div class="tile"><div class="tl">{shop}</div><div class="big">{fmt(r["own"])}<span class="u">{unit}</span></div><div class="avg">同条件の平均 {fmt(r["avg"])}{unit}</div></div>'
+    return f'<div class="tile"><div class="tl">{shop}</div><div class="big">{fmt(r["own"])}<span class="u">{unit}</span></div><div class="avg">{r.get("avg_label","同条件の平均")} {fmt(r["avg"])}{unit}</div></div>'
 f1=lambda v:f'{v:.1f}'; f0=lambda v:f'{int(v):,}'
 motive_svg=hbars([{'label':r['motive'],'bars':[{'name':'FLOWCLOUD','value':r['fc_pct'],'text':f"{r['fc_pct']}%（{r['fc_people']}人）",'color':A},{'name':'glow','value':r['glow_pct'],'text':f"{r['glow_pct']}%（{r['glow_people']}人）",'color':B}]} for r in motive],max(max(r['fc_pct'],r['glow_pct']) for r in motive))
 def cp(shop):
@@ -40,8 +40,8 @@ def cp(shop):
     return hbars([{'label':r['coupon'],'bars':[{'value':r['bookings'],'text':f"{r['bookings']}件",'color':M if r['kind']=='other' else A}]} for r in rows],max(r['bookings'] for r in rows),w=290,valW=34,fs=8.8), rows[0]['total']
 fc_svg,fc_tot=cp('FLOWCLOUD'); gl_svg,gl_tot=cp('glow')
 chan_svg=hbars([{'label':r['channel'],'bars':[{'name':'セッション','value':r['sessions'],'text':str(r['sessions']),'color':A},{'name':'キーイベント','value':r['key_events'],'text':str(r['key_events']),'color':B}]} for r in channels],max(r['sessions'] for r in channels))
-score_svg=hbars([{'label':r['site'],'bars':[{'name':'改善前','value':r['score_before'],'text':f"{r['score_before']}点",'color':M},{'name':'改善後','value':r['score_after'],'text':f"{r['score_after']}点",'color':A}]} for r in speed],100,w=290,valW=40,fs=8.8,nameWw=40)
-lcp_svg=hbars([{'label':r['site'],'bars':[{'name':'改善前','value':r['lcp_before'],'text':f"{r['lcp_before']:.1f}秒",'color':M},{'name':'改善後','value':r['lcp_after'],'text':f"{r['lcp_after']:.1f}秒",'color':A}]} for r in speed],max(r['lcp_before'] for r in speed),w=290,valW=40,fs=8.8,nameWw=40)
+score_svg=hbars([{'label':r['site'],'bars':[{'name':r.get('lbl_b','改善前'),'value':r['score_before'],'text':f"{r['score_before']}点",'color':M},{'name':r.get('lbl_a','改善後'),'value':r['score_after'],'text':f"{r['score_after']}点",'color':A}]} for r in speed],100,w=290,valW=40,fs=8.8,nameWw=40)
+lcp_svg=hbars([{'label':r['site'],'bars':[{'name':r.get('lbl_b','改善前'),'value':r['lcp_before'],'text':f"{r['lcp_before']:.1f}秒",'color':M},{'name':r.get('lbl_a','改善後'),'value':r['lcp_after'],'text':f"{r['lcp_after']:.1f}秒",'color':A}]} for r in speed],max(r['lcp_before'] for r in speed),w=290,valW=40,fs=8.8,nameWw=40)
 srch=''.join(f'<tr><td>{e(r["label"])}</td><td class="n">{r["impressions"]:,}</td><td class="n">{r["clicks"]:,}</td><td class="n">{r["position"]:.1f}</td></tr>' for r in search)
 fx=''.join(f'<div class="it"><div class="s">{e(r["area"])}</div><div>{e(r["what"])}</div><div class="s2"><b>{e(r["count"])}</b>　{e(r["status"])}</div></div>' for r in fixes)
 td=''.join(f'<div class="it"><div>{e(r["proposal"])}</div><div class="s2"><b>{e(r["owner"])}</b>　{e(r["measure"])}</div></div>' for r in todo)
@@ -90,10 +90,10 @@ th.n{{text-align:right}}
 <h3>ホットペッパー経由のネット予約</h3><div class="tiles">{tile('FLOWCLOUD','bookings','件',f0)}{tile('glow','bookings','件',f0)}</div></div>
 
 <div class="card"><h2>新規のお客様は、どこから来た？</h2>
-<p class="note">初回来店の来店動機（SalonAnswer・10月・構成比と人数）。glowは「不明」が多く、きっかけが分かる人が約4割です。</p>{motive_svg}</div>
+<p class="note">新規のお客様の来店動機（サロンアンサー・月ごと・構成比と人数）。glowは「不明」がまだ約4割です。</p>{motive_svg}</div>
 
 <div class="card"><h2>どのクーポンが予約を取った？</h2>
-<p class="note">クーポン別のネット予約数（SALON BOARDのサロンレポート・10月号）。</p>
+<p class="note">クーポン別のネット予約数（SALON BOARDのサロンレポート・月ごと）。</p>
 <div class="cols"><div><h3>FLOWCLOUD（合計 {fc_tot}件）</h3>{fc_svg}</div><div><h3>glow（合計 {gl_tot}件）</h3>{gl_svg}</div></div></div>
 
 <div class="card"><h2>表示速度（スマホ）</h2>

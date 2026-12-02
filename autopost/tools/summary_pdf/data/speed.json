@@ -1,23 +1,29 @@
 [
  {
   "site": "FLOWCLOUD",
-  "score_before": 84,
-  "score_after": 91,
-  "lcp_before": 3.2,
-  "lcp_after": 2.6
+  "score_before": 91,
+  "score_after": 100,
+  "lcp_before": 2.6,
+  "lcp_after": 1.0,
+  "lbl_b": "11/5",
+  "lbl_a": "12/2"
  },
  {
   "site": "glow",
-  "score_before": 85,
-  "score_after": 90,
-  "lcp_before": 3.1,
-  "lcp_after": 2.6
+  "score_before": 90,
+  "score_after": 97,
+  "lcp_before": 2.6,
+  "lcp_after": 0.9,
+  "lbl_b": "11/5",
+  "lbl_a": "12/2"
  },
  {
   "site": "採用サイト",
-  "score_before": 61,
-  "score_after": 79,
-  "lcp_before": 17.1,
-  "lcp_after": 2.8
+  "score_before": 79,
+  "score_after": 99,
+  "lcp_before": 2.8,
+  "lcp_after": 1.1,
+  "lbl_b": "11/5",
+  "lbl_a": "12/2"
  }
 ]

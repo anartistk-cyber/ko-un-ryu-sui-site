@@ -2,25 +2,27 @@
  {
   "shop": "FLOWCLOUD",
   "metric": "acr",
-  "own": 3.8,
-  "avg": 12.0
+  "own": 5.2,
+  "avg": 14.6
  },
  {
   "shop": "glow",
   "metric": "acr",
   "own": 3.1,
-  "avg": 14.0
+  "avg": 16.1
  },
  {
   "shop": "FLOWCLOUD",
   "metric": "bookings",
-  "own": 42,
-  "avg": 126
+  "own": 39,
+  "avg": 42,
+  "avg_label": "10月"
  },
  {
   "shop": "glow",
   "metric": "bookings",
-  "own": 20,
-  "avg": 101
+  "own": 22,
+  "avg": 20,
+  "avg_label": "10月"
  }
 ]
