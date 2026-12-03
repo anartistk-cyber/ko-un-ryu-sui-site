@@ -40,6 +40,7 @@
 | 2026-12-01 | 火 | 採用 | 教育・技術（教育費の見方：講習費・ウィッグ・道具・コタアカデミー） | kyoiku-hiyo-koshuhi-minikata | 美容師 教育 講習費 ウィッグ 道具 新卒 | #行雲流水 #美容師の成長 #レッスン #講習費 #コタアカデミー | fuyu-cut-wig-renshu-minikata / one-year-debut-curriculum / shougakukin-hensai-salon-erabi |
 | 2026-12-01 | 火 | glow | 髪のお悩み解決（毎朝のヘアアイロンと髪の傷み） | hair-iron-kizu-asa-young | 泉大津 ヘアアイロン 傷み 10代 20代 / 毛先 パサつき 美容室 | #髪のお悩み #glow泉大津 #泉大津美容室 | 内部リンク：short-layer-asa-raku・sugao-care-young・fuyu-kansou-pasa-young・menu。Instagram(@glow_.osaka)を本文で案内 |
 | 2026-12-02 | 水 | FLOWCLOUD | メニュー・相談のしかた（トリートメントの選び方） | treatment-erabikata-40-50 | 泉大津 トリートメント 40代 50代 / 美容室 トリートメント 選び方 | #トリートメント #FLOWCLOUD #泉大津美容室 | 内部リンク：headspa-erabikata-40-50・home-hair-care-cota-store・fuyu-kansou-pasatsuki-40-50・tsuya-nakunatta-40-50・nenmatsu-hair-plan-40-50・menu。Instagram(@flowcloud_osaka)を本文で案内 |
+| 2026-12-03 | 木 | 採用 | 働き方・待遇（手当と月給の読み方：9キレイ手当） | teate-9kirei-gekkyu-minikata | 美容師 手当 9キレイ手当 月給 求人 | #行雲流水 #働き方 #手当 #9キレイ手当 #月給 | shoninkyu-teate / kotei-zangyo-minikata / shouyo-minikata-biyoushi |
 
 ## 要確認（食い違い・未確認の事実）
 （なし）
