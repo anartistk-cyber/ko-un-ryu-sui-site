@@ -42,6 +42,7 @@
 | 2026-12-02 | 水 | FLOWCLOUD | メニュー・相談のしかた（トリートメントの選び方） | treatment-erabikata-40-50 | 泉大津 トリートメント 40代 50代 / 美容室 トリートメント 選び方 | #トリートメント #FLOWCLOUD #泉大津美容室 | 内部リンク：headspa-erabikata-40-50・home-hair-care-cota-store・fuyu-kansou-pasatsuki-40-50・tsuya-nakunatta-40-50・nenmatsu-hair-plan-40-50・menu。Instagram(@flowcloud_osaka)を本文で案内 |
 | 2026-12-03 | 木 | 採用 | 働き方・待遇（手当と月給の読み方：9キレイ手当） | teate-9kirei-gekkyu-minikata | 美容師 手当 9キレイ手当 月給 求人 | #行雲流水 #働き方 #手当 #9キレイ手当 #月給 | shoninkyu-teate / kotei-zangyo-minikata / shouyo-minikata-biyoushi |
 | 2026-12-03 | 木 | glow | メニュー・相談のしかた（カラーだけ・パーマだけ？ カットかシャンプーブローの組み合わせ） | menu-kumiawase-cut-shampoo-young | 泉大津 カラー パーマ 予約 メニュー 組み合わせ | #髪質改善 #glow泉大津 #泉大津美容室 | 内部リンク：first-salon-counseling・/color/。Instagram(@glow_.osaka)を本文で案内 |
+| 2026-12-04 | 金 | FLOWCLOUD | 季節・おでかけ・予約の準備（年内に整える？年明けにする？） | nenmatsu-yoyaku-kangaekata-40-50 | 泉大津 美容室 年末 予約 / 年明け 美容室 予約 | #年末 #予約の準備 #FLOWCLOUD #泉大津美容室 | 内部リンク：nenmatsu-nenshi-2026-2027・hairset-soudan-nenmatsu-40-50・nenmatsu-hair-plan-40-50・yoyaku-junbi-40-50・menu。Instagram(@flowcloud_osaka)を本文で案内 |
 
 ## 要確認（食い違い・未確認の事実）
 （なし）
