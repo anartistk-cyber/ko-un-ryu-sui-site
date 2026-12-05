@@ -44,6 +44,7 @@
 | 2026-12-03 | 木 | glow | メニュー・相談のしかた（カラーだけ・パーマだけ？ カットかシャンプーブローの組み合わせ） | menu-kumiawase-cut-shampoo-young | 泉大津 カラー パーマ 予約 メニュー 組み合わせ | #髪質改善 #glow泉大津 #泉大津美容室 | 内部リンク：first-salon-counseling・/color/。Instagram(@glow_.osaka)を本文で案内 |
 | 2026-12-04 | 金 | FLOWCLOUD | 季節・おでかけ・予約の準備（年内に整える？年明けにする？） | nenmatsu-yoyaku-kangaekata-40-50 | 泉大津 美容室 年末 予約 / 年明け 美容室 予約 | #年末 #予約の準備 #FLOWCLOUD #泉大津美容室 | 内部リンク：nenmatsu-nenshi-2026-2027・hairset-soudan-nenmatsu-40-50・nenmatsu-hair-plan-40-50・yoyaku-junbi-40-50・menu。Instagram(@flowcloud_osaka)を本文で案内 |
 | 2026-12-05 | 土 | 採用 | 体験・見学（ゲスト体験：お客様の立場でサロンを確かめる） | guest-taiken-okyakusama-no-tachiba-minikata | 美容室 ゲスト体験 サロン見学 | #行雲流水 #サロン見学 #美容師体験 #ゲスト体験 | taiken-guide / cast-taiken-1jikan-minikata / lesson-taiken-yoru-minikata。Instagram(@ko_un_ryu_sui.recruit)を本文で案内 |
+| 2026-12-05 | 土 | glow | スタイル・おでかけ（冬休み前の髪色：学校・バイトの髪色ルールがあるときの相談のしかた） | kamiiro-rule-fuyuyasumi-young | 泉大津 髪色 校則 バイト 冬休み カラー | #ヘアスタイル #ヘアカラー #glow泉大津 #泉大津美容室 | 内部リンク：highlight-top-only-young・serum-color-fuyu-young・color-first-counseling-glow・first-salon-counseling・nenmatsu-nenshi-2026-2027・/color/。Instagram(@glow_.osaka)を本文で案内 |
 
 ## 要確認（食い違い・未確認の事実）
 （なし）

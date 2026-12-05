@@ -6,7 +6,7 @@
   },
   {
    "path": "area/index.html",
-   "sha256": "58b633a8e6a57ce412f4c1f95f15031aebc77ec3c3b792bad226dae2f3639b17"
+   "sha256": "5bb1e9987628ca3619e19f6208ec3ddb8a5217f64c2d0813f8b3f78432755f75"
   },
   {
    "path": "cast/index.html",
@@ -71,6 +71,10 @@
   {
    "path": "gl/img/card-hair-iron-kizu-asa-young.jpg",
    "sha256": "7b84a38af2e7b3e4f87e2d9bf02d551ca8b3f33f1e7c941a06a079ebb5cbc3ad"
+  },
+  {
+   "path": "gl/img/card-kamiiro-rule-fuyuyasumi-young.jpg",
+   "sha256": "fae4d520238f0b5e819729fdefad587aa894486132ea615f3f90c5ee44c01101"
   },
   {
    "path": "gl/img/card-maegami-cut-soudan-young.jpg",
@@ -342,55 +346,55 @@
   },
   {
    "path": "index.html",
-   "sha256": "60e4cdd9a0a1ff9a169cb2e835875c128d39fcf549fd1e7440636b0162f6f658"
+   "sha256": "9b67b6ee4b6ecfc0751cd8931940e73dd20db6da912db1709900b89325bdc7c8"
   },
   {
    "path": "journal/access-parking/index.html",
-   "sha256": "67324de475495393e1f930a117c7b50273dc5110fc754df2451e71925f7d8635"
+   "sha256": "1b7faab760dd40070707d7ce04102dc324a58b7ca66558e3ac5bfe076b9e0fa8"
   },
   {
    "path": "journal/bleach-shukumou-kyosei-soudan-young/index.html",
-   "sha256": "9f5ed6ec9977ef95e61f2ebe161a8ea251e36eac5864561fe441b83b38bce65e"
+   "sha256": "c939bcade9319c70bc9aa6a32c20e96aa05d73b44796c2e06c76022981761bbe"
   },
   {
    "path": "journal/color-first-counseling-glow/index.html",
-   "sha256": "35a0906ac82b8552a9748e4b3f821a6a6436da22e50faa6fda27a06621302a89"
+   "sha256": "88ec29ea95e3c051dee976bc2838d0b8738294b6a5f5dc32163b959b6af320f1"
   },
   {
    "path": "journal/first-perm-counseling-glow/index.html",
-   "sha256": "3e5127eb974f8ae1258b5482d0cedb9588e14c72fd8ad1fe3ccc536140a0f955"
+   "sha256": "18e0fa010ff4aace20d3ef730aa568c5ea8917b8a2dce14bf9e61e188d87e677"
   },
   {
    "path": "journal/first-salon-counseling/index.html",
-   "sha256": "ee97d66a81daba96713275f12c37f74c6c9b03875543ca74cd065a50b36fe218"
+   "sha256": "a1cc5c38aa6d3f724d38c2fa17b6e75060e1260cb9e54807d0493010d701627f"
   },
   {
    "path": "journal/fuyu-kansou-pasa-young/index.html",
-   "sha256": "4653a0fe3d568806a21007d70abd68aa3a89483201f02a66ba39758a035677fd"
+   "sha256": "2d474267b73fb0ffd9fc46ae282dd5dd1929cc53dc4a7a1887c44668800382b7"
   },
   {
    "path": "journal/fuyu-odekake-style-young/index.html",
-   "sha256": "b1d420c053946c49012d81c3052c4b994601ddb30c0615fe110703f7457d7fc9"
+   "sha256": "4f3474d83ebc871736765a0ebaf9171e99b1bb20ff99e845a568cf14a0509caa"
   },
   {
    "path": "journal/hair-iron-kizu-asa-young/index.html",
-   "sha256": "c304228c0236d4ef3e2c695c6f0f02cefe624d9269159176ed456332166b9bbf"
+   "sha256": "b7b261303b91038c9f3c494af96479a2fd97d0967f3b6696779ed2c497f2d981"
   },
   {
    "path": "journal/hair-quality-erabikata-young/index.html",
-   "sha256": "cc1c0d7cfb486a2fc0674b07453097b305fe7e925ffa4df1adb1a61eb9a27944"
+   "sha256": "29282b6335bc2d6c43220f919bc424ae91e76abe14908ceb670184000924323f"
   },
   {
    "path": "journal/hair-set-seijinshiki-glow/index.html",
-   "sha256": "795cea59ec7dd49b80015db0814b64741604205b8a8363dcb3fff0558dc2c270"
+   "sha256": "dae23eacef9ad22cb783491ce78051e072b80a1df515628feab4227dcf7b705b"
   },
   {
    "path": "journal/head-spa-first-time-young/index.html",
-   "sha256": "1c8bb69a1aa949892ed074aed64830561232dd8dbdb071989de7ccccf49b62de"
+   "sha256": "bea27c550b1d84e8de7baa3acec74791e4c4858d89544ce8ecb10720b6bd3a3d"
   },
   {
    "path": "journal/highlight-top-only-young/index.html",
-   "sha256": "15af50f7b28c8fcc35a1356a252598e65313b96e2be129ad2aac0e30b11d1667"
+   "sha256": "f9b83b913eebd987c566f2c4d30764e0680e79af340e80ae71a76c5626af9e8f"
   },
   {
    "path": "journal/home-hair-care-cota-store-glow/index.html",
@@ -398,7 +402,11 @@
   },
   {
    "path": "journal/index.html",
-   "sha256": "753920f888f9f4c5f33b07034e99a6ea4930d003ee211d85679e65981520dfa6"
+   "sha256": "37a4d8a0c58dd9d76f8dc7d6259bfe57ba1d7c64aae48439a48e3f194664355b"
+  },
+  {
+   "path": "journal/kamiiro-rule-fuyuyasumi-young/index.html",
+   "sha256": "0513708cf17dbd83a60e1f20658733857b48fae2675865ff817089bf817d627e"
   },
   {
    "path": "journal/kuse-hiroga-straight-young/index.html",
@@ -406,31 +414,31 @@
   },
   {
    "path": "journal/maegami-cut-soudan-young/index.html",
-   "sha256": "2220d51714b0511c42894be57adb7de80b7b0d5d00a523827793920ff56aa655"
+   "sha256": "079d69d612e567d88416bea928e4ae1a1cc0c7788c7ff446358c16eed151fe02"
   },
   {
    "path": "journal/menu-kumiawase-cut-shampoo-young/index.html",
-   "sha256": "69611557a42089f8f084e0729972fe073620ffe20cb224ac8eb2a676e4f3d0fe"
+   "sha256": "aeb8e2da66aa27f8097f9dac715e0e2e88291717fc9ee39d41424504f2c95a27"
   },
   {
    "path": "journal/nenmatsu-nenshi-2026-2027/index.html",
-   "sha256": "7b14ee9fe659b1a7fe6f2a3abda057f8cd3bd25853411e2c58abf77d10eda25b"
+   "sha256": "42e1d84a97283b07cb81e570e2d6c8330c004d797a8e3a5a9663892c923ab912"
   },
   {
    "path": "journal/nobashikake-matomaranai-young/index.html",
-   "sha256": "6bb6543f492bffbdfa485135fe742086496b99eb21c09810ae0b36bacba8d024"
+   "sha256": "33273655ffce006a0daec8ecaede01c436da98ad529a93e726d8c31fec906b42"
   },
   {
    "path": "journal/odekake-live-oshikatsu-hair-young/index.html",
-   "sha256": "b9d0df4a83f6f2bd841c8f1ae7487d079d8dcbfc3d88d423c3c0379ef45ab2d8"
+   "sha256": "9cb623570e5248b6d1203b4665f145e15b2c5e6acd55b3a74838c403b0c71944"
   },
   {
    "path": "journal/serum-color-fuyu-young/index.html",
-   "sha256": "518896c8287002606ac5b7328dba8659806531e914c68e1be99d70c452171cdd"
+   "sha256": "fd163a66129d6dd1b8b4ac47c2d42def3925233da82d69ed1e4309cc2ac6e33f"
   },
   {
    "path": "journal/short-layer-asa-raku/index.html",
-   "sha256": "37eb2dd079e3e0a6e5bce86b319609983198a09143db1837966f1633d3a65010"
+   "sha256": "d93242bc280be49d976f00299a1d305ad5ee8174f7258990fb6015290993b9e6"
   },
   {
    "path": "journal/sugao-care-young/index.html",
@@ -438,15 +446,15 @@
   },
   {
    "path": "journal/tenpan-campaign-2026-12/index.html",
-   "sha256": "4fbd0da771c48676ed5004e4c21d657f85f5d114a36184835092f9f21172be84"
+   "sha256": "bc512b3fa05b888930e89a9daea6d412653463d5b0b4d1640bd7c99cb809ac20"
   },
   {
    "path": "llms-full.txt",
-   "sha256": "e228addfd9c30db71fab67cd0803a5238d505d221a2bd74e388fa29806c2ce91"
+   "sha256": "3623a5bd5fd35fbcca20e23831418c3e163bd467bb51dc7bf2598c3193866107"
   },
   {
    "path": "llms.txt",
-   "sha256": "de15d719c5121738787c09c02f65d90d052b024e14b0e587407996e918624830"
+   "sha256": "0445fbf5818f4ac3ddfab4f3430bf2f93786772810ac684b00f1fbd81d5518c1"
   },
   {
    "path": "men/index.html",
@@ -470,7 +478,7 @@
   },
   {
    "path": "sitemap-gl.xml",
-   "sha256": "a5369dad561f9dd73da3d3bc65b69a6bad6cc42ce096d334d3a0ccd3c321b9cf"
+   "sha256": "35dbb34439f8f79c634f9ed6c529b0e58626a37566ad0d1c910eba9826b41222"
   },
   {
    "path": "straight/index.html",
@@ -486,7 +494,7 @@
   },
   {
    "path": "young/index.html",
-   "sha256": "8eba0cc8fc45c884eb31d2cff2ef09a434757ad43dfc7c029c18347628beb731"
+   "sha256": "35a1d30e672735017ee1b882940a06a155992f2d339f699740ae46942f170170"
   }
  ]
 }
