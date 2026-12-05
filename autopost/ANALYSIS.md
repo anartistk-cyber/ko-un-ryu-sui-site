@@ -271,3 +271,16 @@
 - 検証: sitemap 47URL／vite build／prerender／publish-gate すべて終了コード0。
 - 数字（Search Console・GA4）は未取得。
 - 次回: 土曜は体験・見学。
+
+## 実行ログ 2026-12-05（土・自動実行）
+- 曜日／テーマ：土＝体験・見学／ゲスト体験（お客様の立場でサロンを確かめる）。今週の軸「冬のうるおい・乾燥」は体験テーマに無理なく結べないため触れず、効果の言及もしていない。
+- 準備: origin/main に揃えて作業（add_repo/register_repo_rootのツールは無く、スコープ済みのためそのまま）。
+- 調査: WebSearchはこの回は未実施（無人実行・既存の調査結果を踏襲）。taiken-guide（体験の全体）・cast-taiken-1jikan-minikata（キャスト体験）・lesson-taiken-yoru-minikata（レッスン体験）と重複しないよう、未単独で扱っていないゲスト体験に絞った。他2サイトにゲスト体験の同テーマ記事なし。
+- 記事追加: guest-taiken-okyakusama-no-tachiba-minikata ／ 狙い: 美容室 ゲスト体験 サロン見学 美容学生 高校生 ／ 事実はFACTS.mdのみ（ヘッドスパ＋ブロー7,700円・カラー＋ブロー7,700円〜・キャスト体験5時間/謝礼5,000円・レッスン体験19:20〜20:20・選考 見学→面接→採用・営業9:00〜20:00/定休月火不定休/最終受付18:00）。店舗・所要時間・予約方法・高校生の参加可否は未確認のため「見学・相談／公式LINEで案内」とした。
+- タグ: 行雲流水／美容師求人／サロン見学／美容師体験／ゲスト体験／美容学生／高校生（7個）。
+- 画像・動画: バナー（make-banner）＋本文写真1枚（glow受付）＋動画1本（glow受付・glow店内・FLOWCLOUD店内の写真から約15秒・251KB・AI生成なし）。
+- カバー済みテーマに追加: guest-taiken-okyakusama-no-tachiba-minikata（体験・見学／ゲスト体験）
+- 既存記事改善: 日曜ではないため週次レビューなし。Instagram投稿・下書きは作らない（11/22指示）。本文でInstagram採用アカウントを案内。
+- 検証: sitemap 48URL／vite build／prerender／publish-gate すべて通過。
+- 数字（Search Console・GA4）は未取得。
+- 次回: 日曜は地域・暮らし＋週次レビュー。
