@@ -284,3 +284,22 @@
 - 検証: sitemap 48URL／vite build／prerender／publish-gate すべて通過。
 - 数字（Search Console・GA4）は未取得。
 - 次回: 日曜は地域・暮らし＋週次レビュー。
+
+## 実行ログ 2026-12-06（日・自動実行）
+- 曜日／テーマ：日＝地域・暮らし／月・火が定休の暮らし方（平日休みの見方）。今週の軸「冬のうるおい・乾燥」は暮らしテーマに無理なく結べないため触れていない。
+- 準備: origin/main に揃えて作業（add_repo/register_repo_rootのツールは無く、スコープ済みのためそのまま）。`npm ci` を実施。
+- 調査: WebSearchはこの回は未実施（無人実行・既存の調査結果を踏襲）。izumiotsu-kurashi-hataraku-minikata（駅近・休み・住まい）・kyujitsu-yukyu-minikata（休日・有給）・kurashikata-kotsuhi-yachin-hojo-minikata（交通費・家賃補助）と重複しないよう、定休（月・火）と平日休みの暮らし・家族への伝え方に絞った。
+- 記事追加: getsuyou-kayou-teikyu-kurashi-minikata ／ 狙い: 美容師 定休日 平日休み 泉大津 求人 ／ 事実はFACTS.mdのみ（定休 毎週月・火〈不定休あり〉・完全週休2日制・年間休日104日・年末年始4日・有給6か月後10日〜・営業9:00〜20:00・最終受付18:00・早番遅番・駅からの距離・交通費または家賃補助1万円・社会保険完備・平均勤続6.0年・有給取得率100%〈2025年度〉）。休みの希望の出し方・運用は未確認のため「見学・相談時にご案内」とした。平日休みの良し悪しは一般論として「人それぞれ」にとどめ、断定していない。
+- タグ: 行雲流水／美容師求人／泉大津／泉州／平日休み／定休日／保護者（7個）。
+- 画像・動画: バナー（make-banner）＋本文写真1枚（夜の外観）＋動画1本（FLOWCLOUD外観・glow受付・夜の外観の写真から約15秒・261KB・AI生成なし）。
+- カバー済みテーマに追加: getsuyou-kayou-teikyu-kurashi-minikata（地域・暮らし／月火定休と平日休みの暮らし）
+- 週次レビュー（既存記事の改善）: ①kyujitsu-yukyu-minikata ②nenmatsu-hataraku-kakunin-minikata のctasに新記事を追加（内部リンク）。FACTSとの照合：月20時間／90名／19:00最終受付などの古い表記は記事本文に該当なし（「年中無休」は注意喚起の文脈のみ）。dateは変更なし。
+- EFFECT_CHECKS: 今回は判定日が来た行の判定に必要なSearch Console・GA4の数字が未取得（クラウドのみの実行）。判定は行わず「判断保留」扱いで、Chrome接続の回に取り直す。新記事の1行を同表に追加。
+- Instagram投稿・下書きは作らない（11/22指示）。本文で採用Instagram（@ko_un_ryu_sui.recruit）を案内。
+- 検証: sitemap 49URL／vite build／prerender／publish-gate すべて終了コード0。
+- 数字（Search Console・GA4）は未取得（クラウドのみの実行）。推測しない。
+
+### 今週の振り返り（11/30〜12/6）
+- 追加記事: shuukatsu-nagare-jiki-minikata（月）／kyoiku-hiyo-koshuhi-minikata（火）／teate-9kirei-gekkyu-minikata（木）／guest-taiken-okyakusama-no-tachiba-minikata（土）／getsuyou-kayou-teikyu-kurashi-minikata（日）の計5本。曜日テーマ・タグ・画像1＋動画1を毎回付けた。
+- 検索・閲覧の数字は未取得。次の週（12/7〜）の軸は「年末年始の予約と営業」（採用は年末年始の休み・働き方：FACTSにある範囲）。
+- 来週の改善案: ①年末年始休暇4日・営業の記事は既存の nenmatsu-hataraku-kakunin-minikata と被らない切り口に ②FAQに定休・平日休みの記事リンク ③Chrome接続時にSC・GA4を曜日テーマ別に集計し、EFFECT_CHECKSの判定日が来た行を判定。
