@@ -46,6 +46,7 @@
 | 2026-12-05 | 土 | 採用 | 体験・見学（ゲスト体験：お客様の立場でサロンを確かめる） | guest-taiken-okyakusama-no-tachiba-minikata | 美容室 ゲスト体験 サロン見学 | #行雲流水 #サロン見学 #美容師体験 #ゲスト体験 | taiken-guide / cast-taiken-1jikan-minikata / lesson-taiken-yoru-minikata。Instagram(@ko_un_ryu_sui.recruit)を本文で案内 |
 | 2026-12-05 | 土 | glow | スタイル・おでかけ（冬休み前の髪色：学校・バイトの髪色ルールがあるときの相談のしかた） | kamiiro-rule-fuyuyasumi-young | 泉大津 髪色 校則 バイト 冬休み カラー | #ヘアスタイル #ヘアカラー #glow泉大津 #泉大津美容室 | 内部リンク：highlight-top-only-young・serum-color-fuyu-young・color-first-counseling-glow・first-salon-counseling・nenmatsu-nenshi-2026-2027・/color/。Instagram(@glow_.osaka)を本文で案内 |
 | 2026-12-06 | 日 | 採用 | 地域・暮らし（月・火が定休の暮らし方・平日休みの見方） | getsuyou-kayou-teikyu-kurashi-minikata | 美容師 定休日 平日休み 泉大津 | #行雲流水 #平日休み #定休日 #泉大津 | 内部リンク：kyujitsu-yukyu-minikata・izumiotsu-kurashi-hataraku-minikata・hogosha-biyoushi-shuushoku-shinpai・/area。Instagram(@ko_un_ryu_sui.recruit)を本文で案内 |
+| 2026-12-07 | 月 | 採用 | 就職活動の見方（免許が取得見込みの段階での就活） | menkyo-shutoku-mikomi-shuukatsu-minikata | 美容学生 国家試験 就職活動 取得見込み | #行雲流水 #就活 #取得見込み #国家試験 | 内部リンク：shuukatsu-nagare-jiki-minikata・kengaku-hikaku-memo-minikata・taiken-guide・/recruit/student・/recruit/newgrad。Instagram(@ko_un_ryu_sui.recruit)を本文で案内 |
 
 ## 要確認（食い違い・未確認の事実）
 （なし）

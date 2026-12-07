@@ -303,3 +303,16 @@
 - 追加記事: shuukatsu-nagare-jiki-minikata（月）／kyoiku-hiyo-koshuhi-minikata（火）／teate-9kirei-gekkyu-minikata（木）／guest-taiken-okyakusama-no-tachiba-minikata（土）／getsuyou-kayou-teikyu-kurashi-minikata（日）の計5本。曜日テーマ・タグ・画像1＋動画1を毎回付けた。
 - 検索・閲覧の数字は未取得。次の週（12/7〜）の軸は「年末年始の予約と営業」（採用は年末年始の休み・働き方：FACTSにある範囲）。
 - 来週の改善案: ①年末年始休暇4日・営業の記事は既存の nenmatsu-hataraku-kakunin-minikata と被らない切り口に ②FAQに定休・平日休みの記事リンク ③Chrome接続時にSC・GA4を曜日テーマ別に集計し、EFFECT_CHECKSの判定日が来た行を判定。
+
+## 実行ログ 2026-12-07（月・自動実行）
+- 曜日／テーマ：月＝就職活動の見方／免許が取得見込みの段階での就活（国家試験の前に見学・体験から動く考え方）。今週の軸「年末年始の予約と営業」は就活テーマに無理なく結べないため触れていない（既存の shuukatsu-nagare・kengaku-hikaku-memo と被らない切り口）。
+- 準備: origin/main に揃えて作業（add_repo/register_repo_rootのツールは無く、スコープ済みのためそのまま）。`npm ci` を実施。
+- 調査: WebSearchはこの回は未実施（無人実行・既存の調査結果を踏襲）。他2サイトの直近タイトルと被りなし。
+- 記事追加: menkyo-shutoku-mikomi-shuukatsu-minikata ／ 狙い: 美容学生 国家試験 前 就職活動 取得見込み サロン見学 ／ 事実はFACTS.mdのみ（応募資格 美容師免許〔取得見込みを含む〕・選考 見学→面接→採用・履歴書・説明会/採用試験は体験会参加者対象・体験の内容と謝礼・2027年度新卒3名・営業9:00〜20:00/定休月火不定休・年間休日104日・早番遅番・新卒月給の内訳）。国家試験の日程・取得見込みでの手続き・入社時期との関わりは未確認のため書かず「見学・相談時にご案内」とした。
+- タグ: 行雲流水／美容師求人／美容学生／就活／取得見込み／国家試験／新卒（7個）。
+- 画像・動画: バナー（make-banner）＋本文写真1枚（研修サロン）＋動画1本（研修サロン・FLOWCLOUD店内・glow店内の写真から約15秒・315KB・AI生成なし）。
+- カバー済みテーマに追加: menkyo-shutoku-mikomi-shuukatsu-minikata（就職活動／免許が取得見込みの段階での進め方）
+- 既存記事改善: 日曜ではないため週次レビューなし。Instagram投稿・下書きは作らない（11/22指示）。本文で採用Instagramを案内。
+- 検証: sitemap 50URL／vite build／prerender／publish-gate すべて通過。
+- 数字（Search Console・GA4）は未取得（クラウドのみの実行）。
+- 次回: 火曜は教育・技術。
