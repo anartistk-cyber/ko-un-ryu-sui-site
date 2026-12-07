@@ -1368,9 +1368,9 @@ html.cv-off main>:is(.worry-section,.who-section,.statement-section,.vision-sect
 .exp-steps li:nth-child(1) { background: #ffe3ee; transform: rotate(-1.6deg); }
 .exp-steps li:nth-child(2) { background: #fff5c2; transform: rotate(1.2deg); }
 .exp-steps li:nth-child(3) { background: #e6dcff; transform: rotate(-1deg); }
-.exp-steps li:nth-child(4) { color: #fff; background: var(--hot); transform: rotate(1.6deg); }
+.exp-steps li:nth-child(4) { color: #fff; background: #d02a66; transform: rotate(1.6deg); }
 .exp-steps li:not(:last-child)::after { content: ""; position: absolute; top: 50%; right: -23px; width: 0; height: 0; border-top: 9px solid transparent; border-bottom: 9px solid transparent; border-left: 14px solid var(--ink); transform: translateY(-50%); }
-.exp-steps small { color: #c2476a; font-size: 13px; font-weight: 700; letter-spacing: .06em; }
+.exp-steps small { color: #b0305a; font-size: 13px; font-weight: 700; letter-spacing: .06em; }
 .exp-steps li:nth-child(4) small { color: #fff; }
 .exp-steps b { font-size: clamp(17px, 1.9vw, 23px); font-weight: 700; line-height: 1.45; }
 .exp-steps li:first-child b, .exp-steps li:last-child b { font-size: clamp(26px, 3vw, 38px); line-height: 1.2; }
