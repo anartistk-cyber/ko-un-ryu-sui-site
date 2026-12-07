@@ -51,6 +51,7 @@
 | Instagram プロフィール（リンク欄） | `https://ko-un-ryu-sui.com/?utm_source=instagram&utm_medium=social&utm_campaign=bio` | – |
 | Instagram ストーリーズのリンク | `https://ko-un-ryu-sui.com/?utm_source=instagram&utm_medium=social&utm_campaign=story` | – |
 | LINE公式アカウント（リッチメニュー） | `https://ko-un-ryu-sui.com/?utm_source=line&utm_medium=social&utm_campaign=richmenu` | – |
+| LINE公式（行雲流水＝採用）のキーワード返信（見学・体験・応募の案内。2026-12-07 案・OK 32 のあとに開始） | `https://ko-un-ryu-sui.com/match/?utm_source=line&utm_medium=social&utm_campaign=kw_kengaku`（kw_taiken／kw_oubo も同じ形） | – |
 | LINE公式アカウント（一斉配信） | `https://ko-un-ryu-sui.com/?utm_source=line&utm_medium=social&utm_campaign=broadcast_202611` | – |
 | LINE公式（採用）のあいさつメッセージ（2026-11-09 開始） | `https://ko-un-ryu-sui.com/?utm_source=line&utm_medium=social&utm_campaign=greeting` | – |
 | LINE公式（採用）のビジネスプロフィール Webサイト欄（2026-11-09 開始） | `https://ko-un-ryu-sui.com/?utm_source=line&utm_medium=social&utm_campaign=profile` | – |

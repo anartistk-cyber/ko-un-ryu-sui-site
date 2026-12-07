@@ -6,7 +6,7 @@
 文面は診断ページの文章だけを使う（新しい事実・数字・効果の保証は足さない）。
 使い方：python3 autopost/type-shindan-art/gen_types_hub.py（診断の TYPES やキャラクターを直したときだけ作り直す）
 """
-import html, json, os, re, shutil
+import html, json, os, re, shutil, urllib.parse
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 ART = os.path.join(ROOT, "autopost", "type-shindan-art")
@@ -25,6 +25,8 @@ TITLE = "美容師の8タイプ（ジョブ）一覧｜特徴・強み・向い�
 DESC = "美容師タイプ診断でわかる8つのジョブ（タイプ）を一覧に。星の魔法使い・薬剤の発明家・色彩の絵師など、それぞれの特徴、強み、向いている環境、気をつけたいことをまとめました。自分のタイプは無料の診断（20問・約2分）で。"
 DIAG = "/type-shindan/?utm_source=types&utm_medium=site&utm_campaign=type_list"
 VISIT = "/match/?utm_source=types&utm_medium=site&utm_campaign=type_list"
+# 診断なしで、そのタイプの結果カードを受け取る（行雲流水LINEの「診断結果：○○」の合言葉。2026-12-07）
+LINE_ENTRY = "https://line.me/R/oaMessage/%40512rmwnk/?"
 
 
 def section(t):
@@ -37,6 +39,8 @@ def section(t):
 <h3>強み</h3><ul>{lis(t['strong'])}</ul>
 <h3>向いている環境</h3><ul>{lis(t['fit'])}</ul>
 <h3>気をつけたいこと</h3><p>{e(t['care'])}</p>
+<a class="btn ghost lc" data-lt="{e(t['key'])}" href="{LINE_ENTRY}{urllib.parse.quote('診断結果：' + t['key'])}" target="_blank" rel="noopener">このタイプのカードを公式LINEで見る</a>
+<p class="note">診断なしで、このタイプのカード（必殺技・強み・相性）が届きます。無料です。</p>
 </section>"""
 
 
@@ -98,6 +102,7 @@ li{{margin:2px 0}}
 .job{{font-size:13px;font-weight:700;color:var(--deep)}}
 .catch{{font-weight:700;font-size:15px;text-wrap:balance}}
 .note{{font-size:12px;color:var(--muted)}}
+.lc{{color:#06a84a;border-color:#06c755}}
 a:focus-visible{{outline:3px solid var(--deep);outline-offset:3px}}
 section[id]{{scroll-margin-top:12px}}
 </style>
@@ -120,6 +125,7 @@ section[id]{{scroll-margin-top:12px}}
 <p class="note">株式会社行雲流水（FLOWCLOUD・glow／大阪府泉大津市）の採用サイトの診断です。回答は個人を特定しない形で記録します（<a href="/privacy">プライバシーポリシー</a>）。</p>
 </section>
 </div>
+<script>document.querySelectorAll('a[data-lt]').forEach(function(a){{a.addEventListener('click',function(){{try{{gtag('event','type_shindan_hub_line',{{shindan_type:a.dataset.lt}})}}catch(e){{}}}})}})</script>
 </body>
 </html>
 """
