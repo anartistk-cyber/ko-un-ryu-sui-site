@@ -402,14 +402,16 @@ const QS=[
 /* 「今の働き方」2問（休み・成長）は、いま現場で働いている人向け。給与・評価とお客様の時間の2問は、学生に答えにくいため外し、代わりに「得意なこと」2問を前半に置いた（2026-12-07）。学生・これから／現場を離れている／復帰を考えている人には聞かない（2026-12-07）。
    「あなたのこと」を先に聞き、最後の1問（今の気持ち）で飛ばすかを決める。 */
 const WORK0=QS.findIndex(q=>q.s==='働き方');
+const EXPQ=QS.findIndex(q=>q.o[0].v[0]==='exp');
 function skipWork(a){const e=a[QS.findIndex(q=>q.o[0].v[0]==='exp')],m=a[QS.findIndex(q=>q.o[0].v[0]==='mind')];return e===0||e===4||m===3||m===4}
 const $=id=>document.getElementById(id);
 let i=0,ans=[];
 function show(id){['intro','quiz','result'].forEach(s=>$(s).hidden=(s!==id));document.body.classList.toggle('res',id==='result');if(id!=='result')$('stickyLine').hidden=true;window.scrollTo(0,0)}
 function render(){
   const Q=QS[i];
-  $('qsec').textContent=Q.s;$('qnum').textContent=(i+1)+' / '+QS.length;
-  $('bar').style.width=(i/QS.length*100)+'%';
+  const e=ans[EXPQ],tot=(e===0||e===4)?WORK0:QS.length;
+  $('qsec').textContent=Q.s;$('qnum').textContent=(i+1)+' / '+tot;
+  $('bar').style.width=(i/tot*100)+'%';
   $('qtext').textContent=Q.q;
   const box=$('opts');box.innerHTML='';box.className='opts'+(Q.o.length>6?' many':'');
   Q.o.forEach((o,n)=>{const b=document.createElement('button');b.type='button';b.className='opt';b.textContent=o.t;
