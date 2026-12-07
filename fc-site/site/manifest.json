@@ -18,7 +18,7 @@
   },
   {
    "path": "company/index.html",
-   "sha256": "6ba2087abfb609d818b5585e41a0dd89e689855681008fbb97de9a6be8dff781"
+   "sha256": "20635b451e21e6a2762188dbd0ace9ef32f9fd6fa674329e191911dd95fffdd5"
   },
   {
    "path": "cota-products/index.html",
@@ -306,7 +306,7 @@
   },
   {
    "path": "index.html",
-   "sha256": "ecdd826b53a3244bace29d6968c8967764257b78cae12ecfa77d0772f38a981f"
+   "sha256": "56cd4359393a6feb37235ebe235dca8bfb693d2b9f43fa6c244674750247a871"
   },
   {
    "path": "llms-full.txt",
