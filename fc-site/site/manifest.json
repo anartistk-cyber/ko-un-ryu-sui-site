@@ -18,7 +18,7 @@
   },
   {
    "path": "company/index.html",
-   "sha256": "749120e6b606fabab57d8651a6733962a85730b2d890f0655ac910a4d5aa06e6"
+   "sha256": "6ba2087abfb609d818b5585e41a0dd89e689855681008fbb97de9a6be8dff781"
   },
   {
    "path": "cota-products/index.html",
@@ -55,6 +55,10 @@
   {
    "path": "fc/icon-512.png",
    "sha256": "9b9da1906aa6c2cdeef1a034733b4ba893a9fc5eb70cf049d2924c026a72e27d"
+  },
+  {
+   "path": "fc/img/card-atama-betatsuki-nioi-40-50.jpg",
+   "sha256": "f9a448e90a60f7a9a4f5ed7d2a9267b4f904e1b5439012b3e3bab9d7db62e74e"
   },
   {
    "path": "fc/img/card-hairset-soudan-40-50.jpg",
@@ -286,7 +290,7 @@
   },
   {
    "path": "hair-care-40-50/index.html",
-   "sha256": "83f5f9d353fe9e8756d700e1c4a9aaca5e1146a04397260b6550ccb2a60d2096"
+   "sha256": "2b0833aafdff70a6f685074fc66ccdeaaca12f3e70e74f7af3974d257825d2e0"
   },
   {
    "path": "hair-donation/index.html",
@@ -302,15 +306,15 @@
   },
   {
    "path": "index.html",
-   "sha256": "b86ee6145d8ce64332831f8111b07c143a7a047432d33cac39cee3dc2024e6e9"
+   "sha256": "ecdd826b53a3244bace29d6968c8967764257b78cae12ecfa77d0772f38a981f"
   },
   {
    "path": "llms-full.txt",
-   "sha256": "47a84e2a65d5ee000df0f4b41218ab22e91d1fc40ef5052844839fa73778c6b1"
+   "sha256": "241e7c2ed974a8413ba64ce732b6236840efcf99ca58a9f3589c0b79bd5ce609"
   },
   {
    "path": "llms.txt",
-   "sha256": "ce5df1001924ea806b10b993fc9bc80eaedbdee468711c7da38ac15176eb520d"
+   "sha256": "8f8de5c1933ee670ea65eb514257fb3da6e7516e7d40a3681587866603895ce1"
   },
   {
    "path": "men/index.html",
@@ -341,8 +345,12 @@
    "sha256": "a1a3fc5773d8c1aab4364ab438d4bbc3dc5deee32d1ac74418f20ea0d32e52ea"
   },
   {
+   "path": "salon-blog/atama-betatsuki-nioi-40-50/index.html",
+   "sha256": "185d36e5bb0d2d0261fb39dceff91a355a1a8c41d4a9d27d2c7d7738bed3b051"
+  },
+  {
    "path": "salon-blog/color-taishoku-40-50/index.html",
-   "sha256": "8dab0cc35292a8bf4626af40d631ffff70c0bb01dd863c9ebc3057f2c1596cf6"
+   "sha256": "ecbbc0621d606779f450f5ba0913e59f3b716af28f7a9ab89472b70273b0ae3b"
   },
   {
    "path": "salon-blog/cut-erabikata-izumiotsu-40-50/index.html",
@@ -358,11 +366,11 @@
   },
   {
    "path": "salon-blog/hairset-soudan-nenmatsu-40-50/index.html",
-   "sha256": "f87243d2b3919d690af297424be3bf186f837f3827303ed594810af249aaeb3e"
+   "sha256": "abf82c9d472f4c94e9026858f92859b3ebde8ea2c3b14a20510d1372578187bc"
   },
   {
    "path": "salon-blog/hari-koshi-hosoi-ke-40-50/index.html",
-   "sha256": "593bf02de2bdfd0e98969257c721220fe4bacf8c5b3783517de320f94c0122d8"
+   "sha256": "958b51cb572f501cff6ff76adf88921a5c7bfc7fca7d2dadad743212f2ace80a"
   },
   {
    "path": "salon-blog/headspa-erabikata-40-50/index.html",
@@ -378,7 +386,7 @@
   },
   {
    "path": "salon-blog/index.html",
-   "sha256": "faf010aa50652628f7d1deefb0359fb10017cb32740386d83746dd4055269cb2"
+   "sha256": "88aa40232cde9e513554e92e2fec3b1e7f096013c0721fa90b7bed34b4ac4a48"
   },
   {
    "path": "salon-blog/kuse-uneri-straight-40-50/index.html",
@@ -386,31 +394,31 @@
   },
   {
    "path": "salon-blog/kyugyobi-2026-11-12/index.html",
-   "sha256": "3723afcd3eb369eae1082b540acb2385e99f1622133ee33c162acc9931e14a76"
+   "sha256": "d36eda5485e29e4ff9980aa070e6852d8aef2c2364cf53b2a7a5f4ffd102aa2b"
   },
   {
    "path": "salon-blog/nenmatsu-hair-plan-40-50/index.html",
-   "sha256": "e0cb0aa84e3e5e46e90c82d2504969292306760e22ce2ebe04124ae79f3ae6d3"
+   "sha256": "49e26c66a3ec7088ebe007628200346d2a7176bb15d10307fbb75aa0e80e4956"
   },
   {
    "path": "salon-blog/nenmatsu-nenshi-2026-2027/index.html",
-   "sha256": "6647295a349d2561eb07be102a7a747f9cbc4418ca03d3f99353b084f589a705"
+   "sha256": "3abbf632ec03541d0790586c4cb3f27c664eb0e730c8174a46682455558ea7de"
   },
   {
    "path": "salon-blog/nenmatsu-yoyaku-kangaekata-40-50/index.html",
-   "sha256": "6d2dda9f9eb35ad4e5631d71b09ef7e2683f88428eaf8b64882715acbfd49bcc"
+   "sha256": "c8fd1861c6ba3b8150e27f1b828dfa05def2011f5ec9f54372e9bcc4309770a8"
   },
   {
    "path": "salon-blog/serum-color-40-50/index.html",
-   "sha256": "a6b292d9f47ff234c48d41c8c0e978d1686b02c58a2282d5cd0b1569abdb2868"
+   "sha256": "130f8821e8edbb2914a930388c0a1041b4306c75a7018a643a03443b46934123"
   },
   {
    "path": "salon-blog/shiraga-ne-moto-40-50/index.html",
-   "sha256": "19aab37450a98c103fa42de5e38ed42bd78384edebd8421a38323dd08dfe5a93"
+   "sha256": "9f511577b788330c8b864c688ebeb1c911db60b0211821139c17033574375e2e"
   },
   {
    "path": "salon-blog/tenpan-campaign-2026-12/index.html",
-   "sha256": "badb7592d93665628059d0ce570238df2a29168da545c78d4f688e79f785ca34"
+   "sha256": "86db1d970ee8f3ab1b74101b067b722091e269aad7b8b62fe8b9586e7a5500cb"
   },
   {
    "path": "salon-blog/toppe-peta-volume-40-50/index.html",
@@ -418,7 +426,7 @@
   },
   {
    "path": "salon-blog/treatment-erabikata-40-50/index.html",
-   "sha256": "3ae20beea1b8e9809fbf47aec15c3575c2d7ccf390867ec4f59d9ef06b8d34a0"
+   "sha256": "0a3a9575576ed59df391da27a8687c7326b73251b7e934556c289883a3e6708f"
   },
   {
    "path": "salon-blog/tsuya-nakunatta-40-50/index.html",
@@ -426,11 +434,11 @@
   },
   {
    "path": "salon-blog/yoyaku-junbi-40-50/index.html",
-   "sha256": "939addc12eabf2e13f24217856c67a6db72783d9dc41351df3a90ae3a42d8f76"
+   "sha256": "e0cf950c7de7e74bcd3b9251b259e0e8f2b182f1b9748bc8728ccacaff85d115"
   },
   {
    "path": "sitemap-fc.xml",
-   "sha256": "b2e5e505933ee4b8b4a0a6d29d30438982c581e40374c70098cb7bbc23deebf4"
+   "sha256": "ba79ddc3c4f2656747c0a8ead9195b0948e164c6c811756cc8312220fa3e00fa"
   },
   {
    "path": "straight/index.html",
