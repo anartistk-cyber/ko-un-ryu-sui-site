@@ -71,6 +71,7 @@
 ## 6. 引っ越し後に足すこと
 
 - `autopost/EFFECT_CHECKS.md` に1行（判定日 12/7 ごろ）：「切り替え後の受付が取りこぼしなく動いている（LINE 通知の件数と管理画面の件数が一致）」。
+  - 12/7 10:2x の確認：`/api/health` ok／管理画面はログイン画面のため件数は未取得（藤津さんの数字待ち）／GA4 の recruit_form_start・recruit_lead_saved は引っ越し前も 0 で比べられない（詳細は EFFECT_CHECKS の該当行）。旧アプリは 12/1 に停止済み。
 - 毎日の「外部アプリが開けるか」の見張りに `/api/health`（`ok:true`）も加える。
 - `autopost/REQUEST_CHATGPT_2026-11-22_match-line-template.md` は役目終了（ChatGPT への依頼は不要になる）。
 
