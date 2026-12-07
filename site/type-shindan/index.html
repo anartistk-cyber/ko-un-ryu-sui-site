@@ -221,6 +221,12 @@ body.res .wrap{padding-bottom:100px}
 .srow:not(.lock) b{color:var(--ink)}
 .srow.lock{color:var(--muted);font-size:13px}
 .srow.lock b{font-weight:700;letter-spacing:.12em}
+.tk{border:2px solid var(--deep);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:8px;background:rgba(255,255,255,.6)}
+.tkk{margin:0;font-family:"DotGothic16",var(--display);font-size:14px;color:var(--deep);letter-spacing:.06em}
+.tkl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.tkl li{font-size:14px;line-height:1.7}
+.tkl b{display:block;font-family:var(--display);font-weight:900;font-size:15px;line-height:1.5}
+.tkl span{display:block;font-size:13px;color:var(--muted);line-height:1.6}
 .nb{border:2px solid var(--deep);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;background:rgba(255,255,255,.6)}
 .nbk{margin:0;font-family:"DotGothic16",var(--display);font-size:14px;color:var(--deep);letter-spacing:.06em}
 .nbrow{display:flex;gap:12px;align-items:center}
@@ -270,6 +276,10 @@ body.res .wrap{padding-bottom:100px}
       <div class="rtitle"><p class="job" id="rJob"></p><h2 id="rName"></h2><p class="catch" id="rCatch"></p></div>
       <div class="axrow" id="axChips" aria-label="あなたの3つの軸"></div>
       <p class="note axnote" id="axNote"></p>
+      <div class="tk" id="tkBlock" hidden>
+        <p class="tkk">あなたの「得意」</p>
+        <ul class="tkl" id="tkList"></ul>
+      </div>
       <div class="lineblock" id="linecard">
         <p class="nxline" id="nxLine"></p>
         <a class="btn line big jsline" id="lineBtn" data-p="main" href="https://line.me/R/ti/p/%40512rmwnk" target="_blank" rel="noopener">あなたのカードをLINEで受け取る ▶</a>
@@ -311,7 +321,7 @@ body.res .wrap{padding-bottom:100px}
         <summary>項目ごとのアドバイスを見る</summary>
         <ul class="wlist" id="gList"></ul>
       </details>
-      <p class="note">休み・成長・評価・お客様との時間の4問から出した目安です。ふり返りポイントは、ご自身で確かめてみてください。◎ 良い　○ まずまず　△ 気をつけたい　× 見直したい</p>
+      <p class="note">休みと成長の2問から出した目安です。ふり返りポイントは、ご自身で確かめてみてください。◎ 良い　○ まずまず　△ 気をつけたい　× 見直したい</p>
     </div>
     <div class="card" id="chooseCard" hidden>
       <h3>お店を選ぶときに、確かめたい4つのこと</h3>
@@ -378,17 +388,17 @@ const QS=[
   {s:'タイプ',q:'目標の立て方は？',o:TWO('ワクワクする方へまず動く','数字や計画から逆算する','z')},
   {s:'タイプ',q:'仕事の進め方は、どちらに近い？',o:FOUR('ひとり派（自分のペースで集中）','チーム派（みんなで動く）','u')},
   {s:'タイプ',q:'施術のスタイルは、どちらに近い？',o:FOUR('スピード派（テンポよく）','ていねい派（じっくり）','v')},
+  {s:'得意なこと',q:'得意なことに近いのは？',o:PF('tk1',['手先を使う細かい作業（ものづくり・アレンジなど）','人の話を聞いて、気持ちによりそうこと','みんなを笑顔にしたり、場を盛り上げたりすること','コツコツ練習して、少しずつ上達すること','新しいものを調べたり、試したりすること'])},
+  {s:'得意なこと',q:'友だちや家族に、よく言われるのは？',o:PF('tk2',['「器用だね」','「話しやすいね・聞き上手だね」','「センスいいね」','「しっかりしてるね・まじめだね」','「明るいね・一緒にいると楽しい」'])},
   {s:'あなたのこと',q:'あなたの職種（めざす職種）は？',o:PF('job',['美容師','アイリスト','エステ','ネイリスト','レセプション','その他'])},
   {s:'あなたのこと',q:'希望の働き方は？',o:PF('emp',['正社員','パート・アルバイト','業務委託','まだ決めていない'])},
   {s:'あなたのこと',q:'この仕事の経験年数は？',o:PF('exp',['学生・これから','1〜3年','4〜9年','10年以上','今は現場を離れている'])},
   {s:'あなたのこと',q:'働いている（働きたい）エリアは？',o:PF('area',['泉大津・和泉・高石・忠岡','岸和田・貝塚','泉佐野・熊取・泉南・阪南','堺','大阪市内','東大阪・八尾・南河内','北大阪（豊中・吹田・高槻など）','兵庫','京都・奈良・滋賀','和歌山','そのほかの地域'])},
   {s:'あなたのこと',q:'今の気持ちに近いのは？',o:PF('mind',['今のお店で続けたい','良いお店があれば話を聞いてみたい','転職を考えている','復帰・再開を考えている','今は学生です'])},
   {s:'働き方',q:'今、休みはとれていますか？',o:LV(['しっかりとれている','まあまあとれている','あまりとれていない','ほとんどとれていない'])},
-  {s:'働き方',q:'この1年、自分の成長を感じますか？',o:LV(['とても感じる','少し感じる','あまり感じない','止まっている気がする'])},
-  {s:'働き方',q:'頑張りは、給与や評価に反映されていますか？',o:LV(['されている','まあまあされている','あまりされていない','まったくされていない'])},
-  {s:'働き方',q:'お客様一人にかけられる時間は？',o:LV(['十分ある','まあまあある','少し足りない','まったく足りない'])}
+  {s:'働き方',q:'この1年、自分の成長を感じますか？',o:LV(['とても感じる','少し感じる','あまり感じない','止まっている気がする'])}
 ];
-/* 「今の働き方」4問は、いま現場で働いている人向け。学生・これから／現場を離れている／復帰を考えている人には聞かない（2026-12-07）。
+/* 「今の働き方」2問（休み・成長）は、いま現場で働いている人向け。給与・評価とお客様の時間の2問は、学生に答えにくいため外し、代わりに「得意なこと」2問を前半に置いた（2026-12-07）。学生・これから／現場を離れている／復帰を考えている人には聞かない（2026-12-07）。
    「あなたのこと」を先に聞き、最後の1問（今の気持ち）で飛ばすかを決める。 */
 const WORK0=QS.findIndex(q=>q.s==='働き方');
 function skipWork(a){const e=a[QS.findIndex(q=>q.o[0].v[0]==='exp')],m=a[QS.findIndex(q=>q.o[0].v[0]==='mind')];return e===0||e===4||m===3||m===4}
@@ -406,10 +416,10 @@ function render(){
   $('backBtn').hidden=(i===0);
 }
 function score(a){
-  const r={x:0,y:0,z:0,u:0,v:0,w:0,exp:0,area:0,mind:0,job:0,emp:0};
-  a.forEach((n,k)=>{const [key,val]=QS[k].o[n].v;if(['exp','area','mind','job','emp'].includes(key))r[key]=val;else r[key]+=val});
+  const r={x:0,y:0,z:0,u:0,v:0,w:0,exp:0,area:0,mind:0,job:0,emp:0,tk1:0,tk2:0};
+  a.forEach((n,k)=>{const [key,val]=QS[k].o[n].v;if(['exp','area','mind','job','emp','tk1','tk2'].includes(key))r[key]=val;else r[key]+=val});
   r.type=(r.x>0?'T':'H')+(r.y>0?'C':'S')+(r.z>0?'F':'L');
-  r.work=a.length>WORK0;r.pct=r.work?Math.round(r.w/12*100):null;
+  r.work=a.length>WORK0;r.pct=r.work?Math.round(r.w/(3*(QS.length-WORK0))*100):null;
   const rest=a[QS.findIndex(q=>q.q.indexOf('休みはとれて')>=0)];
   r.fit=(r.x>0&&r.y>0&&(r.exp===3||r.exp===4))?'gyomu':((rest>=2||r.exp===5||r.mind===4)?'part':'sei');
   return r;
@@ -425,9 +435,7 @@ function finish(){
     :r.pct>=25?'無理が続いている可能性があります。「項目ごとのアドバイス」の△・×から1つ選び、今月中にお店へ相談してみましょう。'
     :'かなり負担がかかっています。まずは休みの確保を優先し、「項目ごとのアドバイス」を見て項目を紙に書き出して、信頼できる人に相談してください。';
   const WADV=[['休み','休みはとれて',['しっかり休めています。この休み方を続けられるシフトを守りましょう。','おおむね休めています。連休を月に1回入れると、回復がぐっと楽になります。','休みが足りていません。まず「週に2日の休み」と「毎日の休憩時間」がとれているかを確かめ、足りない方を店長に相談してみましょう。','ほとんど休めていない状態です。今月中に、休日数と営業後の練習時間を書き出して、お店と話す場をつくりましょう。'],['休憩時間がちゃんととれているか','週に2日は休みがきっちりあるか']],
-    ['成長','成長を感じ',['この1年でしっかり伸びています。次に身につけたい技術を1つ決めると、勢いが続きます。','少しずつ伸びています。月に1回、仕上がりの写真を見返すと、伸びが見えやすくなります。','成長を感じにくい時期です。3か月で身につけたい技術を1つだけ決め、練習日を先に予定へ入れましょう。','止まっている感覚が続いています。教えてくれる人や講習など、学べる環境があるかを見直す時期です。'],['レッスン時間がとれているか','昇格のチャンスが与えられているか','講習や勉強会があるか']],
-    ['評価','給与や評価',['頑張りが評価に反映されています。評価の基準を言葉にしておくと、後輩にも伝えられます。','ある程度は反映されています。次の昇給や歩合の条件を、一度確認しておきましょう。','反映が弱いと感じています。指名数やリピート率など、自分の数字を3か月分まとめて面談で伝えましょう。','評価に納得できていない状態です。評価の基準が数字や書面で示されているかを確かめ、無ければ基準を聞いてみましょう。'],['成長のチャンスが与えられているか','お給料に反映されているか','任されている仕事が増えているか']],
-    ['お客様との時間','かけられる時間',['お客様に十分な時間をかけられています。その強みを、カウンセリングや提案にも生かしましょう。','おおむね時間をとれています。初めてのお客様だけ枠を10分長くすると、満足につながりやすくなります。','時間が少し足りていません。予約枠の長さやメニューの組み方を、一度見直してもらいましょう。','時間がまったく足りていません。1日に担当する人数の上限を、お店と相談して決めるのがおすすめです。'],['時間単価を考えた濃い接客ができているか','お客様にとって価値のある仕事ができているか']]];
+    ['成長','成長を感じ',['この1年でしっかり伸びています。次に身につけたい技術を1つ決めると、勢いが続きます。','少しずつ伸びています。月に1回、仕上がりの写真を見返すと、伸びが見えやすくなります。','成長を感じにくい時期です。3か月で身につけたい技術を1つだけ決め、練習日を先に予定へ入れましょう。','止まっている感覚が続いています。教えてくれる人や講習など、学べる環境があるかを見直す時期です。'],['レッスン時間がとれているか','昇格のチャンスが与えられているか','講習や勉強会があるか']]];
   $('gList').innerHTML='';WADV.forEach(w=>{if(!r.work)return;const n=ans[QS.findIndex(q=>q.q.indexOf(w[1])>=0)];const li=document.createElement('li');const mk=document.createElement('span');mk.className='mk';mk.textContent='◎○△×'[n];const tx=document.createElement('span');const bb=document.createElement('b');bb.textContent=w[0];tx.appendChild(bb);tx.appendChild(document.createTextNode(w[2][n]));const ck=document.createElement('span');ck.className='ck';const ch=document.createElement('em');ch.textContent='ふり返りポイント';ck.appendChild(ch);w[3].forEach(c=>{const d=document.createElement('span');d.textContent='□ '+c;ck.appendChild(d)});tx.appendChild(ck);li.appendChild(mk);li.appendChild(tx);$('gList').appendChild(li)});
   const JOBS=['','美容師','アイリスト','エステ','ネイリスト','レセプション','その他'],EMPS=['','正社員','パート・アルバイト','業務委託','まだ決めていない'];
   const chosen={1:'sei',2:'part',3:'gyomu'}[r.emp];const fk=chosen||r.fit;
@@ -439,6 +447,15 @@ function finish(){
   let nb='';if(near.length){const ch=r.type.split('');ch[near[0]]={T:'H',H:'T',C:'S',S:'C',F:'L',L:'F'}[ch[near[0]]];nb=ch.join('')}
   $('axNote').textContent=nb?'「'+AXW[near[0]][0]+'」と「'+AXW[near[0]][1]+'」がほぼ同じ強さ。もうひとつの顔もあるタイプです。':'3つの軸がすべて、はっきり出ました。';
   $('nbBlock').hidden=!nb;
+  /* あなたの「得意」（2026-12-07）：前半で答えた2問を、そのまま結果に出す。タイプの判定には使わない。 */
+  const TK1=['手先を使う細かい作業','人の話を聞いて、気持ちによりそうこと','みんなを笑顔にしたり、場を盛り上げたりすること','コツコツ練習して、少しずつ上達すること','新しいものを調べたり、試したりすること'],
+    TK1U=['細かい技術（カット・カラー・ネイル・アレンジ）で生きる力です。','カウンセリングや、お客様との信頼づくりで生きる力です。','接客や、お店の雰囲気づくりで生きる力です。','基礎練習を重ねて、技術を伸ばしていく場面で生きる力です。','新メニューや、トレンドの提案で生きる力です。'],
+    TK2U=['細かい技術の仕上がりで、器用さが生きます。','カウンセリングで、聞き上手がいちばんの武器になります。','スタイル提案やデザインで、センスが生きます。','基礎の積み重ねと、お客様からの信頼で、まじめさが生きます。','接客や、後輩とのやりとりで、明るさが力になります。'];
+  $('tkList').innerHTML='';
+  if(r.tk1&&r.tk2){const mkTk=(h,t)=>{const li=document.createElement('li'),b=document.createElement('b'),sp=document.createElement('span');b.textContent=h;sp.textContent=t;li.appendChild(b);li.appendChild(sp);$('tkList').appendChild(li)};
+    mkTk('得意：'+TK1[r.tk1-1],'美容の仕事では、'+TK1U[r.tk1-1]);
+    mkTk('まわりから：'+QS.find(q=>q.o[0].v[0]==='tk2').o[r.tk2-1].t,'美容の仕事では、'+TK2U[r.tk2-1])}
+  $('tkBlock').hidden=!(r.tk1&&r.tk2);
   if(nb){const P=TYPES[nb];$('nbImg').src=IMG[nb];$('nbName').textContent=P.job+'（'+P.name+'）';$('nbWhy').textContent='「'+AXW[near[0]][0]+'」と「'+AXW[near[0]][1]+'」のどちらにも近いあなたの、もうひとつの顔です。'}
   const CD=CARD[r.type];$('sAttr').textContent=CD[0];$('sJan').textContent=CD[1];$('sMove').textContent=CD[2];
   $('nxLine').textContent=(r.mind===5||r.exp===1)?'学生アルバイト（高校1年生〜専門学校2年生・月1回〜）や体験のことも、LINEでそのまま質問できます。'
@@ -450,9 +467,9 @@ function finish(){
   $('kira').hidden=!KIRA;$('kira').className='kira k'+kira;
   if(KIRA){$('kiraT').textContent='✨ '+KIRA[0]+'\nが出ました！';$('kiraN').textContent=KIRA[1]+'の当たりです。LINEで受け取ると、キラキラ仕様のカードが届きます。'}
   const word='診断結果：'+T.key+(kira?'★'+kira:'');
-  try{gtag('event','type_shindan_result',{shindan_type:T.key,shindan_fit:fk,shindan_job:JOBS[r.job],shindan_emp:EMPS[r.emp],shindan_exp:r.exp,shindan_area:r.area,shindan_mind:r.mind,shindan_pct:r.work?r.pct:undefined,shindan_work:r.work?1:0,shindan_close:near.length,shindan_sub:nb?TYPES[nb].key:'',shindan_kira:kira})}catch(e){}
+  try{gtag('event','type_shindan_result',{shindan_type:T.key,shindan_fit:fk,shindan_job:JOBS[r.job],shindan_emp:EMPS[r.emp],shindan_exp:r.exp,shindan_area:r.area,shindan_mind:r.mind,shindan_pct:r.work?r.pct:undefined,shindan_work:r.work?1:0,shindan_close:near.length,shindan_tk1:r.tk1||undefined,shindan_tk2:r.tk2||undefined,shindan_sub:nb?TYPES[nb].key:'',shindan_kira:kira})}catch(e){}
   try{const lab=k=>{const q=QS.find(q=>q.o[0].v[0]===k);return q?q.o[r[k]-1].t:''};let src='';try{const sp=new URLSearchParams(location.search);src=[sp.get('utm_source'),sp.get('utm_medium'),sp.get('utm_campaign')].filter(Boolean).join('/').replace(/[^A-Za-z0-9_\-./]/g,'').slice(0,50)||(document.referrer?new URL(document.referrer).hostname:'')}catch(e){}
-    const row=[T.key,FIT[0],JOBS[r.job],EMPS[r.emp],lab('exp'),lab('area'),lab('mind'),r.work?r.pct:'',r.x,r.y,r.z,'B'+ans.map(n=>n==null?'-':n).join(''),src,r.u,r.v,kira,nb?TYPES[nb].key:''].join('|');
+    const row=[T.key,FIT[0],JOBS[r.job],EMPS[r.emp],lab('exp'),lab('area'),lab('mind'),r.work?r.pct:'',r.x,r.y,r.z,'C'+ans.map(n=>n==null?'-':n).join(''),src,r.u,r.v,kira,nb?TYPES[nb].key:''].join('|');
     fetch('https://docs.google.com/forms/d/e/1FAIpQLSeEWqVmExOEPJsUID_S4ugpzDwXjbgbrrrVMba0HGVwpdnGPQ/formResponse',{method:'POST',mode:'no-cors',body:new URLSearchParams({'entry.1969466246':row})}).catch(()=>{})}catch(e){}
   const lineUrl='https://line.me/R/oaMessage/%40512rmwnk/?'+encodeURIComponent(word);$('lineMsg').textContent=word;document.querySelectorAll('.jsline').forEach(a=>{a.href=lineUrl});
   if(nb){$('nbBtn').href='https://line.me/R/oaMessage/%40512rmwnk/?'+encodeURIComponent('診断結果：'+TYPES[nb].key)}
