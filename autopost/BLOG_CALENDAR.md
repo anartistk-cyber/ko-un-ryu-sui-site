@@ -48,6 +48,7 @@
 | 2026-12-06 | 日 | 採用 | 地域・暮らし（月・火が定休の暮らし方・平日休みの見方） | getsuyou-kayou-teikyu-kurashi-minikata | 美容師 定休日 平日休み 泉大津 | #行雲流水 #平日休み #定休日 #泉大津 | 内部リンク：kyujitsu-yukyu-minikata・izumiotsu-kurashi-hataraku-minikata・hogosha-biyoushi-shuushoku-shinpai・/area。Instagram(@ko_un_ryu_sui.recruit)を本文で案内 |
 | 2026-12-07 | 月 | 採用 | 就職活動の見方（免許が取得見込みの段階での就活） | menkyo-shutoku-mikomi-shuukatsu-minikata | 美容学生 国家試験 就職活動 取得見込み | #行雲流水 #就活 #取得見込み #国家試験 | 内部リンク：shuukatsu-nagare-jiki-minikata・kengaku-hikaku-memo-minikata・taiken-guide・/recruit/student・/recruit/newgrad。Instagram(@ko_un_ryu_sui.recruit)を本文で案内 |
 | 2026-12-07 | 月 | FLOWCLOUD | 髪のお悩み解決（頭皮のベタつき・におい：洗い方・乾かし方の見直し・ヘッドスパの相談のしかた） | atama-betatsuki-nioi-40-50 | 頭皮 ベタつき におい 40代 50代 / 泉大津 ヘッドスパ | #髪のお悩み #40代ヘアケア #50代ヘアケア #ヘッドスパ #FLOWCLOUD | 内部リンク：home-hair-care-cota-store・fuyu-hirogari-matomaranai-40-50・nenmatsu-yoyaku-kangaekata-40-50 |
+| 2026-12-08 | 火 | 採用 | 教育・技術（2年目の学び：ウィッグ60スタイル・モニター80名） | nenme-wig-60-monitor-80-minikata | 美容師 2年目 教育 ウィッグ モニター | #行雲流水 #美容師の成長 #レッスン #2年目 | 内部リンク：one-year-debut-curriculum・fuyu-cut-wig-renshu-minikata・kyoiku-hiyo-koshuhi-minikata。Instagram(@ko_un_ryu_sui.recruit)を本文で案内 |
 
 ## 要確認（食い違い・未確認の事実）
 （なし）
