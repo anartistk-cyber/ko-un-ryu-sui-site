@@ -1393,3 +1393,23 @@ html.cv-off main>:is(.worry-section,.who-section,.statement-section,.vision-sect
   .exp-steps li:nth-child(4) i { animation: expBounce 1.8s ease-in-out infinite; }
 }
 @keyframes expBounce { 0%, 100% { transform: rotate(10deg) translateY(0); } 50% { transform: rotate(-6deg) translateY(-5px); } }
+
+/* 2026-12-09 スマホの読みやすさ・押しやすさ（見た目は変えず、小さすぎる文字と細いリンクだけ広げる）
+   ・日本語の注意書き・補足は 12px 以上、英字の飾りラベルは 10px 以上
+   ・フッターやヘッダーの小さなリンクは、押せる高さ（約40px）を確保
+   ・求人ページの冒頭リード文（.job-detail-lead）が、見出し用の英字ラベル（10px・字間広め）の規則に巻き込まれていたのを直す */
+.job-detail-hero > p.job-detail-lead { margin: 0 0 30px; color: #405c5d; font-family: inherit; font-size: clamp(14px, 3.7vw, 17px); letter-spacing: .02em; line-height: 2.05; }
+.contact-form-note, .contact-note, .form-status, .staff-slots small, .hero-visual-caption small, .quote-card small,
+.application-links p, .contact-email small, .contact-form-heading small, .job-detail-apply > div > span,
+.guideline-intro span, .leader-career { font-size: 12px; }
+.contact-form label b, .contact-form label em { font-size: 11px; }
+.fact-label, .salon-gallery small, .salon-art small, .training-photo-grid figcaption span, .team-photo-grid figcaption span,
+.guideline-title p, .contact-form-heading > span, .prelaunch-grid span, .job-detail-facts span,
+.job-detail-split-list > div > span, .vision-map figcaption, .salon-title-row span, .brand-sub { font-size: 10px; }
+.privacy-footer { font-size: 11px; }
+.privacy-footer .sub-official { gap: 0 22px; }
+.privacy-footer .sub-official a, .privacy-footer > a, .footer-bottom a { display: inline-block; padding: 8px 0; }
+.privacy-back { font-size: 12px; min-height: 44px; }
+.blog-toc ol { gap: 0; }
+.blog-toc a { display: inline-block; padding: 6px 0; }
+.blog-others a { display: block; padding: 8px 0; }
