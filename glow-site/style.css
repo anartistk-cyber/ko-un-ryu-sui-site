@@ -614,3 +614,6 @@ body[data-pg]:not([data-pg=home]) .ph .wrap::before{font-size:36px}
 .hn-s{margin-top:1px;color:var(--ink);font-weight:400;font-size:12.5px;line-height:1.6}
 .hn .nw{white-space:nowrap}
 .hn-a::after{content:"›";position:absolute;right:4px;top:50%;transform:translateY(-50%);color:var(--ctad);font-weight:400;font-size:24px;line-height:1}
+/* 2026-12-09 スマホの押しやすさ：小さなリンクの「押せる範囲」だけ広げる（見た目・行間は変えない）
+   パンくず（トップ ＞ …）のリンクは高さ13pxだったので、上下に10pxずつ足し、同じ分のマイナス余白で行間を保つ。 */
+.bc a { display: inline-block; padding: 10px 4px; margin: -10px -4px; }
