@@ -4,6 +4,7 @@ import { faqItems } from "../data/faq";
 import { ContactForm } from "../components/ContactForm";
 import { track, trackClick } from "../lib/track";
 import { MATCH_ENTRY } from "../lib/match";
+import { BOOK_ENTRY } from "../lib/book";
 import { lineConsultHref } from "../lib/line";
 import { MatchCta, LineCta, MatchStrip, TypeHeroCard } from "../components/MatchCta";
 import {
@@ -90,7 +91,7 @@ const commonRows = [
   ["雇用形態", "正社員"],
 ];
 const commonTail = [
-  ["勤務時間", <>シフト制／週5勤務／1日実働8時間。早番 8:30〜17:30、遅番 11:30〜20:30（休憩60分）。固定残業15時間／月（超過分は別途支給）。出勤前の準備・朝礼・片付け・練習の勤怠の扱い：勤務時間内として扱います</>],
+  ["勤務時間", <>シフト制／週5勤務／1日実働8時間。早番 8:30〜17:30、遅番 11:30〜20:30（休憩60分）。固定残業24時間／月（超過分は別途支給）。出勤前の準備・朝礼・片付け・練習の勤怠の扱い：勤務時間内として扱います</>],
   ["休日・休暇", <>完全週休2日制（シフト制）。年間休日104日／年末年始休暇4日（12/31・1/1〜1/3）／年次有給休暇：入社6か月以降、10日〜（合計の年間休日は118日〜）。産前・産後休暇、育児休暇、時短勤務の適用条件は求人ごとにご確認ください。</>],
   ["福利厚生", <>社会保険は雇用形態・勤務条件に応じて加入します（加入は法令の定めに従います）。健康診断、奨学金返済サポート（あり。対象・金額・期間は要相談）、歓迎会・合宿などの社内行事。</>],
   ["教育", "営業中のレッスン、コタアカデミー（入社1年間 週1日）、会社が推進する講習費は基本全額会社負担。"],
@@ -98,7 +99,7 @@ const commonTail = [
 const stylistRows = [
   ["仕事内容", "カウンセリング、カット、カラー、パーマ、シャンプー等の施術／予約管理／SNSを活用したスタイル発信／備品管理／店内清掃"],
   ...commonRows,
-  ["給与", <>月給（Jrスタイリスト）290,000円〜／（スタイリスト）320,000円〜／（Topスタイリスト）390,000円〜／（Greatスタイリスト）520,000円〜／（アーティスト）620,000円〜。各区分は指名技術売上等の条件で決まります（指名技術売上は税抜で集計。集計期間・判定方法：要相談）。入社時の等級：要相談。月給には固定残業代30,000円（15時間分）を含みます。基本給240,000円と固定残業代は全区分共通で、区分ごとの差は歩合手当です（Jrスタイリストは20,000円〜）。月給に加えて、全区分で交通費または家賃補助（一律10,000円・要相談）を支給します。固定残業代の超過分は別途支給します。</>],
+  ["給与", <>月給（Jrスタイリスト）290,000円〜／（スタイリスト）320,000円〜／（Topスタイリスト）390,000円〜／（Greatスタイリスト）520,000円〜／（アーティスト）620,000円〜。各区分は指名技術売上等の条件で決まります（指名技術売上は税抜で集計。集計期間・判定方法：要相談）。入社時の等級：要相談。月給には固定残業代40,000円（24時間分）を含みます。基本給230,000円と固定残業代は全区分共通で、区分ごとの差は歩合手当です（Jrスタイリストは20,000円〜）。月給に加えて、全区分で交通費または家賃補助（一律10,000円・要相談）を支給します。固定残業代は時間外労働の有無にかかわらず支給し、24時間を超える時間外労働分は別途支給します。</>],
   ["手当・賞与", <>交通費または家賃補助（一律1万円・要相談）。手当の例：インスタ手当（フォロワー100人ごとに200円）、集客手当（自力で新規1人につき1,500円）、5ゴール手当、9キレイ手当、エンゲージメント手当（入社3年目以降、年2,000円UP）。いずれも支給条件によります。賞与は年2回（10月・4月）、目標達成などの条件によります。</>],
   ...commonTail,
 ];
@@ -106,7 +107,7 @@ const stylistRows = [
 const assistantRows = [
   ["仕事内容", "サロン内施術アシスタント業務全般、受付・電話対応、レッスンと並行したデビュー準備。"],
   ...commonRows,
-  ["給与", <>月給 270,000円〜（コンシェルジュ・アイリスト）。月給270,000円は、基本給240,000円＋固定残業代30,000円（15時間分）。これに交通費または家賃補助（一律1万円・要相談）が加わり、総支給は280,000円〜です。固定残業代の超過分は別途支給。試用期間はなく、6か月の有期雇用として採用します。</>],
+  ["給与", <>2027年4月入社：月給 270,000円〜（コンシェルジュ・アイリスト）。月給270,000円は、基本給230,000円＋固定残業代40,000円（24時間分）。これに交通費または家賃補助（一律1万円・要相談）が加わり、総支給は280,000円〜です。固定残業代は時間外労働の有無にかかわらず支給し、24時間を超える時間外労働分は別途支給します。試用期間はなく、6か月の有期雇用として採用します。</>],
   ["手当・賞与", <>手当の例：インスタ手当（フォロワー100人ごとに200円）、集客手当（自力で新規1人につき1,500円）、5ゴール手当（レッスン・7S・SNS・店販・ケア）、9キレイ手当、エンゲージメント手当。いずれも評価基準によります（支給開始時期：入社後）。賞与は年2回（10月・4月）、オール金賞手当（賞与）を含め、目標達成などの条件によります。</>],
   ...commonTail,
 ];
@@ -127,12 +128,12 @@ const curriculumRows = [
 ];
 
 const payRows = [
-  ["コンシェルジュ", "月給 270,000円〜 ＋ 手当 ＋ 交通費または家賃補助 10,000円（一律・要相談）（※固定残業代3万円〈15時間分〉含む）（アイリストも同様）"],
-  ["Jrスタイリスト（指名技術売上 16万円〜）", "月給 290,000円〜 ＋ 手当 ＋ 交通費または家賃補助 10,000円（一律・要相談）（※固定残業代3万円〈15時間分〉含む）"],
-  ["スタイリスト（同 71万円〜）", "月給 320,000円〜 ＋ 手当 ＋ 交通費または家賃補助 10,000円（一律・要相談）（※固定残業代3万円〈15時間分〉含む）"],
-  ["Topスタイリスト（同 111万円〜）", "月給 390,000円〜 ＋ 手当 ＋ 交通費または家賃補助 10,000円（一律・要相談）（※固定残業代3万円〈15時間分〉含む）"],
-  ["Greatスタイリスト（同 151万円〜）", "月給 520,000円〜 ＋ 手当 ＋ 交通費または家賃補助 10,000円（一律・要相談）（※固定残業代3万円〈15時間分〉含む）"],
-  ["アーティスト（同 191万円〜）", "月給 620,000円〜 ＋ 手当 ＋ 交通費または家賃補助 10,000円（一律・要相談）（※固定残業代3万円〈15時間分〉含む）"],
+  ["コンシェルジュ", "月給 270,000円〜 ＋ 手当 ＋ 交通費または家賃補助 10,000円（一律・要相談）（※固定残業代4万円〈24時間分〉含む）（アイリストも同様）"],
+  ["Jrスタイリスト（指名技術売上 16万円〜）", "月給 290,000円〜 ＋ 手当 ＋ 交通費または家賃補助 10,000円（一律・要相談）（※固定残業代4万円〈24時間分〉含む）"],
+  ["スタイリスト（同 71万円〜）", "月給 320,000円〜 ＋ 手当 ＋ 交通費または家賃補助 10,000円（一律・要相談）（※固定残業代4万円〈24時間分〉含む）"],
+  ["Topスタイリスト（同 111万円〜）", "月給 390,000円〜 ＋ 手当 ＋ 交通費または家賃補助 10,000円（一律・要相談）（※固定残業代4万円〈24時間分〉含む）"],
+  ["Greatスタイリスト（同 151万円〜）", "月給 520,000円〜 ＋ 手当 ＋ 交通費または家賃補助 10,000円（一律・要相談）（※固定残業代4万円〈24時間分〉含む）"],
+  ["アーティスト（同 191万円〜）", "月給 620,000円〜 ＋ 手当 ＋ 交通費または家賃補助 10,000円（一律・要相談）（※固定残業代4万円〈24時間分〉含む）"],
   ["各種手当", "インスタ手当（フォロワー100人につき200円）／集客手当（自力新規1人につき1,500円）／5ゴール手当／9キレイ手当／エンゲージメント手当（入社3年目以降、年2,000円UP）"],
   ["賞与・表彰", "賞与 年2回（10月・4月）、目標達成による。表彰制度あり。"],
 ];
@@ -339,7 +340,7 @@ export default function Home() {
 
   return (
     <div className="site-shell" onClick={trackClick}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"岸和田・堺・和泉など、泉大津以外から通えますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"勤務地は泉大津市のFLOWCLOUDとglowです。岸和田・高石・和泉・堺・泉佐野・貝塚など南大阪・泉州エリアから通う方も、お住まいと通勤手段を伺って一緒に確認します。\"}}, {\"@type\": \"Question\", \"name\": \"どの美容専門学校の学生でも相談できますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"学校名は問いません。通信課程など対象か分からない場合も、お問い合わせください。\"}}, {\"@type\": \"Question\", \"name\": \"年間休日と有給休暇はどうなりますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"年間休日は104日、年末年始休暇は4日です。年次有給休暇は入社6か月以降に10日〜付与され、合計の年間休日は118日〜になります。\"}}, {\"@type\": \"Question\", \"name\": \"社会保険はありますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"社会保険完備です（健康保険〈介護保険を含む〉、厚生年金保険、雇用保険、労災保険）。\"}}, {\"@type\": \"Question\", \"name\": \"給与に残業代は含まれますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"コンシェルジュの月給は270,000円〜（基本給240,000円＋固定残業代30,000円〈15時間分〉）で、これに交通費または家賃補助10,000円が加わり総支給280,000円〜です。固定残業代の超過分は別途支給します。\"}}, {\"@type\": \"Question\", \"name\": \"試用期間はありますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"正社員の募集では試用期間はなく、6か月の有期雇用として採用します。\"}}, {\"@type\": \"Question\", \"name\": \"応募前にサロンを見学できますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"サロン見学・相談を受け付けています。公式LINEまたはメールフォームからご連絡ください。\"}}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"岸和田・堺・和泉など、泉大津以外から通えますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"勤務地は泉大津市のFLOWCLOUDとglowです。岸和田・高石・和泉・堺・泉佐野・貝塚など南大阪・泉州エリアから通う方も、お住まいと通勤手段を伺って一緒に確認します。\"}}, {\"@type\": \"Question\", \"name\": \"どの美容専門学校の学生でも相談できますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"学校名は問いません。通信課程など対象か分からない場合も、お問い合わせください。\"}}, {\"@type\": \"Question\", \"name\": \"年間休日と有給休暇はどうなりますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"年間休日は104日、年末年始休暇は4日です。年次有給休暇は入社6か月以降に10日〜付与され、合計の年間休日は118日〜になります。\"}}, {\"@type\": \"Question\", \"name\": \"社会保険はありますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"社会保険完備です（健康保険〈介護保険を含む〉、厚生年金保険、雇用保険、労災保険）。\"}}, {\"@type\": \"Question\", \"name\": \"給与に残業代は含まれますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"コンシェルジュの月給は270,000円〜（基本給230,000円＋固定残業代40,000円〈24時間分〉）で、これに交通費または家賃補助10,000円が加わり総支給280,000円〜です。固定残業代は時間外労働の有無にかかわらず支給し、24時間を超える時間外労働分は別途支給します。\"}}, {\"@type\": \"Question\", \"name\": \"試用期間はありますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"正社員の募集では試用期間はなく、6か月の有期雇用として採用します。\"}}, {\"@type\": \"Question\", \"name\": \"応募前にサロンを見学できますか。\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"サロン見学・相談を受け付けています。公式LINEまたはメールフォームからご連絡ください。\"}}]}" }} />
       <header className={`site-header ${scrolled ? "site-header-scrolled" : ""}`}>
         <a className="brand" href="#top" aria-label="行雲流水 採用サイト トップへ">
           <img src={logoPath} alt="株式会社 行雲流水 ko-un-ryu-sui ロゴ" {...imgDims(logoPath)} />
@@ -379,7 +380,7 @@ export default function Home() {
                 <a className="button button-primary" href="/?c=visit#contact" data-track="visit" data-placement="hero">サロン見学を相談する <ArrowRight size={17} aria-hidden="true" /></a>
                 <a className="button button-quiet" href="#jobs" data-track="consult" data-placement="hero">自分に合う募集を見る <ArrowDownLine /></a>
               </div>
-              <p className="hero-source-note">2027年度 新卒美容師3名募集。中途・パート・学生アルバイトの募集条件もご案内しています。<br />年度・人数・募集状態は年度により異なります</p>
+              <p className="hero-source-note">2027年度 新卒美容師3名募集。中途・パート・学生アルバイトの募集条件もご案内しています。<br />年度・人数・募集状態は年度により異なります<br /><a href={BOOK_ENTRY} target="_blank" rel="noopener noreferrer" data-track="book" data-placement="hero" style={{ display: "inline-block", padding: "8px 0", textDecoration: "underline" }}>2028年4月入社の方は、デジタルパンフレット（WEB版）へ</a></p>
             </div>
             <div className="hero-visual hero-visual-photo">
               <picture>
@@ -467,7 +468,7 @@ export default function Home() {
               <li><small>3年で</small><b>100万スタイリスト<br />システム</b></li>
               <li><small>お給料</small><b>34万円〜<i aria-hidden="true">♪</i></b></li>
             </ol>
-            <p className="exp-note">※ 初任給27万円〜は、固定残業代3万円（15時間分、超過分は別途支給）を含む月給です。別途、交通費または家賃補助（一律1万円・要相談）があります。お給料34万円〜は、月給27万円に9キレイ手当7万円（指名技術売上91〜110万円の区分）を加えた金額です。1年でのデビュー、3年で100万スタイリストは目標で、全員の保証ではありません。手当は指名技術売上などの条件によります（集計期間・判定方法：要相談）。</p>
+            <p className="exp-note">※ 初任給27万円〜は、固定残業代4万円（24時間分、超過分は別途支給）を含む月給です。別途、交通費または家賃補助（一律1万円・要相談）があります。お給料34万円〜は、月給27万円に9キレイ手当7万円（指名技術売上91〜110万円の区分）を加えた金額です。1年でのデビュー、3年で100万スタイリストは目標で、全員の保証ではありません。手当は指名技術売上などの条件によります（集計期間・判定方法：要相談）。</p>
           </div>
           <div className="exp-lead">
             <h3>キャスト体験・レッスン体験・ゲスト体験、<br className="sp-only" />選べます。</h3>
@@ -663,7 +664,7 @@ export default function Home() {
           <figure className="curriculum-chart"><img src="/images/curriculum-chart-2027.png" width={1100} height={825} alt="デビューを目指すカリキュラム表。1年生コンシェルジュは月25時間、2年生Jrスタイリストは月25時間" loading="lazy" /><figcaption>デビューを目指すカリキュラム（月ごとの内容）</figcaption></figure>
           <div className="info-stack">
             <InfoBlock num="A" en="CURRICULUM" title="教育カリキュラム" rows={curriculumRows} />
-            <InfoBlock num="B" en="PAY &amp; CAREER STEPS" title="給与・キャリアステップ" rows={payRows} note="職種・等級ごとの月給は固定残業代（15時間／月）を含む目安で、交通費または家賃補助（一律1万円・要相談）は別に加わります。昇格は指名技術売上などに応じます。" />
+            <InfoBlock num="B" en="PAY &amp; CAREER STEPS" title="給与・キャリアステップ" rows={payRows} note="職種・等級ごとの月給は固定残業代（24時間／月）を含む目安で、交通費または家賃補助（一律1万円・要相談）は別に加わります。昇格は指名技術売上などに応じます。" />
           </div>
         </section>
 
@@ -909,7 +910,7 @@ export default function Home() {
       <footer className="site-footer">
         <div className="footer-top">
           <div className="footer-brand"><img loading="lazy" decoding="async" src={logoPath} alt="株式会社 行雲流水 ko-un-ryu-sui ロゴ" {...imgDims(logoPath)} /><p>FLOWCLOUD / glow 採用サイト</p></div>
-          <div className="footer-links"><a href="#about">私たちについて</a><a href="#salons">店舗紹介</a><a href="#growth">教育・給与</a><a href="#guideline">募集要項</a><a href="#experience">体験会</a><a href="#access">アクセス</a><a href="#instagram">Instagram</a><a href="#company">会社概要</a><a href="/faq">よくある質問</a><a href="/workstyle">働き方（休み・教育）</a><a href="/visit">見学・体験の流れ</a><a href={matchHref} target="_blank" rel="noopener noreferrer">採用マッチング診断</a><a href="/type-shindan/">美容師タイプ診断</a><a href="/type-shindan/types/">美容師の8タイプ一覧</a><a href="/blog/">記事一覧</a><a href="https://www.flowcloud.net/" target="_blank" rel="noreferrer">FLOWCLOUD公式</a><a href="https://glow-izumiotsu.jp/" target="_blank" rel="noreferrer">glow公式</a><a href={googleBusinessUrl} target="_blank" rel="noreferrer">Googleのページ</a><a href="/recruit/">募集職種一覧</a><a href="/recruit/newgrad">新卒採用</a><a href="/area">勤務エリア</a><a href="/school">美容学校の学生の方へ</a><a href="/recruit/student">高校生・美容学生</a><a href="/recruit/career">中途採用</a><a href="#contact">サロン見学・応募</a><Link href="/privacy">個人情報の取扱い</Link></div>
+          <div className="footer-links"><a href="#about">私たちについて</a><a href="#salons">店舗紹介</a><a href="#growth">教育・給与</a><a href="#guideline">募集要項</a><a href="#experience">体験会</a><a href="#access">アクセス</a><a href="#instagram">Instagram</a><a href="#company">会社概要</a><a href="/faq">よくある質問</a><a href="/workstyle">働き方（休み・教育）</a><a href="/visit">見学・体験の流れ</a><a href={matchHref} target="_blank" rel="noopener noreferrer">採用マッチング診断</a><a href={BOOK_ENTRY} target="_blank" rel="noopener noreferrer" data-track="book" data-placement="footer">デジタルパンフレット（2028年4月入社）</a><a href="/type-shindan/">美容師タイプ診断</a><a href="/type-shindan/types/">美容師の8タイプ一覧</a><a href="/blog/">記事一覧</a><a href="https://www.flowcloud.net/" target="_blank" rel="noreferrer">FLOWCLOUD公式</a><a href="https://glow-izumiotsu.jp/" target="_blank" rel="noreferrer">glow公式</a><a href={googleBusinessUrl} target="_blank" rel="noreferrer">Googleのページ</a><a href="/recruit/">募集職種一覧</a><a href="/recruit/newgrad">新卒採用</a><a href="/area">勤務エリア</a><a href="/school">美容学校の学生の方へ</a><a href="/recruit/student">高校生・美容学生</a><a href="/recruit/career">中途採用</a><a href="#contact">サロン見学・応募</a><Link href="/privacy">個人情報の取扱い</Link></div>
           <div className="footer-company"><p>株式会社 行雲流水</p><span>代表：藤津一弥<br />掲載拠点：大阪府泉大津市<br />設立：2020年4月1日<br />TEL：0725-90-5699</span></div>
         </div>
         <div className="footer-bottom"><span>© KOUNRYUSUI CO., LTD.</span><span>泉大津・岸和田・高石・和泉・堺・泉佐野・貝塚 美容師 求人 / 美容室 アシスタント 求人 / 南大阪・泉州</span></div>

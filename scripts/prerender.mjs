@@ -40,6 +40,7 @@ const pages = [
   ["/blog", "blog/index.html"],
   ["/privacy", "privacy.html"],
   ["/match/", "match/index.html"], // 採用マッチング診断（外部アプリ）への自社ドメインの入口。noindex・サイトマップ外
+  ["/book/", "book/index.html"], // デジタルパンフレット（2028年4月入社・外部ページ）への自社ドメインの入口。noindex・サイトマップ外
   ["/__not-found__", "404.html"],
 ];
 
