@@ -11,7 +11,7 @@
 3. 記事を fc-site/data.json の posts 先頭に追加（type=ブログ or お知らせ、date=今日(JST)、slug 英数ハイフン、title 32字前後でキーワードを含む、desc 100〜120字、image は /cms/wp-content/uploads/2018/12/<名前>.jpg の既存写真から内容に合うもの: FLOW-CLOUD-001-1024x733(外観) / FLOW-CLOUD-063(店内) / FLOW-CLOUD-047(店内テーブル) / FLOW-CLOUD-031(シャンプー空間) / FLOW-CLOUD-051(暗い施術室)。alt は写真の内容を正確に）。
    本文は body 配列（{p},{h2},{ul}）。800〜1500字、h2を2〜4個。一般的なヘアケア情報は書いてよいが FACTS.md にない店の事実は書かない。末尾に予約導線は自動で付く。
 4. 休業日の変更を依頼された場合は data.json の closed を更新（YYYY-MM-DD）。お知らせ記事も追加。
-5. `cd fc-site && node build.mjs`（出力は fc-site/site）→ manifest.json を再生成（下記）→ git commit & push main。
+5. 先にリポジトリ直下で `npm ci`（esbuild が無いと埋め込みCSSの圧縮が外れ、全ページが変わって見える。ビルドに『css-min: esbuild が使えない』と出たらやり直す）。`cd fc-site && node build.mjs`（出力は fc-site/site）→ manifest.json を再生成（下記）→ git commit & push main。
    manifest: cd site && find . -type f ! -name manifest.json | sed 's|^\./||' | sort | while read f; do printf '%s\t%s\n' "$f" "$(sha256sum "$f"|cut -d' ' -f1)"; done | python3 -c "import sys,json;print(json.dumps({'files':[dict(zip(('path','sha256'),l.rstrip('\n').split('\t'))) for l in sys.stdin]},ensure_ascii=False,indent=1))" > manifest.json
 6. ANALYSIS.md に実行ログ（日付・テーマ・狙いのキーワード）を追記。
 ## 週次レビュー（金曜）
