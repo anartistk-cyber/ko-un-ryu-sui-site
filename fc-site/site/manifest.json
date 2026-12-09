@@ -298,7 +298,7 @@
   },
   {
    "path": "hair-donation/index.html",
-   "sha256": "3f70639fb2c104d9482f694b207b1f312a8b2eaf84a395031e0e56e8a1639f96"
+   "sha256": "49a60a2fb5bad23d15031753804f8ee202d8f228b821f1c8d297b9fbd54ea0d6"
   },
   {
    "path": "hair-quality/index.html",
@@ -314,7 +314,7 @@
   },
   {
    "path": "llms-full.txt",
-   "sha256": "88bfcfe34326896bf3f6d85035afcfb0bccc4ea74e2762f751ea9bf3445281d3"
+   "sha256": "292628b99ac591e1d96fce3ae85a51cb333ef686c9ce1b113a6959cc385e8684"
   },
   {
    "path": "llms.txt",
