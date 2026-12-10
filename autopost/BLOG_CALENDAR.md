@@ -51,6 +51,7 @@
 | 2026-12-08 | 火 | 採用 | 教育・技術（2年目の学び：ウィッグ60スタイル・モニター80名） | nenme-wig-60-monitor-80-minikata | 美容師 2年目 教育 ウィッグ モニター | #行雲流水 #美容師の成長 #レッスン #2年目 | 内部リンク：one-year-debut-curriculum・fuyu-cut-wig-renshu-minikata・kyoiku-hiyo-koshuhi-minikata。Instagram(@ko_un_ryu_sui.recruit)を本文で案内 |
 | 2026-12-08 | 火 | glow | 髪のお悩み解決（朝の寝ぐせが直らない：夜と朝の見直し・髪の形の相談） | neguse-asa-naoranai-young | 寝ぐせ 直らない 10代 20代 泉大津 | #髪のお悩み #glow泉大津 #泉大津美容室 | 内部リンク：hair-iron-kizu-asa-young・short-layer-asa-raku・maegami-cut-soudan-young・kuse-hiroga-straight-young。Instagram(@glow_.osaka)を本文で案内 |
 | 2026-12-09 | 水 | FLOWCLOUD | メニュー・相談のしかた（髪質改善ストレート・パーマ・ストパーマの選び方・年末の予約の考え方） | kamishitsu-kaizen-erabikata-40-50 | 髪質改善 ストレート パーマ 違い 40代 50代 / 泉大津 縮毛矯正 | #髪質改善 #FLOWCLOUD #泉大津美容室 | 内部リンク：kuse-uneri-straight-40-50・toppe-peta-volume-40-50・nenmatsu-nenshi-2026-2027・nenmatsu-yoyaku-kangaekata-40-50 |
+| 2026-12-10 | 木 | 採用 | 働き方・待遇（パート美容師の週3日〜・平日のみOKの見方） | part-biyoushi-shuu3nichi-heijitsu-minikata | パート 美容師 週3日 平日のみ 泉大津 | #行雲流水 #美容師求人 #働き方 #パート美容師 #週3日 #平日のみ #復職 | 内部リンク：part-biyoushi-jikyu-minikata・fukushoku-salon-erabi・getsuyou-kayou-teikyu-kurashi-minikata。Instagram(@ko_un_ryu_sui.recruit)を本文で案内 |
 
 ## 要確認（食い違い・未確認の事実）
 （なし）

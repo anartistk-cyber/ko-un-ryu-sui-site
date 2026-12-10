@@ -329,3 +329,16 @@
 - 検証: sitemap 51URL／vite build／prerender／publish-gate すべて通過。
 - 数字（Search Console・GA4）は未取得（クラウドのみの実行）。推測しない。
 - 次回: 木曜は働き方・待遇。
+
+## 実行ログ 2026-12-10（木・自動実行）
+- 曜日／テーマ：木＝働き方・待遇／パート美容師の「週3日〜・平日のみOK」の見方。今週の軸「年末年始の予約と営業」は nenmatsu-hataraku-kakunin-minikata（11/26）と被るため触れず、FACTSの最新（12/10 01:05 藤津さん：パートは週3日〜・平日のみOK）に絞った。
+- 準備: origin/main に揃えて作業（detached HEAD だったため main に切り替え・ff）。add_repo/register_repo_rootのツールは無く、スコープ済みのためそのまま。`npm ci` を実施。
+- 調査: WebSearchはこの回は未実施（無人実行・既存の調査結果を踏襲）。part-biyoushi-jikyu-minikata（時給）・fukushoku-salon-erabi・getsuyou-kayou-teikyu-kurashi-minikata と被らないよう、勤務日数・曜日・時間帯に絞った。
+- 記事追加: part-biyoushi-shuu3nichi-heijitsu-minikata ／ 狙い: パート 美容師 週3日 平日のみ 泉大津 ／ 事実はFACTS.mdのみ（パート週3日〜・平日のみOK・条件はFLOWCLOUD/glow共通・時給 Jr1,600円〜/S1,800円〜・営業9:00〜20:00/定休月火不定休/最終受付18:00・応募資格 免許〈取得見込み含む〉・選考 見学→面接→採用・履歴書・パート交通費 通勤圏外のみ上限10,000円）。1日の時間・時間帯・有給/社会保険のパートの扱いは未確認のため「見学・相談時にご案内」。2027年の時給条件（上限2,500円・下限1,500円）は「今の求人には載せない」指示のため不記載。
+- タグ: 行雲流水／美容師求人／働き方／パート美容師／週3日／平日のみ／復職（7個）。
+- 画像・動画: バナー（make-banner）＋本文写真1枚（glow店内）＋動画1本（FLOWCLOUD店内・glow店内・シャンプーブースの写真から約15秒・247KB・AI生成なし）。
+- カバー済みテーマに追加: part-biyoushi-shuu3nichi-heijitsu-minikata（働き方・待遇／パートの日数・曜日・時間帯）
+- 既存記事改善: 日曜ではないため週次レビューなし。Instagram投稿・下書きは作らない（11/22指示）。本文で採用Instagramを案内。
+- 検証: sitemap 52URL／vite build／prerender／publish-gate すべて通過。
+- 数字（Search Console・GA4）は未取得（クラウドのみの実行）。推測しない。
+- 次回: 土曜は体験・見学。
