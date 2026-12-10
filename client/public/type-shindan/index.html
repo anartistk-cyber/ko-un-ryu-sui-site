@@ -190,6 +190,8 @@ html{scroll-behavior:smooth}
 .rtitle .catch{text-wrap:balance}
 .lineblock{display:flex;flex-direction:column;gap:12px;scroll-margin-top:16px}
 .lnote{text-align:center;margin:0}
+.visitlink{margin:6px 0 0;text-align:center}
+.visitlink a{display:inline-block;min-height:44px;line-height:44px;padding:0 14px;font-size:14px;font-weight:700;color:var(--deep);text-decoration:underline;text-underline-offset:3px}
 .lget{background:var(--bg);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
 .lget .lk{margin:0;font-family:var(--display);font-weight:900;font-size:14px;color:var(--deep)}
 .lget .list{font-size:14px;line-height:1.6}
@@ -286,6 +288,7 @@ body.res .wrap{padding-bottom:100px}
         <a class="btn line big jsline" id="lineBtn" data-p="main" href="https://line.me/R/ti/p/%40512rmwnk" target="_blank" rel="noopener">あなたのカードをLINEで受け取る ▶</a>
         <ol class="lsteps"><li><b>1</b>ボタンを押す</li><li><b>2</b>LINEで「送信」を押す</li><li><b>3</b>カードが届く</li></ol>
         <p class="note lnote">合言葉は入力済み。無料で、約5秒です。</p>
+        <p class="visitlink"><a id="visitBtn2" href="/match/?from=type" target="_blank" rel="noopener">先にサロン見学を申し込む ▶</a></p>
         <div class="seal" id="seal">
           <p class="lk">LINEで開く、あなたのカード<small>（まれにキラキラ仕様）</small></p>
           <div class="srow"><span class="sk">属性</span><b id="sAttr"></b><span class="sk">じゃんけん</span><b id="sJan"></b></div>
@@ -600,6 +603,7 @@ $('imgBtn').addEventListener('click',async()=>{const x=shareCtx(),note=$('shareT
   if(/^[A-Z]{3}$/.test(c)&&TYPES[c]){const T=TYPES[c];$('friendImg').src=IMG[c];$('friendTxt').textContent='友だちは「'+T.job+'」（'+T.name+'）でした。あなたは何タイプ？';$('friendHook').hidden=false;
     try{gtag('event','type_shindan_friend_landing',{shindan_type:T.key})}catch(e){}}}catch(e){}})();
 $('visitBtn').addEventListener('click',()=>{try{gtag('event','type_shindan_match',{shindan_type:$('shareBtn').dataset.t||''})}catch(e){}});
+$('visitBtn2').addEventListener('click',()=>{try{gtag('event','type_shindan_match',{shindan_type:$('shareBtn').dataset.t||'',pos:'under_line'})}catch(e){}});
 $('shareBtn').addEventListener('click',()=>{
   const t=$('shareBtn').dataset.text||'美容師タイプ診断、やってみて！',k=$('shareBtn').dataset.t||'';
   if(navigator.share){
