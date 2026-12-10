@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>行雲流水クエスト 宣伝ページ（パンフ用）</title>
+<style>
+:root{--ink:#3b3355;--pink:#ff3d8b;--pinkbar:#ff7ab8;--sun:#ffd84d;--lav:#dccdff;--mint:#bff1e6;--blush:#ffd9ea;--cream:#fff8fc;--mute:#6f6990}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{width:748px;height:1056px;overflow:hidden;position:relative;color:var(--ink);
+  font-family:"Noto Sans CJK JP","Noto Sans JP",sans-serif;font-weight:500;
+  background:
+   radial-gradient(rgba(255,255,255,.75) 2px,transparent 2.6px) 0 0/22px 22px,
+   linear-gradient(90deg,#dccdff 0 25%,#bff1e6 25% 50%,#ffe58a 50% 75%,#ffd9ea 75% 100%)}
+.card{position:absolute;inset:20px;background:var(--cream);border:3px solid var(--ink);border-radius:32px;padding:20px 24px 0;overflow:hidden}
+.spr{display:block;filter:drop-shadow(0 3px 0 rgba(59,51,85,.16))}
+.pill{display:inline-block;border:2px solid var(--ink);border-radius:999px;background:#fff;padding:2px 13px;font-size:12.5px;font-weight:900;line-height:1.5}
+.pill.y{background:var(--sun)} .pill.l{background:var(--lav)} .pill.m{background:var(--mint)} .pill.p{background:var(--blush)}
+/* header */
+.head{position:relative;height:208px}
+.head .tag{display:flex;gap:8px}
+.h1a{position:absolute;left:0;top:24px;font-size:48px;font-weight:900;line-height:1.05;letter-spacing:.02em;text-shadow:3px 3px 0 #dccdff}
+.h1b{position:absolute;left:-2px;top:78px;font-size:50px;font-weight:900;line-height:1.1;letter-spacing:.02em;background:var(--pinkbar);border:3px solid var(--ink);border-radius:16px;padding:0 16px 3px 14px;box-shadow:4px 4px 0 var(--ink);text-shadow:2px 2px 0 #fff}
+.sub{position:absolute;left:0;top:146px;font-size:17.5px;font-weight:900;background:linear-gradient(transparent 56%,var(--sun) 56%);padding:0 6px}
+.lead{position:absolute;left:0;top:174px;font-size:12.5px;line-height:1.5;width:440px;text-wrap:balance;color:#4b4468}
+.hero1{position:absolute;right:-8px;top:22px}
+.hero2{position:absolute;right:150px;top:140px}
+.tw{position:absolute}
+/* evolve */
+.evo{position:relative;background:#fff;border:3px solid var(--ink);border-radius:22px;box-shadow:4px 4px 0 var(--ink);padding:9px 14px 8px;margin-top:2px}
+.evo h2,.road h2{margin:0;position:relative;z-index:2;font-size:17px;font-weight:900;display:flex;align-items:center;gap:8px}
+.evo h2 i,.road h2 i{font-style:normal;font-size:12px;font-weight:700;color:var(--mute)}
+.strip{display:flex;align-items:flex-end;justify-content:space-between;margin-top:0}
+.step{width:150px;text-align:center}
+.step .cap{font-size:12px;font-weight:900;line-height:1.35;margin-top:2px}
+.step .sp{display:flex;justify-content:center;height:90px;align-items:flex-end}
+.arrow{flex:none;font-size:18px;font-weight:900;color:var(--pink);padding-bottom:38px}
+/* road */
+.road{margin-top:12px;background:#fff;border:3px solid var(--ink);border-radius:22px;box-shadow:4px 4px 0 var(--ink);padding:9px 16px 10px}
+.rrow{margin-top:5px}
+.rlabel{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700}
+.nodes{position:relative;display:flex;justify-content:space-between;margin-top:6px}
+.nodes::before{content:"";position:absolute;left:36px;right:36px;top:16px;border-top:4px dotted var(--ink)}
+.nd{position:relative;width:20%;text-align:center}
+.nd b{display:grid;place-items:center;width:34px;height:34px;margin:0 auto;border:3px solid var(--ink);border-radius:50%;background:#fff;font-size:16px;font-weight:900;box-shadow:2px 2px 0 var(--ink)}
+.nd i{display:block;font-style:normal;font-size:12.5px;font-weight:900;margin-top:4px;line-height:1.2}
+.nd.go b{background:var(--sun)}
+.nd.go i{color:var(--pink)}
+.nd.a b{background:var(--blush)} .nd.b b{background:var(--lav)} .nd.c b{background:var(--mint)}
+.nd.on b{background:var(--pinkbar)}
+.r2{display:flex;align-items:center;gap:8px;margin-top:8px}
+.stage{flex:1;border:3px solid var(--ink);border-radius:16px;padding:4px 10px 5px;background:var(--lav);text-align:center;box-shadow:3px 3px 0 var(--ink)}
+.stage small{display:block;font-size:11px;font-weight:900;color:var(--mute);line-height:1.3}
+.stage b{display:block;font-size:16px;font-weight:900;line-height:1.3}
+.stage.g{background:var(--sun);display:flex;align-items:center;gap:8px;justify-content:center}
+.stage.g b{font-size:15px;line-height:1.25}
+.chev{font-size:18px;font-weight:900;color:var(--pink)}
+/* four cards */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin-top:14px}
+.c4{position:relative;border:3px solid var(--ink);border-radius:22px;padding:9px 14px 9px;box-shadow:4px 4px 0 var(--ink)}
+.c4.y{background:#ffe58a} .c4.l{background:var(--lav)} .c4.m{background:var(--mint)} .c4.p{background:var(--blush)}
+.c4 .no{position:absolute;right:12px;top:10px;font-size:12px;font-weight:900;border:2px solid var(--ink);border-radius:999px;background:#fff;padding:0 9px}
+.c4 h3{margin:0 0 3px;font-size:16px;font-weight:900;line-height:1.3;padding-right:34px}
+.c4 p{text-wrap:balance;margin:0;font-size:12px;line-height:1.45;font-weight:700;color:#41395c}
+.vis{display:flex;align-items:center;gap:6px;margin-top:6px;flex-wrap:wrap}
+.dot2{display:grid;place-items:center;width:30px;height:30px;border:3px solid var(--ink);border-radius:50%;font-size:14px;font-weight:900;background:#fff}
+.dot2.j{background:var(--pink);color:#fff} .dot2.s{background:#7b5cff;color:#fff} .dot2.ok{background:var(--sun)}
+.eq{font-weight:900;font-size:15px}
+.bd{display:grid;place-items:center;width:28px;height:28px;border:2px solid var(--ink);border-radius:8px;color:#fff;font-size:14px;font-weight:900}
+.bd.h{background:#00a884}.bd.s{background:var(--pink)}.bd.t{background:#2f7dff}
+.vt{font-size:12px;font-weight:900}
+.icons{display:flex;gap:3px;align-items:center}
+.pals{display:flex;gap:1px;align-items:flex-end;margin-top:6px}
+/* footer */
+.foot{position:absolute;left:0;right:0;bottom:0;height:98px;background:var(--ink);color:#fff;padding:9px 26px 0}
+.foot .t{font-size:20px;font-weight:900;line-height:1.3}
+.foot .t em{font-style:normal;background:linear-gradient(transparent 58%,#ff3d8b 58%);padding:0 4px}
+.foot .s{font-size:12.5px;font-weight:700;margin-top:3px;color:#e7e1ff}
+.flow{position:absolute;right:26px;top:41px;display:flex;gap:6px;align-items:center}
+.flow .pill{background:#fff;color:var(--ink);font-size:12px;padding:0 11px}
+.flow .a{font-weight:900;color:var(--sun)}
+.note{position:absolute;left:26px;right:26px;bottom:6px;font-size:9.5px;line-height:1.4;color:#cfc8ee;font-weight:500}
+.foot .logo{position:absolute;right:26px;top:8px;text-align:right;font-weight:900;font-size:14px;line-height:1.2}
+.foot .logo small{display:block;font-size:10.5px;font-weight:700;color:#cfc8ee}
+</style>
+</head>
+<body>
+<div class="card" id="card">
+  <section class="head">
+    <div class="tag"><span class="pill">行雲流水 / RECRUIT 2028</span><span class="pill y">教育と成長</span></div>
+    <div class="h1a">成長が、</div>
+    <div class="h1b">ゲームになる。</div>
+    <div class="sub">行雲流水クエスト 〜100万円スタイリストへの道〜</div>
+    <div class="lead">入社したその日から、ゲームの主人公に。毎日の練習も仕事も、先輩と一緒にクリアして、キャラクターも自分も育っていきます。</div>
+    <div class="hero1" id="hero1"></div>
+    <div class="tw" id="tw1" style="right:20px;top:2px"></div>
+    <div class="tw" id="tw2" style="right:222px;top:6px"></div>
+  </section>
+
+  <section class="evo">
+    <h2>キャラクターが、すがたを変える</h2>
+    <div class="strip">
+      <div class="step"><div class="sp" id="e0"></div><div class="cap">ドライヤー1本から</div></div>
+      <div class="arrow">▶</div>
+      <div class="step"><div class="sp" id="e1"></div><div class="cap">道具がふえる</div></div>
+      <div class="arrow">▶</div>
+      <div class="step"><div class="sp" id="e2"></div><div class="cap">すがたが変わる</div></div>
+      <div class="arrow">▶</div>
+      <div class="step"><div class="sp" id="e3"></div><div class="cap">ゴールは王冠！</div></div>
+    </div>
+  </section>
+
+  <section class="road">
+    <h2>冒険のマップ <i>地点をひとつずつクリア</i></h2>
+    <div class="rrow">
+      <div class="rlabel"><span class="pill y">1年目｜コンシェルジュ</span><span>5つの地点で、基本を身につける</span></div>
+      <div class="nodes">
+        <div class="nd a"><b>1</b><i>はじまり<br>の村</i></div>
+        <div class="nd b"><b>2</b><i>まなびの森</i></div>
+        <div class="nd c"><b>3</b><i>きづきの丘</i></div>
+        <div class="nd a"><b>4</b><i>つながり<br>の橋</i></div>
+        <div class="nd go"><b>5</b><i>デビューの門</i></div>
+      </div>
+    </div>
+    <div class="r2">
+      <div class="stage"><small>2年目｜Jrスタイリスト</small><b>信頼の街</b></div>
+      <div class="chev">▶</div>
+      <div class="stage"><small>3年目</small><b>強みの塔</b></div>
+      <div class="chev">▶</div>
+      <div class="stage g"><span id="crown"></span><div><small>GOAL</small><b>100万円<br>スタイリスト</b></div></div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="c4 y"><span class="no">01</span>
+      <h3>2つの○で、クリア</h3>
+      <p>自分でやって「自」、先輩が見て「先」。2つそろったら「うけとる！」で次へ進めます。</p>
+      <div class="vis"><span class="dot2 j">自</span><span class="eq">＋</span><span class="dot2 s">先</span><span class="eq">＝</span><span class="dot2 ok">★</span><span class="vt">クリア！</span></div>
+    </div>
+    <div class="c4 l"><span class="no">02</span>
+      <h3>3つの力を、毎日そだてる</h3>
+      <p>人間力・接遇力・技術力のチェックと、毎日の7S。できた日はタップして記録。</p>
+      <div class="vis"><span class="bd h">人</span><span class="vt">人間力</span><span class="bd s">接</span><span class="vt">接遇力</span><span class="bd t">技</span><span class="vt">技術力</span></div>
+    </div>
+    <div class="c4 m"><span class="no">03</span>
+      <h3>道具とまほうが、ふえる</h3>
+      <p>レッスンをクリアするたび、覚える技が増えていく。スキルとまほうは全36個。</p>
+      <div class="vis icons" id="icons"></div>
+    </div>
+    <div class="c4 p"><span class="no">04</span>
+      <h3>なかまが、9人あつまる</h3>
+      <p>覚えた技術のなかまが登場。<br>ひとことは、現場で役立つコツ。</p>
+      <div class="pals" id="pals"></div>
+    </div>
+  </section>
+
+  <section class="foot">
+    <div class="t">気になったら、まず<em>見学</em>へ！</div>
+    <div class="s">採用LINEから、気軽に相談できます。</div>
+    <div class="flow"><span class="pill">見学</span><span class="a">▶</span><span class="pill">キャスト体験</span><span class="a">▶</span><span class="pill">面接</span></div>
+    <div class="logo">行雲流水<small>FLOWCLOUD / glow</small></div>
+    <div class="note">※1年でのカットデビュー、3年で100万円スタイリストは目標です。時期や結果を保証するものではありません。<br>※行雲流水クエストは、入社後に使う社内の成長ゲームです。</div>
+  </section>
+</div>
+
+<script src="sprites.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+$('hero1').innerHTML=heroSpr(6,0,9.6);
+$('tw1').innerHTML=wrapSvg(34,34,'0 0 24 24',twinkle(12,12,11));
+$('tw2').innerHTML=wrapSvg(26,26,'0 0 24 24',twinkle(12,12,11));
+$('e0').innerHTML=heroSpr(0,0,5);
+$('e1').innerHTML=heroSpr(3,1,5);
+$('e2').innerHTML=heroSpr(5,0,5);
+$('e3').innerHTML=heroSpr(7,1,5);
+$('crown').innerHTML=iconSpr('crown',6);
+$('icons').innerHTML=['bottle','hake','rod','pin','sciss','scarf','crown'].map(k=>iconSpr(k,5.2)).join('');
+$('pals').innerHTML=PALS.map(p=>palSpr(p,4.4)).join('');
+</script>
+</body>
+</html>
