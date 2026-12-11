@@ -914,6 +914,7 @@ export default function Home() {
           <div className="footer-company"><p>株式会社 行雲流水</p><span>代表：藤津一弥<br />掲載拠点：大阪府泉大津市<br />設立：2020年4月1日<br />TEL：0725-90-5699</span></div>
         </div>
         <div className="footer-bottom"><span>© KOUNRYUSUI CO., LTD.</span><span>泉大津・岸和田・高石・和泉・堺・泉佐野・貝塚 美容師 求人 / 美容室 アシスタント 求人 / 南大阪・泉州</span></div>
+        <p className="footer-note">※給与の条件などは2027年4月からです。</p>
       </footer>
 
       <div className="mobile-cta" aria-label="診断・LINE・見学のショートカット"><a className="mobile-match" href={matchHref} target="_blank" rel="noopener noreferrer" data-track="match" data-placement="sticky"><Sparkles size={15} aria-hidden="true" />7問の診断</a><a className="mobile-line" href={lineHref} target="_blank" rel="noreferrer" data-track="line" data-placement="sticky">LINE相談</a><a className="mobile-email" href="/?c=visit#contact" data-track="consult" data-placement="sticky">見学</a></div>

@@ -405,6 +405,9 @@ h1, h2, h3 { font-weight: 400; }
 .privacy-updated { margin: 26px 0 0; color: var(--muted); font-family: var(--display); font-size: 10px; letter-spacing: .07em; text-align: right; }
 .privacy-footer { display: flex; justify-content: space-between; gap: 20px; padding: 23px max(20px, calc((100vw - 1240px) / 2)); color: #91a9a5; background: #112e30; font-family: var(--display); font-size: 9px; letter-spacing: .08em; }
 .privacy-footer a:hover { color: #d5ece5; }
+.privacy-footer { flex-wrap: wrap; }
+.footer-note { flex: 0 0 100%; margin: 0; color: #a9bfba; font-size: 10px; letter-spacing: .04em; line-height: 1.7; }
+.site-footer .footer-note { margin-top: 10px; }
 
 .job-detail-page { min-height: 100vh; color: var(--ink); background: var(--paper); }
 .job-detail-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 16px max(20px, calc((100vw - 1240px) / 2)); border-bottom: 1px solid var(--line); background: rgba(251,251,248,.96); }
