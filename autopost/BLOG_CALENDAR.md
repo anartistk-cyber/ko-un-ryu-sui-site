@@ -53,6 +53,7 @@
 | 2026-12-09 | 水 | FLOWCLOUD | メニュー・相談のしかた（髪質改善ストレート・パーマ・ストパーマの選び方・年末の予約の考え方） | kamishitsu-kaizen-erabikata-40-50 | 髪質改善 ストレート パーマ 違い 40代 50代 / 泉大津 縮毛矯正 | #髪質改善 #FLOWCLOUD #泉大津美容室 | 内部リンク：kuse-uneri-straight-40-50・toppe-peta-volume-40-50・nenmatsu-nenshi-2026-2027・nenmatsu-yoyaku-kangaekata-40-50 |
 | 2026-12-10 | 木 | 採用 | 働き方・待遇（パート美容師の週3日〜・平日のみOKの見方） | part-biyoushi-shuu3nichi-heijitsu-minikata | パート 美容師 週3日 平日のみ 泉大津 | #行雲流水 #美容師求人 #働き方 #パート美容師 #週3日 #平日のみ #復職 | 内部リンク：part-biyoushi-jikyu-minikata・fukushoku-salon-erabi・getsuyou-kayou-teikyu-kurashi-minikata。Instagram(@ko_un_ryu_sui.recruit)を本文で案内 |
 | 2026-12-10 | 木 | glow | メニュー・相談のしかた（ポイントカラー・ポイントパーマ・ポイント髪質改善ストレートで試す） | point-menu-soudan-young | ポイントカラー ポイントパーマ 10代 20代 泉大津 | #髪質改善 #glow泉大津 #泉大津美容室 | 内部リンク：highlight-top-only-young・maegami-cut-soudan-young・menu-kumiawase-cut-shampoo-young。Instagram(@glow_.osaka)を本文で案内 |
+| 2026-12-11 | 金 | FLOWCLOUD | 季節・おでかけ・予約の準備（お正月休みの髪のおうちケア：乾かし方・帰省先・大掃除後の頭皮・店頭のコタ相談） | oyasumi-home-care-40-50 | お正月 髪 ケア 40代 50代 / 乾かし方 | #年末 #ホームケア #FLOWCLOUD #泉大津美容室 #泉大津駅 #泉州 | FC内の既存記事（冬の広がり・ヘアセット・頭皮・コタ・店販・営業日） |
 
 ## 要確認（食い違い・未確認の事実）
 （なし）
