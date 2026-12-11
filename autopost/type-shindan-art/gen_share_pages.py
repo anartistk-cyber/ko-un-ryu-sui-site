@@ -104,7 +104,7 @@ with sync_playwright() as pw:
     pg = b.new_page(viewport={"width": 1200, "height": 630}, device_scale_factor=1)
     for code, t in TYPES.items():
         c = code.lower()
-        svg = open(os.path.join(ART, SVG[t["key"]] + ".svg"), encoding="utf-8").read()
+        svg = open(os.path.join(ART, SVG[t["key"]] + "_static.svg"), encoding="utf-8").read()   # 止まり絵（動く版は撮る瞬間でずれる）
         svg = re.sub(r'\s(width|height)="[^"]*"', "", svg, count=2)  # viewBox だけで拡縮する
         pg.set_content(og_html(t, svg))
         pg.wait_for_timeout(250)

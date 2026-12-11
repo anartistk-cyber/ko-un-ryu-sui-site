@@ -282,7 +282,7 @@
   },
   {
    "path": "fc/img/type-strip.webp",
-   "sha256": "023947f50fe758991412e7a395e1bf4415d431df42b30e99924fa63b6f4f55d0"
+   "sha256": "4c5a6e6b67724690872a5297c73f38496446b5da1db9646787270a052444efa1"
   },
   {
    "path": "fc/style.css",
@@ -314,7 +314,7 @@
   },
   {
    "path": "index.html",
-   "sha256": "a8923b4a5ef7adfb3726a08d47ca5322bbc101f6e57b657843b649c11b1552e8"
+   "sha256": "733dbdd34883ab28aa03aeba0706894fc078d1ef9e2df7081cc06d6fd27770a8"
   },
   {
    "path": "llms-full.txt",

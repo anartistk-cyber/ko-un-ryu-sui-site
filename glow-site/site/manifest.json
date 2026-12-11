@@ -6,7 +6,7 @@
   },
   {
    "path": "area/index.html",
-   "sha256": "f7b5ad7746274e1357e8924df916d81c3addc45bfd04dd9853ebf003ed12f5a7"
+   "sha256": "318d709b82c0c7afe37298c1a2692c9c5e816713e125ac204d71831c06f961e6"
   },
   {
    "path": "cast/index.html",
@@ -334,7 +334,7 @@
   },
   {
    "path": "gl/img/type-strip.webp",
-   "sha256": "023947f50fe758991412e7a395e1bf4415d431df42b30e99924fa63b6f4f55d0"
+   "sha256": "4c5a6e6b67724690872a5297c73f38496446b5da1db9646787270a052444efa1"
   },
   {
    "path": "gl/style.css",
@@ -354,7 +354,7 @@
   },
   {
    "path": "index.html",
-   "sha256": "a348e410b1915f90b4de0556a9970e30050a7ca82d22840db45b318137b64e23"
+   "sha256": "a53b66c2f35c1fe695bc2f23df84fd315bc9a33ac00fb6e1c4139c4ab3d4aabc"
   },
   {
    "path": "journal/access-parking/index.html",
@@ -494,7 +494,7 @@
   },
   {
    "path": "sitemap-gl.xml",
-   "sha256": "edbf4404579a97a78187e1cb2b47e247d342c25f84c19788728c4fd17ecda76a"
+   "sha256": "8e1af9c9f249891e90f624912dee998ca3e5278471c9303a3a4021cd6305ca0e"
   },
   {
    "path": "straight/index.html",

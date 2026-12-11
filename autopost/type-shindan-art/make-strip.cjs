@@ -12,7 +12,7 @@ const order = ['creator','innovator','artist','meister','entertainer','producer'
   const H = Number(process.env.STRIP_H || 200);
   const cells = [];
   for (const k of order) {
-    const buf = await sharp(dir + k + '.svg', { density: 96 }).resize({ height: 600 }).png().toBuffer();
+    const buf = await sharp(dir + k + '_sticker.svg', { density: 96 }).resize({ height: 600 }).png().toBuffer();
     const trimmed = await sharp(buf).trim({ threshold: 5 }).toBuffer();
     const m = await sharp(trimmed).metadata();
     const scaled = await sharp(trimmed).resize({ height: H }).toBuffer();

@@ -75,8 +75,8 @@ export function TypeHeroCard({ placement }: { placement: string }) {
       <span className="type-hero-sub">あなたはどのジョブ？ キャラクターで見つけよう</span>
       <span className="type-hero-chars" aria-hidden="true">
         <span className="type-hero-track">
-          <img src="/images/type-shindan/types-strip.webp" width={1233} height={200} alt="" decoding="async" />
-          <img className="type-hero-dup" src="/images/type-shindan/types-strip.webp" width={1233} height={200} alt="" decoding="async" />
+          <img src="/images/type-shindan/types-strip.webp" width={1647} height={200} alt="" decoding="async" />
+          <img className="type-hero-dup" src="/images/type-shindan/types-strip.webp" width={1647} height={200} alt="" decoding="async" />
         </span>
       </span>
       <span className="type-hero-go">診断をはじめる <ArrowRight size={18} aria-hidden="true" /></span>

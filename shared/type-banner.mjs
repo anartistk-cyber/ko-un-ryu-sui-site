@@ -10,7 +10,7 @@ export function typeBanner({ site, imgDir }) {
   const href = `https://ko-un-ryu-sui.com/type-shindan/?utm_source=${site}_site&amp;utm_medium=internal&amp;utm_campaign=type_shindan_banner`;
   // 1枚目だけ alt を付ける（飾りの絵なので、まわりの <span> は aria-hidden。2枚目はスマホで流すための複製）
   const img = (cls, hidden) =>
-    `<img${cls ? ` class="${cls}"` : ''} src="${imgDir}/type-strip.webp" width="1028" height="168" alt="${hidden ? '' : '美容師タイプ診断に登場する8人のキャラクターのイラスト'}" loading="lazy" decoding="async"${hidden ? ' aria-hidden="true"' : ''}>`;
+    `<img${cls ? ` class="${cls}"` : ''} src="${imgDir}/type-strip.webp" width="1377" height="168" alt="${hidden ? '' : '美容師タイプ診断に登場する8人のキャラクターのイラスト'}" loading="lazy" decoding="async"${hidden ? ' aria-hidden="true"' : ''}>`;
   return `<section class="sec tsn"><div class="wrap">`
     + `<a class="tsn-card" href="${href}" rel="noopener">`
     + `<div class="tsn-tag">RECRUIT｜美容師を目指す方へ</div>`

@@ -126,6 +126,7 @@ section[id]{{scroll-margin-top:12px}}
 </section>
 </div>
 <script>document.querySelectorAll('a[data-lt]').forEach(function(a){{a.addEventListener('click',function(){{try{{gtag('event','type_shindan_hub_line',{{shindan_type:a.dataset.lt}})}}catch(e){{}}}})}})</script>
+<script>if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('img[src*="/chara/"]').forEach(function(i){{i.src=i.src.replace('.svg','_static.svg')}})</script>
 </body>
 </html>
 """
@@ -133,6 +134,7 @@ section[id]{{scroll-margin-top:12px}}
 os.makedirs(os.path.join(OUT, "chara"), exist_ok=True)
 for t in TYPES.values():
     s = SVG[t["key"]]
-    shutil.copyfile(os.path.join(ART, s + ".svg"), os.path.join(OUT, "chara", s + ".svg"))
+    for suf in ("", "_static"):   # 動く版（一覧で表示）と止まり絵（「動きを減らす」設定の人用）
+        shutil.copyfile(os.path.join(ART, s + suf + ".svg"), os.path.join(OUT, "chara", s + suf + ".svg"))
 open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(PAGE)
 print("ok", len(PAGE), "bytes;", len(TYPES), "types")
