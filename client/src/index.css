@@ -1416,3 +1416,28 @@ html.cv-off main>:is(.worry-section,.who-section,.statement-section,.vision-sect
 .blog-toc ol { gap: 0; }
 .blog-toc a { display: inline-block; padding: 6px 0; }
 .blog-others a { display: block; padding: 8px 0; }
+
+/* 2026-12-12 トップ：募集年度の案内と、2028年版デジタルパンフレットの入口を目立たせる */
+.hero-source-note { font-size: 14px; line-height: 1.9; padding: 11px 18px; }
+.hero-source-note strong { font-weight: 800; background: linear-gradient(transparent 58%, var(--sun) 58%); padding: 0 .1em; }
+.hero-source-note small { display: block; margin-top: 2px; font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+.book-cta { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 4px 14px; width: 100%; max-width: 600px; margin-top: 20px; padding: 14px 16px 14px 16px; border: 3px solid #173c3e; border-radius: 22px; background: #ffe8a3; color: #173c3e; text-decoration: none; font-family: var(--pop); box-shadow: 0 6px 0 #173c3e; transition: transform .2s, box-shadow .2s; }
+.book-cta:hover { transform: translateY(-3px); box-shadow: 0 9px 0 #173c3e; }
+.book-cta:active { transform: translateY(4px); box-shadow: 0 2px 0 #173c3e; }
+.book-cta:focus-visible { outline: 3px solid #d6336c; outline-offset: 3px; }
+.book-cta-sticker { display: grid; place-items: center; align-content: center; width: 64px; height: 64px; border: 3px solid #173c3e; border-radius: 50%; background: #d6336c; color: #fff; line-height: 1.05; text-align: center; box-shadow: 2px 3px 0 #173c3e; transform: rotate(-9deg); }
+.book-cta-sticker b { display: block; font-size: 21px; font-weight: 800; letter-spacing: -.04em; }
+.book-cta-sticker i { display: block; font-style: normal; font-size: 12px; font-weight: 700; }
+.book-cta-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.book-cta-kicker { font-size: 13px; font-weight: 700; letter-spacing: .04em; line-height: 1.5; }
+.book-cta-title { font-size: clamp(17px, 4.8vw, 21px); font-weight: 800; line-height: 1.4; }
+.book-cta-go { display: grid; place-items: center; width: 38px; height: 38px; border: 2px solid #173c3e; border-radius: 50%; background: #fff; }
+.book-cta-go svg { animation: matchNudge 1.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .book-cta-go svg { animation: none; } .book-cta { transition: none; } }
+@media (max-width: 560px) { .hero-source-note { font-size: 13px; } .book-cta { gap: 4px 10px; padding: 12px 12px; } .book-cta-sticker { width: 58px; height: 58px; } .book-cta-sticker b { font-size: 19px; } .book-cta-go { width: 34px; height: 34px; } }
+.book-chip { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; max-width: 100%; margin: 0 0 18px; padding: 7px 14px 7px 8px; border: 2px solid #173c3e; border-radius: 999px; background: #ffe8a3; color: #173c3e; text-decoration: none; font-family: var(--pop); font-size: 14px; font-weight: 800; line-height: 1.4; box-shadow: 0 3px 0 #173c3e; transition: transform .2s, box-shadow .2s; }
+.book-chip:hover { transform: translateY(-2px); box-shadow: 0 5px 0 #173c3e; }
+.book-chip:focus-visible { outline: 3px solid #d6336c; outline-offset: 3px; }
+.book-chip-tag { padding: 2px 10px; border-radius: 999px; background: #d6336c; color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .03em; white-space: nowrap; }
+.book-chip svg { flex: none; }
+@media (prefers-reduced-motion: reduce) { .book-chip { transition: none; } }

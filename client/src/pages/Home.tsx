@@ -373,6 +373,7 @@ export default function Home() {
               <Eyebrow>RECRUITING / OSAKA IZUMIOTSU</Eyebrow>
               <h1 id="hero-title">美容師としての<br /><em><span className="nb">これからを、</span><span className="nb">ここから。</span></em></h1>
               <p className="hero-lead">大阪・泉大津のFLOWCLOUDとglow。はじめての就職も、経験を生かす転職も、子育てをしながらの仕事も。あなたの今に合う働き方を、募集条件と仕事の様子から確かめてください。</p>
+              <a className="book-chip" href={BOOK_ENTRY} target="_blank" rel="noopener noreferrer" data-track="book" data-placement="hero-top"><span className="book-chip-tag">2028年4月入社の方</span><span className="book-chip-text">デジタルパンフレット（WEB版）へ</span><ArrowRight size={16} aria-hidden="true" /></a>
               <div className="hero-actions">
                 <TypeHeroCard placement="hero" />
                 <MatchCta placement="hero" />
@@ -380,7 +381,15 @@ export default function Home() {
                 <a className="button button-primary" href="/?c=visit#contact" data-track="visit" data-placement="hero">サロン見学を相談する <ArrowRight size={17} aria-hidden="true" /></a>
                 <a className="button button-quiet" href="#jobs" data-track="consult" data-placement="hero">自分に合う募集を見る <ArrowDownLine /></a>
               </div>
-              <p className="hero-source-note">2027年度 新卒美容師3名募集。中途・パート・学生アルバイトの募集条件もご案内しています。<br />年度・人数・募集状態は年度により異なります<br /><a href={BOOK_ENTRY} target="_blank" rel="noopener noreferrer" data-track="book" data-placement="hero" style={{ display: "inline-block", padding: "8px 0", textDecoration: "underline" }}>2028年4月入社の方は、デジタルパンフレット（WEB版）へ</a></p>
+              <p className="hero-source-note"><strong>2027年度 新卒美容師3名募集。</strong>中途・パート・学生アルバイトの募集条件もご案内しています。<small>年度・人数・募集状態は年度により異なります</small></p>
+              <a className="book-cta" href={BOOK_ENTRY} target="_blank" rel="noopener noreferrer" data-track="book" data-placement="hero">
+                <span className="book-cta-sticker" aria-hidden="true"><b>2028</b><i>年版</i></span>
+                <span className="book-cta-body">
+                  <span className="book-cta-kicker">2028年4月入社の方は、</span>
+                  <span className="book-cta-title">デジタルパンフレット（WEB版）へ</span>
+                </span>
+                <span className="book-cta-go" aria-hidden="true"><ArrowRight size={18} /></span>
+              </a>
             </div>
             <div className="hero-visual hero-visual-photo">
               <picture>
@@ -401,7 +410,7 @@ export default function Home() {
           </div>
         </section>
 
-        <div className="ticker" aria-hidden="true"><div className="ticker-track">{[0, 1].map(k => <span key={k}>✿ 2027年度 新卒美容師3名募集 ♡ 見学・体験の相談受付中 ★ 完全週休2日（シフト制） ✿ 中途・パート・学生アルバイトもご案内 ♡ まずは気になることから ★ </span>)}</div></div>
+        <div className="ticker" aria-hidden="true"><div className="ticker-track">{[0, 1].map(k => <span key={k}>✿ 2027年度 新卒美容師3名募集 ♡ 2028年4月入社の方はデジタルパンフレットへ ★ 見学・体験の相談受付中 ♡ 完全週休2日（シフト制） ✿ 中途・パート・学生アルバイトもご案内 ♡ まずは気になることから ★ </span>)}</div></div>
         <section className="official-band" aria-label="サロン公式サイト">
           <p>♡ 働くサロンをのぞいてみよう</p>
           <a className="official-pill official-flow" href="https://www.flowcloud.net/" target="_blank" rel="noreferrer">FLOWCLOUD 公式サイト <ArrowUpRight size={15} aria-hidden="true" /></a>
