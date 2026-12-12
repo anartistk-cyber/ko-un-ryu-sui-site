@@ -54,6 +54,7 @@
 | 2026-12-10 | 木 | 採用 | 働き方・待遇（パート美容師の週3日〜・平日のみOKの見方） | part-biyoushi-shuu3nichi-heijitsu-minikata | パート 美容師 週3日 平日のみ 泉大津 | #行雲流水 #美容師求人 #働き方 #パート美容師 #週3日 #平日のみ #復職 | 内部リンク：part-biyoushi-jikyu-minikata・fukushoku-salon-erabi・getsuyou-kayou-teikyu-kurashi-minikata。Instagram(@ko_un_ryu_sui.recruit)を本文で案内 |
 | 2026-12-10 | 木 | glow | メニュー・相談のしかた（ポイントカラー・ポイントパーマ・ポイント髪質改善ストレートで試す） | point-menu-soudan-young | ポイントカラー ポイントパーマ 10代 20代 泉大津 | #髪質改善 #glow泉大津 #泉大津美容室 | 内部リンク：highlight-top-only-young・maegami-cut-soudan-young・menu-kumiawase-cut-shampoo-young。Instagram(@glow_.osaka)を本文で案内 |
 | 2026-12-11 | 金 | FLOWCLOUD | 季節・おでかけ・予約の準備（お正月休みの髪のおうちケア：乾かし方・帰省先・大掃除後の頭皮・店頭のコタ相談） | oyasumi-home-care-40-50 | お正月 髪 ケア 40代 50代 / 乾かし方 | #年末 #ホームケア #FLOWCLOUD #泉大津美容室 #泉大津駅 #泉州 | FC内の既存記事（冬の広がり・ヘアセット・頭皮・コタ・店販・営業日） |
+| 2026-12-12 | 土 | 採用 | 体験・見学（体験・見学の日程の選び方：学校帰り・休みの日・定休月火） | taiken-kengaku-nittei-erabikata | サロン見学 体験 日程 学校帰り 美容学生 高校生 | #行雲流水 #サロン見学 #美容師体験 #体験の日程 | 内部リンク：taiken-guide・lesson-taiken-yoru-minikata・cast-taiken-1jikan-minikata・/recruit/student。Instagram(@ko_un_ryu_sui.recruit)を本文で案内 |
 
 ## 要確認（食い違い・未確認の事実）
 （なし）
