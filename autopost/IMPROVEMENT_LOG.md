@@ -1586,3 +1586,4 @@
 - 2026-12-13 夜：FC・glow の /cut/ 説明文に前髪だけのフロントカット1,100円（シャンプーブロー別）を追加、glow /men/ 説明文を「男の散髪」に。ビルド成功・manifest 再生成済み。push 待ち（パッチで送付）。順位が高いのにクリック0の語は、題名が既に最適化済みのため説明文の微調整にとどめ、効果は 2〜4 週後に判定。
 - 2026-12-13 23時台：承認45。FLOWCLOUD・glow の .htaccess 末尾にセキュリティヘッダー4本を追記（server-files/htaccess-security-headers.txt）。入力は Claude、保存は藤津さん。両サイトのトップ・menu・cut または men で 200 と4ヘッダーを実測。承認46（glow の REST ユーザー一覧）は未設定。
 - 2026-12-13 23:27：上記の説明文の改善（FC・glow の /cut/、glow /men/）を push（5dd9f42a）し、本番の反映を確認。EFFECT_CHECKS の2週間後は 12/27、4週間後は 1/10。
+- 2026-12-13 23:40：承認46。glow の .htaccess 先頭にユーザー一覧APIの遮断を追記（server-files/htaccess-glow-block-rest-users.txt）。入力は Claude、保存は藤津さん。users API は 403、トップ等の主要ページは 200、ヘッダー4本も維持を実測。/author/glow-wp-admin/ と ?author=1 は 200 のまま。

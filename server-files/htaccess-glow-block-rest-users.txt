@@ -1,0 +1,8 @@
+# ---- 未ログイン向けにユーザー一覧APIを返さない（2026-12-13 追記・承認46）----
+# glow の .htaccess の先頭（# BEGIN WordPress より前）に置く
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^(index\.php/)?wp-json/wp/v2/users(/[0-9]+)?/?$ - [F,NC,L]
+RewriteCond %{QUERY_STRING} rest_route=(/|%2F)+wp(/|%2F)+v2(/|%2F)+users [NC]
+RewriteRule ^ - [F,L]
+</IfModule>
