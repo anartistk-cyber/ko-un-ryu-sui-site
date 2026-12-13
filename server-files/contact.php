@@ -17,7 +17,6 @@ const MAIL_FROM_NAME = '株式会社行雲流水 採用';
 // 通知を受け取るアドレス（複数可）
 const MAIL_TO = [
     'info@ko-un-ryu-sui.com',
-    'muu.fs.official@gmail.com',
 ];
 // フォームを設置しているドメイン（他サイトからの送信を拒否します）
 const ALLOWED_HOSTS = ['ko-un-ryu-sui.com', 'www.ko-un-ryu-sui.com'];
