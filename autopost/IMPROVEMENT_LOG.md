@@ -1593,3 +1593,5 @@
 - 2026-12-14 効果確認の記入：L76（FC ヘアセット記事）は判断保留（表示30未満）。求人の表現修正2行はジョブメドレー公開ページを確認し、1641750・1641784 に旧表現が残る（正職員2本。12/17・12/25 に再確認）。1690532 はページが見つからない表示。
 - 2026-12-14 ジョブメドレー管理画面を読み取り（変更なし）：10件中8件が「掲載中修正申請中」（1641750・1641784・1641760・1641819・1690507・1690518・1690532・1690540。更新 12/11 のまま）、2件（FC 1690563・1690572）が「掲載中」。正職員2本の旧表現が残るのは審査待ちのため。1690532 の公開ページは 404（理由は未確認）。
 - 2026-12-14 本番確認：採用 /jobs/stylist の新しい題名（0:17、HTTP 200）、FC・glow の /headspa/ のリード文と FAQ（0:27、HTTP 200、幅375で横はみ出しなし）。
+- 2026-12-14 1時台：IndexNow 送信（FC /headspa/ /cut/・glow /headspa/ /cut/ /men/・採用 /jobs/stylist、3サイトとも200）。Search Console でインデックス登録をリクエスト（/jobs/stylist・FC と glow の /headspa/）。採用トップの PageSpeed 100点・CLS 0.002。
+- 2026-12-14 GA4（28日 11/16〜12/13・読み取りのみ。探索の表を作らず標準レポート「イベント」で読めた）：キーイベント155＝cta_net_reserve 78・cta_hotpepper 60・cta_tel 10・cta_line 7（合計一致）。採用は recruit_form_start 6・recruit_form_error 3・recruit_line_click 2、recruit_lead_saved はイベント一覧（32種）に無し＝送信完了0。送信先 contact.php は GET に 405 で応答（実際の送信は未テスト）。流入（セッション1,021）：直接314・google/organic 231・google/gbp 133・ko-unryu-sui.com/referral 84・line 53・yahoo 53・instagram 35・threads 19。
