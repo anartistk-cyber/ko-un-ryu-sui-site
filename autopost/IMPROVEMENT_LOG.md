@@ -1595,3 +1595,4 @@
 - 2026-12-14 本番確認：採用 /jobs/stylist の新しい題名（0:17、HTTP 200）、FC・glow の /headspa/ のリード文と FAQ（0:27、HTTP 200、幅375で横はみ出しなし）。
 - 2026-12-14 1時台：IndexNow 送信（FC /headspa/ /cut/・glow /headspa/ /cut/ /men/・採用 /jobs/stylist、3サイトとも200）。Search Console でインデックス登録をリクエスト（/jobs/stylist・FC と glow の /headspa/）。採用トップの PageSpeed 100点・CLS 0.002。
 - 2026-12-14 GA4（28日 11/16〜12/13・読み取りのみ。探索の表を作らず標準レポート「イベント」で読めた）：キーイベント155＝cta_net_reserve 78・cta_hotpepper 60・cta_tel 10・cta_line 7（合計一致）。採用は recruit_form_start 6・recruit_form_error 3・recruit_line_click 2、recruit_lead_saved はイベント一覧（32種）に無し＝送信完了0。送信先 contact.php は GET に 405 で応答（実際の送信は未テスト）。流入（セッション1,021）：直接314・google/organic 231・google/gbp 133・ko-unryu-sui.com/referral 84・line 53・yahoo 53・instagram 35・threads 19。
+- 2026-12-14 【重要】採用フォームの通知先に、関係のない業者のアドレス1件が入っていた（藤津さん指摘。リポジトリの控えは 10/31 の初回コミットから、サーバーの public_html/contact.php にも同じ行を確認）。控えから削除して push（35b1208f）。サーバーは編集画面で行を削除し、保存は藤津さん待ち。テスト送信は未実施。未確認：過去に送られた件数、match 側の通知先、info@ のメール転送設定。
