@@ -355,3 +355,17 @@
 - 検証: sitemap 53URL／vite build／prerender／publish-gate すべて通過。
 - 数字（Search Console・GA4）は未取得（クラウドのみの実行）。推測しない。
 - 次回: 日曜は地域・暮らし＋週次レビュー。
+
+## 実行ログ 2026-12-13（日・自動実行）
+- 曜日／テーマ：日＝地域・暮らし／見学に行く前の下調べ（泉大津駅からFLOWCLOUD 徒歩約3分・glow 東口 徒歩約1分・お車の考え方）。今週の軸「年末年始の予約と営業」は地域テーマに無理なく結べないため触れていない。izumiotsu-kurashi-hataraku・tsukin-kishiwada-izumi-sakai・taiken-kengaku-nittei-erabikata と被らないよう「行き方・駐車場」に絞った。
+- 準備: origin/main に揃えて作業（add_repo/register_repo_rootのツールは無く、スコープ済みのままclone済み）。`npm ci` を実施。
+- 調査: WebSearchはこの回は未実施（無人実行・既存の調査結果を踏襲）。
+- 記事追加: ekikara-kengaku-ikikata-shitashirabe ／ 狙い: 泉大津駅 美容室 見学 行き方 駐車場 美容学生 保護者 ／ 事実はFACTS.mdのみ（FLOWCLOUD 泉大津市東雲町1-20・〒595-0026・駅徒歩約3分／glow 旭町18-3 いずみおおつCITY 1F・〒595-0025・東口徒歩約1分／FLOWCLOUD駐車場 敷地内・無料・4台／glow アルザ地下駐車場・営業9:00〜20:00・定休月火不定休・選考 見学→面接→採用）。見学者の駐車可否・台数以外の条件・所要時間は未確認のため「申し込み時に相談」とした。
+- タグ: 行雲流水／美容師求人／泉大津／泉州／泉大津駅／見学／保護者（7個）。
+- 画像・動画: バナー（make-banner）＋本文写真2枚（FLOWCLOUD外観・glow受付）＋動画1本（FLOWCLOUD外観・glow受付・夜の外観の写真から約15秒・282KB・AI生成なし）。
+- カバー済みテーマに追加: ekikara-kengaku-ikikata-shitashirabe（地域・暮らし／見学前の行き方・駐車場の下調べ）
+- 既存記事改善（日曜の週次レビュー）: ①salon-erabi-checklist の ctas に「体験・見学の日程の選び方」「見学の行き方の下調べ」を追加 ②student-baito の ctas に「体験・見学の日程の選び方」を追加。給与の書き方（基本給23万円＋固定残業代4万円・24時間分）は全記事で12/9の指示どおりそろっていることを grep で確認。student-baito の時給1,300円〜は FACTS.md に無いため、藤津さんに確認が必要（直していない）。
+- EFFECT_CHECKS の判定: 数字（Search Console・GA4）が取れないクラウド実行のため判定せず（推測しない）。Instagram投稿・下書きは作らない（11/22指示）。本文で採用Instagramを案内。
+- 検証: sitemap 54URL／vite build／prerender／publish-gate すべて通過。
+- 数字（Search Console・GA4）は未取得（クラウドのみの実行）。
+- 次回: 月曜は就職活動の見方（今週の軸「新しい年の準備」＝新年の就活・転職の準備）。
