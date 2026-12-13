@@ -310,7 +310,7 @@
   },
   {
    "path": "headspa/index.html",
-   "sha256": "6f42c1971bc408152ebc4f320ae62b13331b88032e8ea4725397680e6e47594b"
+   "sha256": "8101edbdee3cdf098fbb138e6cf31f919963d4db0bf45b44c3a7a2e1fbe802ba"
   },
   {
    "path": "index.html",
@@ -318,7 +318,7 @@
   },
   {
    "path": "llms-full.txt",
-   "sha256": "d8a55e56ad2c4c21ba5b9c64e64b68301f23f4e5d18ab45c0391212ceb7c81e3"
+   "sha256": "249d6e1b2fc9a8ec2581f4b55587266b092da03830f89b5281a957c3738bac33"
   },
   {
    "path": "llms.txt",
@@ -454,7 +454,7 @@
   },
   {
    "path": "sitemap-fc.xml",
-   "sha256": "819853b3c7d8a056669d39cafd6c387136349915cfc7d183b0e90e236cc838bf"
+   "sha256": "8fdb506d6cdc1532187f4e61dd5928a65cc6f08340005bcd3aca6aee9415bbc5"
   },
   {
    "path": "straight/index.html",

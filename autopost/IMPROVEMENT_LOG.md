@@ -1588,3 +1588,4 @@
 - 2026-12-13 23:27：上記の説明文の改善（FC・glow の /cut/、glow /men/）を push（5dd9f42a）し、本番の反映を確認。EFFECT_CHECKS の2週間後は 12/27、4週間後は 1/10。
 - 2026-12-13 23:40：承認46。glow の .htaccess 先頭にユーザー一覧APIの遮断を追記（server-files/htaccess-glow-block-rest-users.txt）。入力は Claude、保存は藤津さん。users API は 403、トップ等の主要ページは 200、ヘッダー4本も維持を実測。/author/glow-wp-admin/ と ?author=1 は 200 のまま。
 - 2026-12-13 23:42：承認46の続き。glow で管理者名が出る残りの経路（/author/、?author=、wp-sitemap-users、oEmbed）も 403 に。保存は藤津さん。主要ページは 200 を実測。
+- 2026-12-13 深夜：検索語「ヘッドスパ 泉大津」（FC 56表示・10.2位／glow 40表示・16.5位）。FC・glow の /headspa/ の冒頭に駅徒歩・最低価格を先出しし、FAQ を1問追加（藤津さんOK）。題名・説明文は変更なし。効果は 12/27・1/10 に判定。
