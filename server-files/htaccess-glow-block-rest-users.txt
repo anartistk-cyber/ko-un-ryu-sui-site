@@ -5,4 +5,9 @@ RewriteEngine On
 RewriteRule ^(index\.php/)?wp-json/wp/v2/users(/[0-9]+)?/?$ - [F,NC,L]
 RewriteCond %{QUERY_STRING} rest_route=(/|%2F)+wp(/|%2F)+v2(/|%2F)+users [NC]
 RewriteRule ^ - [F,L]
+# 投稿者ページ・ユーザー用サイトマップ・oEmbed も止める
+RewriteRule ^(index\.php/)?(author(/|$)|wp-sitemap-users|wp-json/oembed/) - [F,NC,L]
+RewriteCond %{REQUEST_URI} !/wp-admin/
+RewriteCond %{QUERY_STRING} (^|&)(author=[0-9]|rest_route=(/|%2F)+oembed) [NC]
+RewriteRule ^ - [F,L]
 </IfModule>

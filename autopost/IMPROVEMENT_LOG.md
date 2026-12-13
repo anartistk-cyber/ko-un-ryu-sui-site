@@ -1587,3 +1587,4 @@
 - 2026-12-13 23時台：承認45。FLOWCLOUD・glow の .htaccess 末尾にセキュリティヘッダー4本を追記（server-files/htaccess-security-headers.txt）。入力は Claude、保存は藤津さん。両サイトのトップ・menu・cut または men で 200 と4ヘッダーを実測。承認46（glow の REST ユーザー一覧）は未設定。
 - 2026-12-13 23:27：上記の説明文の改善（FC・glow の /cut/、glow /men/）を push（5dd9f42a）し、本番の反映を確認。EFFECT_CHECKS の2週間後は 12/27、4週間後は 1/10。
 - 2026-12-13 23:40：承認46。glow の .htaccess 先頭にユーザー一覧APIの遮断を追記（server-files/htaccess-glow-block-rest-users.txt）。入力は Claude、保存は藤津さん。users API は 403、トップ等の主要ページは 200、ヘッダー4本も維持を実測。/author/glow-wp-admin/ と ?author=1 は 200 のまま。
+- 2026-12-13 23:42：承認46の続き。glow で管理者名が出る残りの経路（/author/、?author=、wp-sitemap-users、oEmbed）も 403 に。保存は藤津さん。主要ページは 200 を実測。
