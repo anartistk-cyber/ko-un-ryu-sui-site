@@ -209,12 +209,20 @@
    "sha256": "9b3448012421c8b15a6f4f08655e264eece4e575c2683b9c6f39321ffd1529f9"
   },
   {
+   "path": "images/blog/cast-taiken-1jikan-minikata.mp4",
+   "sha256": "057d0e9fdbe46f885882c91a73fcd6f4ae135fa3a2d7e6dd975a509402b8a8ab"
+  },
+  {
    "path": "images/blog/ekikara-kengaku-ikikata-shitashirabe-poster.jpg",
    "sha256": "620c39a5867db1c142cf282c4f2193234d8f374bfd177f0d22b14723e3037f85"
   },
   {
    "path": "images/blog/ekikara-kengaku-ikikata-shitashirabe.jpg",
    "sha256": "32f6acb577ca5952584ceff258e79d32bc7479f11e081dea61c6e633985b7e8b"
+  },
+  {
+   "path": "images/blog/ekikara-kengaku-ikikata-shitashirabe.mp4",
+   "sha256": "500b887fcb74a75cb0260ea7f82bc49eed90046236021d02f04479c375dcb03f"
   },
   {
    "path": "images/blog/fukushoku-salon-erabi.jpg",
@@ -229,12 +237,20 @@
    "sha256": "a25606939748bc749cd4393b8e18f26c12daf241215c1491f9b99e32b2f501bd"
   },
   {
+   "path": "images/blog/fuyu-cut-wig-renshu-minikata.mp4",
+   "sha256": "2fb2b0acb6c6065ff531b20dc73390ba2df47ba61f7c24ddaf54726ad4d49207"
+  },
+  {
    "path": "images/blog/fuyuyasumi-shuukatsu-junbi-rirekisho-minikata-poster.jpg",
    "sha256": "c40dd5a807491640e99dd97d797b1798d2c35c72af753071fc3b3501a0cee1f7"
   },
   {
    "path": "images/blog/fuyuyasumi-shuukatsu-junbi-rirekisho-minikata.jpg",
    "sha256": "e64ba7984fb35336b5f6c736f7a7fd3c947cb745207e5ae2efa4bb4d5351fc71"
+  },
+  {
+   "path": "images/blog/fuyuyasumi-shuukatsu-junbi-rirekisho-minikata.mp4",
+   "sha256": "5653069aabb9692470396460e95f449bbc57d7481d1c43d2555f4460f6f31c39"
   },
   {
    "path": "images/blog/gakusei-kengaku-kakunin.jpg",
@@ -249,12 +265,20 @@
    "sha256": "6447bbe420a40d6e8d696e1feb720b0687268619705b2631885994b272c60abb"
   },
   {
+   "path": "images/blog/getsuyou-kayou-teikyu-kurashi-minikata.mp4",
+   "sha256": "c44d1e941d0d94884dbe9d917cf8c62886ca2fb25b862354b74ea1c7a33f75c8"
+  },
+  {
    "path": "images/blog/guest-taiken-okyakusama-no-tachiba-minikata-poster.jpg",
    "sha256": "e5cadb6769457f475f5648cfc9a55486db00daf0fa4e0f3eaf17a89e175ebf06"
   },
   {
    "path": "images/blog/guest-taiken-okyakusama-no-tachiba-minikata.jpg",
    "sha256": "6b88347b252a7266e0d116365905e40f31d905148f5415b780c21818e2db5997"
+  },
+  {
+   "path": "images/blog/guest-taiken-okyakusama-no-tachiba-minikata.mp4",
+   "sha256": "63eefb1c6a92b19561da0d49f28ff4129837dda2d258c6bce877e242d62f9ddd"
   },
   {
    "path": "images/blog/hogosha-biyoushi-shuushoku-shinpai.jpg",
@@ -269,12 +293,20 @@
    "sha256": "a000abdbbe5e92f1cd2c18877ae58ec3a012b420ab9873e1d8a021143fd07b6c"
   },
   {
+   "path": "images/blog/izumiotsu-kurashi-hataraku-minikata.mp4",
+   "sha256": "7c680d0ec49b9a047979a270adc94d7fd0c68ba2b49d475b45c0781918c8bf9d"
+  },
+  {
    "path": "images/blog/kengaku-hikaku-memo-minikata-poster.jpg",
    "sha256": "a0e9b3afbd080b6188cae4b46c75fa7da0f7e65d010213f322c04203292ac55a"
   },
   {
    "path": "images/blog/kengaku-hikaku-memo-minikata.jpg",
    "sha256": "054aa6bc209bcff51debbd4224a78998bc896e472e10949e7ee243db96976647"
+  },
+  {
+   "path": "images/blog/kengaku-hikaku-memo-minikata.mp4",
+   "sha256": "b7af1bb1672b04cb3e175284228af5b88bb8eee42805936b2568bbf9ca1f6941"
   },
   {
    "path": "images/blog/kotei-zangyo-minikata.jpg",
@@ -293,12 +325,20 @@
    "sha256": "0a8bb3030952b44fe1598964a847774559a7a3bebedb9806f0f3431b585b9915"
   },
   {
+   "path": "images/blog/kurashikata-kotsuhi-yachin-hojo-minikata.mp4",
+   "sha256": "ee562e7902ac64f977ba2d24d86cda568835e187350f82339a0d34eced9e5743"
+  },
+  {
    "path": "images/blog/kyoiku-hiyo-koshuhi-minikata-poster.jpg",
    "sha256": "ccc28da6b31b7b02deecaa87b6f17f0d391964bed702d4db915fd7a94f71f69a"
   },
   {
    "path": "images/blog/kyoiku-hiyo-koshuhi-minikata.jpg",
    "sha256": "9b31c97905802b040a2197bdac7816513a2ca4333d06227458fef0679337981f"
+  },
+  {
+   "path": "images/blog/kyoiku-hiyo-koshuhi-minikata.mp4",
+   "sha256": "46c3b553d550d9c3d3c5a63f6e3cc9a1384a858d78f39bb69cc3103258d4b0a5"
   },
   {
    "path": "images/blog/kyujitsu-yukyu-minikata.jpg",
@@ -313,12 +353,20 @@
    "sha256": "c5366918901edf42e3d826fb8788f17375764a4c0c567f393063c7129cb46937"
   },
   {
+   "path": "images/blog/lesson-taiken-yoru-minikata.mp4",
+   "sha256": "a7b666cbb39713f0660c4d7bb9645068337e3371a7a040df999a0a37e50e9deb"
+  },
+  {
    "path": "images/blog/menkyo-shutoku-mikomi-shuukatsu-minikata-poster.jpg",
    "sha256": "2ae13b961e4c12336a857d690ab8031d9104af98d2a110dc84ee9ea7577adf68"
   },
   {
    "path": "images/blog/menkyo-shutoku-mikomi-shuukatsu-minikata.jpg",
    "sha256": "09d47f6f58218bdc6c983ba940fc2b26e9d283776e009c92078e0f5149533f1e"
+  },
+  {
+   "path": "images/blog/menkyo-shutoku-mikomi-shuukatsu-minikata.mp4",
+   "sha256": "7d8cf88586032fcf7c4bbf397e331559ffe34c52d3dc6eed613c3b0788114c45"
   },
   {
    "path": "images/blog/nenmatsu-hataraku-kakunin-minikata-poster.jpg",
@@ -329,12 +377,20 @@
    "sha256": "70a8835a6d107b24a13d53ca3f7012e3b862179f398973a193fe65177197e0c1"
   },
   {
+   "path": "images/blog/nenmatsu-hataraku-kakunin-minikata.mp4",
+   "sha256": "9032ceeadbabebe0663b2a43ba7257ebf17717a076a679a52d6b8381516d4201"
+  },
+  {
    "path": "images/blog/nenme-wig-60-monitor-80-minikata-poster.jpg",
    "sha256": "32cea355926b583bbcbd6f3077c10f0d9f05c40f72f1a84feef22e8e129ab96b"
   },
   {
    "path": "images/blog/nenme-wig-60-monitor-80-minikata.jpg",
    "sha256": "52186e570df6026b6cae9fa337d14b944f774158d7cf9bab48e8b4d4c05af221"
+  },
+  {
+   "path": "images/blog/nenme-wig-60-monitor-80-minikata.mp4",
+   "sha256": "43340aa92f5db81c53852f1e0cfbdfba860de5aedfd1ba07ee211b18c8183884"
   },
   {
    "path": "images/blog/part-biyoushi-jikyu-minikata-poster.jpg",
@@ -345,12 +401,20 @@
    "sha256": "32c4911bdc2ee01f759a1e53517a5e1a41df77ed26aea6c7ab92a31bd105df54"
   },
   {
+   "path": "images/blog/part-biyoushi-jikyu-minikata.mp4",
+   "sha256": "de742b551b8a65d23b9ea9fc9c16a2792e7b33f6280403f7dff995f1299b1702"
+  },
+  {
    "path": "images/blog/part-biyoushi-shuu3nichi-heijitsu-minikata-poster.jpg",
    "sha256": "63c0bac01a538a65e778f51c06aa0725b2f070efdc85086bacdd3504a5b1e03e"
   },
   {
    "path": "images/blog/part-biyoushi-shuu3nichi-heijitsu-minikata.jpg",
    "sha256": "9457d1fc2f528ac30eafd30dccbb211649e19c5e333c61f96ecf409edfbb8b6b"
+  },
+  {
+   "path": "images/blog/part-biyoushi-shuu3nichi-heijitsu-minikata.mp4",
+   "sha256": "cd9485dbb17adea467ce93448eefb3ca5b9c08d37a1ef0eaebb68c3db420be89"
   },
   {
    "path": "images/blog/salon-ninzu-funiki-minikata.jpg",
@@ -373,6 +437,10 @@
    "sha256": "4b8147b2c4d003b0422ffb6c45904f24738380bbd51504cf9a5f41a38943b0c4"
   },
   {
+   "path": "images/blog/shuukatsu-nagare-jiki-minikata.mp4",
+   "sha256": "3fce1d954b0abe78f60574ce1b6d0cb323f32349ddc50ee619e71a5e1bda9b53"
+  },
+  {
    "path": "images/blog/taiken-kengaku-nittei-erabikata-poster.jpg",
    "sha256": "59f4c483a72d33dc543944ab51d5de7890bdb3daa348396a6d139916533c37ad"
   },
@@ -381,12 +449,20 @@
    "sha256": "4bded25a4d8c93720fd8aa804665ba9d3d87c2945bdb628ab0b783b0275493fe"
   },
   {
+   "path": "images/blog/taiken-kengaku-nittei-erabikata.mp4",
+   "sha256": "73b064821ec7ce71efd93b369cd24fcb15ebbdee027a5bf5133a308ce8c5a8c0"
+  },
+  {
    "path": "images/blog/teate-9kirei-gekkyu-minikata-poster.jpg",
    "sha256": "0278967ef2056b019d0ab97f280dc751eecffb3d8c1b741f85cc59d2c6839e55"
   },
   {
    "path": "images/blog/teate-9kirei-gekkyu-minikata.jpg",
    "sha256": "59ec2639c0301899c83330a203baab51620f3230f733469897d686bfe3392ac6"
+  },
+  {
+   "path": "images/blog/teate-9kirei-gekkyu-minikata.mp4",
+   "sha256": "8c3c546f782a2df64cbc8c69817fc7f5f6e545a184fe1ef2dc9ec280f6a9ec96"
   },
   {
    "path": "images/blog/tsukin-kishiwada-izumi-sakai.jpg",
