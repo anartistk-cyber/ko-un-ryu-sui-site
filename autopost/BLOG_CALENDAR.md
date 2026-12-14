@@ -69,3 +69,4 @@
 
 | 2026-12-12 | 土 | glow | スタイル・おでかけ（冬休みのイメチェン：参考写真の見せ方・長さ／前髪／色・年末年始の営業日） | imechen-sankoushashin-fuyuyasumi-young | イメチェン 参考写真 10代 20代 泉大津 |
 | 2026-12-13 | 日 | 採用 | 地域・暮らし（見学前の行き方：FLOWCLOUD 徒歩約3分・glow 東口 徒歩約1分・駐車場の考え方） | ekikara-kengaku-ikikata-shitashirabe | 泉大津駅 美容室 見学 行き方 駐車場 | #行雲流水 #泉大津 #泉州 #泉大津駅 #見学 | 内部リンク：taiken-kengaku-nittei-erabikata・taiken-guide・izumiotsu-kurashi-hataraku-minikata・hogosha-biyoushi-shuushoku-shinpai・/area。Instagram(@ko_un_ryu_sui.recruit)を本文で案内 |
+| 2026-12-14 | 月 | 採用 | 就職活動（冬休みの就活準備：履歴書の下書き・自分の言葉メモ） | fuyuyasumi-shuukatsu-junbi-rirekisho-minikata | 美容学生 就活 冬休み 履歴書 | #行雲流水 #美容学生 #就活 #履歴書 #冬休み | 内部リンク：gakusei-kengaku-kakunin・kengaku-hikaku-memo-minikata・shuukatsu-nagare-jiki-minikata・taiken-kengaku-nittei-erabikata。Instagram(@ko_un_ryu_sui.recruit)を本文で案内 |

@@ -369,3 +369,16 @@
 - 検証: sitemap 54URL／vite build／prerender／publish-gate すべて通過。
 - 数字（Search Console・GA4）は未取得（クラウドのみの実行）。
 - 次回: 月曜は就職活動の見方（今週の軸「新しい年の準備」＝新年の就活・転職の準備）。
+
+## 実行ログ 2026-12-14（月・自動実行）
+- 曜日／テーマ：月＝就職活動の見方／冬休みにできる就活準備（履歴書の下書き・自分の言葉メモ・見学で聞きたいことの整理）。今週の軸「新しい年の準備」＝新年の就活の準備。shuukatsu-nagare-jiki・kengaku-hikaku-memo・gakusei-kengaku-kakunin と被らないよう「休みのあいだの準備」に絞った。
+- 準備: main に切り替え・ff（origin/main と同じ）。`npm ci` 実施。
+- 調査: WebSearchはこの回は未実施（無人実行・既存の調査結果を踏襲）。
+- 記事追加: fuyuyasumi-shuukatsu-junbi-rirekisho-minikata ／ 狙い: 美容学生 就活 冬休み 履歴書 新卒 ／ 事実はFACTS.mdのみ（選考 見学→面接→採用・提出書類 履歴書・応募資格 美容師免許〈取得見込み含む〉・営業9:00〜20:00/定休月火不定休）。年末年始の営業日・募集状況は変わるため「公式LINE・見学相談で確認」とした。履歴書の書式・面接の質問内容は未確認のため断定せず。
+- タグ: 行雲流水／美容師求人／美容学生／就活／履歴書／冬休み／新卒（7個）。
+- 画像・動画: バナー（make-banner）＋本文写真1枚（ミーティング）＋動画1本（FLOWCLOUD店内・glow店内・ミーティングの写真から約15秒・271KB・AI生成なし）。
+- カバー済みテーマに追加: fuyuyasumi-shuukatsu-junbi-rirekisho-minikata（就職活動／冬休みの就活準備・履歴書下書き）
+- 既存記事改善: 日曜ではないため週次レビューなし。Instagram投稿・下書きは作らない（11/22指示）。本文で採用Instagramを案内。
+- 検証: sitemap 55URL／vite build／prerender／publish-gate すべて通過。
+- 数字（Search Console・GA4）は未取得（クラウドのみの実行）。推測しない。
+- 次回: 火曜は教育・技術。
