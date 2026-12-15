@@ -23,6 +23,7 @@
 | LINE公式アカウント（ビジネスプロフィールのWebサイト欄・2026-11-09 開始） | `https://www.flowcloud.net/?utm_source=line&utm_medium=social&utm_campaign=profile` | – |
 | LINE公式（行雲流水＝採用）のリッチメニューからFLOWCLOUDへ（2026-11-09 開始） | `https://www.flowcloud.net/?utm_source=line&utm_medium=social&utm_campaign=recruit_richmenu` | – |
 | LINE公式アカウント（一斉配信） | `https://flowcloud.net/?utm_source=line&utm_medium=social&utm_campaign=broadcast_202611` | – |
+| LINE公式アカウント（一斉配信・12月・年内のご来店のお誘い／OK 48 のあと配信） | `https://www.flowcloud.net/hair-care-40-50/?utm_source=line&utm_medium=social&utm_campaign=broadcast_202612&utm_content=visit` | – |
 | ホットペッパービューティー（サロンページのHPリンク） | `https://flowcloud.net/?utm_source=hotpepper&utm_medium=referral&utm_campaign=salon_page` | – |
 | 店内QR（受付・レジ横など） | `https://flowcloud.net/?utm_source=store_qr&utm_medium=qr&utm_campaign=counter` | `autopost/utm-qr/fc_store_counter.png` |
 | チラシ・名刺・ショップカード | `https://flowcloud.net/?utm_source=flyer&utm_medium=print&utm_campaign=202611_card` | `autopost/utm-qr/fc_flyer_202611.png` |
@@ -39,6 +40,7 @@
 | LINE公式（行雲流水＝採用）のリッチメニューからglowへ（2026-11-09 開始） | `https://glow-izumiotsu.jp/?utm_source=line&utm_medium=social&utm_campaign=recruit_richmenu` | – |
 | LINE公式アカウント（時間外の自動返信・2026-11-09 開始） | `https://glow-izumiotsu.jp/?utm_source=line&utm_medium=social&utm_campaign=autoreply` | – |
 | LINE公式アカウント（一斉配信） | `https://glow-izumiotsu.jp/?utm_source=line&utm_medium=social&utm_campaign=broadcast_202611` | – |
+| LINE公式アカウント（一斉配信・12月・年内のご来店のお誘い／OK 48 のあと配信） | `https://glow-izumiotsu.jp/young/?utm_source=line&utm_medium=social&utm_campaign=broadcast_202612&utm_content=visit` | – |
 | ホットペッパービューティー（サロンページのHPリンク） | `https://glow-izumiotsu.jp/?utm_source=hotpepper&utm_medium=referral&utm_campaign=salon_page` | – |
 | 店内QR（受付・レジ横など） | `https://glow-izumiotsu.jp/?utm_source=store_qr&utm_medium=qr&utm_campaign=counter` | `autopost/utm-qr/glow_store_counter.png` |
 | チラシ・名刺・ショップカード | `https://glow-izumiotsu.jp/?utm_source=flyer&utm_medium=print&utm_campaign=202611_card` | `autopost/utm-qr/glow_flyer_202611.png` |
