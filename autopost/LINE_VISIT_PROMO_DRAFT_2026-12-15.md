@@ -24,7 +24,7 @@ LINE は「吹き出し1つ×配信できた友だち数」で数える。プラ
 
 - **FLOWCLOUD は、12月にあと2回までしか送れない**（1回約1,263通×2＝約2,526通。3回は足りない）。2回送ると12月末の残りは約650〜700。→ **今回は1回だけ送り、2回目は反応を見て決める**（案は下）。
 - glow は友だちが少なく、通数に余裕がある（2回送っても12月末の残り約3,900）。ただし、送りすぎると友だちが減る（ブロック）ので、FLOWCLOUD にそろえて12月は1回。
-- 1通の中身は「吹き出し1つ・500字まで」。FLOWCLOUD 460字、glow 472字（URL 込み）。吹き出しを2つにすると通数が2倍になるので、1つにまとめた。
+- 1通の中身は「吹き出し1つ・500字まで」。FLOWCLOUD 449字、glow 471字（URL 込み）。吹き出しを2つにすると通数が2倍になるので、1つにまとめた。
 
 ## 送る日時（案）【12/15 17:27 藤津さんの指示で変更】
 - **今夜 12/15（火）20:00 に予約配信**（glow は 20:05）。「OK 48」のあと Claude が LINE 管理画面で予約する。配信前なら取り消せる。予約を入れる締め切りは 19:30 ごろ（20:00 に間に合わせるため）。
@@ -33,7 +33,7 @@ LINE は「吹き出し1つ×配信できた友だち数」で数える。プラ
 - 夜の配信は、12/1 9:00 や 11/27 12:00 と時間帯が違う。開封の読みは翌朝に取る（比較の基準は朝・昼の配信）。
 
 ## 文面（案）
-### FLOWCLOUD（460字）
+### FLOWCLOUD（449字）
 ```
 FLOWCLOUDです。いつもありがとうございます🌿
 
@@ -51,11 +51,11 @@ FLOWCLOUDです。いつもありがとうございます🌿
 TEL 0725-90-5699
 
 ▼メニュー・料金／ネット予約
-https://www.flowcloud.net/hair-care-40-50/?utm_source=line&utm_medium=social&utm_campaign=broadcast_202612&utm_content=visit
+https://www.flowcloud.net/menu/?utm_source=line&utm_medium=social&utm_campaign=broadcast_202612&utm_content=visit
 
 営業 9:00〜20:00（最終受付18:00）
 ```
-### glow（472字）
+### glow（471字）
 ```
 glowです。いつもありがとうございます🎀
 
@@ -74,11 +74,11 @@ glowです。いつもありがとうございます🎀
 TEL 0725-51-7222
 
 ▼メニュー・料金／ネット予約
-https://glow-izumiotsu.jp/young/?utm_source=line&utm_medium=social&utm_campaign=broadcast_202612&utm_content=visit
+https://glow-izumiotsu.jp/menu/?utm_source=line&utm_medium=social&utm_campaign=broadcast_202612&utm_content=visit
 
 営業 9:00〜20:00（最終受付18:00）
 ```
-- リンク先：FLOWCLOUD＝「40代・50代の髪質改善」ページ（メニューと料金・ネット予約へ進める）、glow＝「10代・20代の方へ」ページ（同じ）。どちらも本番で公開済み。UTM は `utm_source=line&utm_medium=social&utm_campaign=broadcast_202612&utm_content=visit`（11月の一斉配信の印 broadcast_202611 の続き。UTM_LINKS.md に足す）。
+- リンク先【12/15 17:32 藤津さん「年代は書かない・お客様には見えない方が良い」で変更】：両店とも「メニュー・料金」ページ（/menu/。ネット予約のボタンあり）。年代の入ったページ（FLOWCLOUD の /hair-care-40-50/・glow の /young/）は、リンクのアドレスと LINE のプレビューの題に年代が出るので使わない。本文にも年代は書いていない。UTM は `utm_source=line&utm_medium=social&utm_campaign=broadcast_202612&utm_content=visit`（11月の一斉配信の印 broadcast_202611 の続き。UTM_LINKS.md に足す）。
 - 料金はサイトのメニュー表と同じ（税込。FLOWCLOUD＝髪質改善ストレート¥16,500〜・シスキュア¥3,850・リフトアップヘッドスパ30分¥5,500・カット¥5,500／glow＝カット¥5,500・カラー¥6,600〜・髪質改善ストレート¥16,500〜・シスキュア¥3,850・炭酸ヘッドマッサージ10分¥2,200）。
 
 ## 文面で守ったこと（FACTS の範囲）
