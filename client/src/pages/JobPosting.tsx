@@ -55,6 +55,9 @@ const salonSection = (extra?: ReactNode): Section => ({
   </>,
 });
 
+// 給与・条件を FACTS.md と見直した日。変えたらこの日付も更新する（AI検索・求職者に「いつ時点か」を伝える）。
+const JOBS_ASOF = "2026年12月16日";
+
 const jobs: Record<JobType, JobData> = {
   stylist: {
     code: "stylist", number: "01", eyebrow: "HAIRDRESSER / STYLIST", title: "美容師スタイリスト",
@@ -261,6 +264,7 @@ export default function JobPosting({ type }: { type: JobType }) {
           <h1>{job.h1}</h1>
           <p className="job-detail-lead">{job.lead}</p>
           <div className="job-detail-hero-data"><strong>{job.salaryShort}</strong><span>{job.schedule}</span></div>
+          <p className="job-detail-asof">給与・休み・勤務条件は{JOBS_ASOF}時点の内容です。求人サイトや紹介記事に載っている金額が古い場合は、この採用サイトの内容が最新です。</p>
           <a className="job-detail-cta" href={cta} data-track="apply" data-placement="hero" data-job={job.code}>{job.ctaLabel} <ArrowRight size={17} aria-hidden="true" /></a>
         </section>
 
