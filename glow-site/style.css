@@ -629,3 +629,15 @@ body[data-pg]:not([data-pg=home]) .ph .wrap::before{font-size:36px}
 .gl-a{display:inline-block;margin-top:4px;font-weight:700;color:var(--ctad);text-decoration:none;border-bottom:1.5px solid currentColor}
 .gl-a:hover,.gl-a:focus-visible{opacity:.8}
 @media(min-width:760px){.gloss{grid-template-columns:1fr 1fr;gap:14px}}
+/* 2026-12-17 ヘッダーメニューの整理（PCのみ）
+   19〜20個が同じ強さで2段に並んでいたので、1段目＝よく使うもの（やや大きく・濃く）、
+   2段目＝そのほか（小さく・うすく）にして、迷わず目的のページに行けるようにする。
+   順番は build.mjs の NAV_MAIN。すべてのリンクは残す（スマホのメニュー・フッターは全リンク）。 */
+.gn .gn-br{display:none}
+@media(min-width:821px){
+  .gn ul{justify-content:center;row-gap:0}
+  .gn .gn-br{display:block;flex:0 0 100%;height:0;margin:0;padding:0}
+  .gn ul li a{font-size:14.5px;font-weight:600}
+  .gn .gn-br~li a{font-size:12.5px;font-weight:400;color:var(--mute);padding:5px 7px}
+  .gn .gn-br~li a:hover,.gn .gn-br~li a:focus-visible{color:var(--pri)}
+}
