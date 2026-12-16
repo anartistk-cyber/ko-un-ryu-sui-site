@@ -808,8 +808,11 @@ h1, h2 { font-weight: 700 !important; letter-spacing: -.02em !important; }
 .merit-section, .life-section, .company-section, .guideline-section, .blog-section, .jobs-section, .salons-section { background-color: transparent; }
 .experience-section { background: linear-gradient(180deg, #e3f6ff, #dff6ee); }
 .faq-section { background: #fff1d6; }
-.education-section { background: var(--hot) radial-gradient(rgba(255,255,255,.22) 2.4px, transparent 2.6px) 0 0 / 28px 28px; }
-.education-steps article { border-color: #fff; background: rgba(255,255,255,.12); }
+/* 2026-12-17 読みやすさ：白い文字が薄いピンク(#ff7aa8)の上だとコントラスト2.4:1で読みにくかったので、この区画だけ少し濃いピンクに（白文字 4.5:1 以上）。カードも少し暗くして本文が読めるように */
+.education-section { background: #cf3066 radial-gradient(rgba(255,255,255,.2) 2.4px, transparent 2.6px) 0 0 / 28px 28px; }
+.education-copy p, .education-section .text-link, .education-steps p { color: #fff; }
+.education-steps span { color: #ffe8f0; }
+.education-steps article { border-color: #fff; background: rgba(110,0,40,.18); }
 .education-section .eyebrow { background: #fff; color: #c2476a; }
 .card-number { background: var(--sun); border: 2px solid var(--ink); }
 .guideline-title > span, .info-stack .guideline-title span { background: var(--sun); border: 2px solid var(--ink); }
@@ -851,7 +854,7 @@ h1, h2 { font-weight: 700 !important; letter-spacing: -.02em !important; }
 
 .curriculum-chart{max-width:900px;margin:24px auto;background:#fff;border:2.5px solid #2b2233;border-radius:22px;box-shadow:6px 6px 0 #ffd84d;padding:14px;text-align:center}
 .curriculum-chart img{width:100%;height:auto;border-radius:12px;display:block}
-.curriculum-chart figcaption{margin-top:8px;font-size:.85rem}
+.curriculum-chart figcaption{margin-top:8px;font-size:.85rem;color:#3f595a}
 .gallery-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;max-width:1100px;margin:24px auto}
 .gallery-grid figure{margin:0;background:#fff;border:2.5px solid #2b2233;border-radius:20px;box-shadow:5px 5px 0 #ff7aa8;overflow:hidden;grid-column:span 2}
 .gallery-grid figure:nth-child(1),.gallery-grid figure:nth-child(2){grid-column:span 3}
@@ -1442,3 +1445,12 @@ html.cv-off main>:is(.worry-section,.who-section,.statement-section,.vision-sect
 .book-chip-tag { padding: 2px 10px; border-radius: 999px; background: #d6336c; color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .03em; white-space: nowrap; }
 .book-chip svg { flex: none; }
 @media (prefers-reduced-motion: reduce) { .book-chip { transition: none; } }
+
+/* 2026-12-17 はじめて見る言葉の説明（#words）。美容師でない方・はじめての方向け */
+.words-section { background: #fff; }
+.words-list { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 28px 0 0; padding: 0; }
+.words-list > div { margin: 0; padding: 16px 20px 15px; border: 2px solid var(--blush); border-radius: 18px; background: #fff; }
+.words-list dt { margin: 0; color: #d22c68; font-size: 16px; font-weight: 700; line-height: 1.5; }
+.words-list dd { margin: 6px 0 0; color: #526a6b; font-size: 14.5px; line-height: 1.95; }
+.words-section .faq-heading > p:not(.eyebrow) { max-width: 640px; margin: 14px 0 0; color: #526a6b; font-size: 14.5px; line-height: 1.9; }
+@media (min-width: 821px) { .words-list { grid-template-columns: 1fr 1fr; gap: 14px; } }

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { TBD } from "../components/Pending";
 import { faqItems } from "../data/faq";
+import { wordItems } from "../data/words";
 import { ContactForm } from "../components/ContactForm";
 import { track, trackClick } from "../lib/track";
 import { MATCH_ENTRY } from "../lib/match";
@@ -222,7 +223,7 @@ function GuidelineTable({ rows }: { rows: string[][] }) {
   );
 }
 
-function InfoBlock({ num, en, title, small, rows, note }: { num: string; en: string; title: string; small?: string; rows: string[][]; note?: string }) {
+function InfoBlock({ num, en, title, small, rows, note }: { num: string; en: string; title: string; small?: string; rows: string[][]; note?: ReactNode }) {
   return (
     <div className="guideline-block">
       <div className="guideline-title"><span>{num}</span><div><p>{en}</p><h3>{title} {small && <small>{small}</small>}</h3></div></div>
@@ -673,7 +674,7 @@ export default function Home() {
           <figure className="curriculum-chart"><img src="/images/curriculum-chart-2027.png" width={1100} height={825} alt="デビューを目指すカリキュラム表。1年生コンシェルジュは月25時間、2年生Jrスタイリストは月25時間" loading="lazy" /><figcaption>デビューを目指すカリキュラム（月ごとの内容）</figcaption></figure>
           <div className="info-stack">
             <InfoBlock num="A" en="CURRICULUM" title="教育カリキュラム" rows={curriculumRows} />
-            <InfoBlock num="B" en="PAY &amp; CAREER STEPS" title="給与・キャリアステップ" rows={payRows} note="職種・等級ごとの月給は固定残業代（24時間／月）を含む目安で、交通費または家賃補助（一律1万円・要相談）は別に加わります。昇格は指名技術売上などに応じます。" />
+            <InfoBlock num="B" en="PAY &amp; CAREER STEPS" title="給与・キャリアステップ" rows={payRows} note={<>職種・等級ごとの月給は固定残業代（24時間／月）を含む目安で、交通費または家賃補助（一律1万円・要相談）は別に加わります。昇格は指名技術売上などに応じます。言葉の意味は<a href="#words">はじめて見る言葉の説明</a>をご覧ください。</>} />
           </div>
         </section>
 
@@ -872,6 +873,15 @@ export default function Home() {
           <p className="experience-cta"><a className="button button-quiet" href="/blog/">記事をすべて見る <ArrowRight size={16} aria-hidden="true" /></a></p>
         </section>
 
+        <section className="words-section section" id="words" aria-labelledby="words-title">
+          <div className="faq-heading"><Eyebrow>WORDS</Eyebrow><h2 id="words-title">はじめて見る言葉の説明</h2><p>美容室で使う言葉や、社内の呼び名を、ふだんの言葉で説明します。わからない言葉は、見学や相談のときにもお尋ねください。</p></div>
+          <dl className="words-list">
+            {wordItems.map(([t, d]) => (
+              <div key={t}><dt>{t}</dt><dd>{d}</dd></div>
+            ))}
+          </dl>
+        </section>
+
         <section className="faq-section section" aria-labelledby="faq-title">
           <div className="faq-heading"><Eyebrow>FAQ</Eyebrow><h2 id="faq-title">よくある質問</h2><p><a href="/faq">質問を一覧で見る <ArrowRight size={14} aria-hidden="true" /></a></p></div>
           <div className="faq-list">
@@ -919,7 +929,7 @@ export default function Home() {
       <footer className="site-footer">
         <div className="footer-top">
           <div className="footer-brand"><img loading="lazy" decoding="async" src={logoPath} alt="株式会社 行雲流水 ko-un-ryu-sui ロゴ" {...imgDims(logoPath)} /><p>FLOWCLOUD / glow 採用サイト</p></div>
-          <div className="footer-links"><a href="#about">私たちについて</a><a href="#salons">店舗紹介</a><a href="#growth">教育・給与</a><a href="#guideline">募集要項</a><a href="#experience">体験会</a><a href="#access">アクセス</a><a href="#instagram">Instagram</a><a href="#company">会社概要</a><a href="/faq">よくある質問</a><a href="/workstyle">働き方（休み・教育）</a><a href="/visit">見学・体験の流れ</a><a href={matchHref} target="_blank" rel="noopener noreferrer">採用マッチング診断</a><a href={BOOK_ENTRY} target="_blank" rel="noopener noreferrer" data-track="book" data-placement="footer">デジタルパンフレット（2028年4月入社）</a><a href="/type-shindan/">美容師タイプ診断</a><a href="/type-shindan/types/">美容師の8タイプ一覧</a><a href="/blog/">記事一覧</a><a href="https://www.flowcloud.net/" target="_blank" rel="noreferrer">FLOWCLOUD公式</a><a href="https://glow-izumiotsu.jp/" target="_blank" rel="noreferrer">glow公式</a><a href={googleBusinessUrl} target="_blank" rel="noreferrer">Googleのページ</a><a href="/recruit/">募集職種一覧</a><a href="/recruit/newgrad">新卒採用</a><a href="/area">勤務エリア</a><a href="/school">美容学校の学生の方へ</a><a href="/recruit/student">高校生・美容学生</a><a href="/recruit/career">中途採用</a><a href="#contact">サロン見学・応募</a><Link href="/privacy">個人情報の取扱い</Link></div>
+          <div className="footer-links"><a href="#about">私たちについて</a><a href="#salons">店舗紹介</a><a href="#growth">教育・給与</a><a href="#guideline">募集要項</a><a href="#experience">体験会</a><a href="#access">アクセス</a><a href="#instagram">Instagram</a><a href="#company">会社概要</a><a href="/faq">よくある質問</a><a href="#words">言葉の説明</a><a href="/workstyle">働き方（休み・教育）</a><a href="/visit">見学・体験の流れ</a><a href={matchHref} target="_blank" rel="noopener noreferrer">採用マッチング診断</a><a href={BOOK_ENTRY} target="_blank" rel="noopener noreferrer" data-track="book" data-placement="footer">デジタルパンフレット（2028年4月入社）</a><a href="/type-shindan/">美容師タイプ診断</a><a href="/type-shindan/types/">美容師の8タイプ一覧</a><a href="/blog/">記事一覧</a><a href="https://www.flowcloud.net/" target="_blank" rel="noreferrer">FLOWCLOUD公式</a><a href="https://glow-izumiotsu.jp/" target="_blank" rel="noreferrer">glow公式</a><a href={googleBusinessUrl} target="_blank" rel="noreferrer">Googleのページ</a><a href="/recruit/">募集職種一覧</a><a href="/recruit/newgrad">新卒採用</a><a href="/area">勤務エリア</a><a href="/school">美容学校の学生の方へ</a><a href="/recruit/student">高校生・美容学生</a><a href="/recruit/career">中途採用</a><a href="#contact">サロン見学・応募</a><Link href="/privacy">個人情報の取扱い</Link></div>
           <div className="footer-company"><p>株式会社 行雲流水</p><span>代表：藤津一弥<br />掲載拠点：大阪府泉大津市<br />設立：2020年4月1日<br />TEL：0725-90-5699</span></div>
         </div>
         <div className="footer-bottom"><span>© KOUNRYUSUI CO., LTD.</span><span>泉大津・岸和田・高石・和泉・堺・泉佐野・貝塚 美容師 求人 / 美容室 アシスタント 求人 / 南大阪・泉州</span></div>
