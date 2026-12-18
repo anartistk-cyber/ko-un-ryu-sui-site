@@ -6,7 +6,7 @@
   },
   {
    "path": "area/index.html",
-   "sha256": "b7e97690e44f92ff7ecf5cad8b5365233808ffa3b32f32fffb70ffc255e54ce2"
+   "sha256": "8136175ffd07f35fead15bc81fa668a062c5226a3b528f5dfba2b89f875b4ff3"
   },
   {
    "path": "cast/index.html",
@@ -490,7 +490,7 @@
   },
   {
    "path": "llms-full.txt",
-   "sha256": "d1affc22545df69ef65a999de2c03b25013a746b4a29f59bff878dfe6c0bb56d"
+   "sha256": "7e5122b67bde900556bf3ab83ebb7dd32d8d7f293097e8c746a47ca390baee10"
   },
   {
    "path": "llms.txt",
