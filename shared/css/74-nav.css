@@ -10,3 +10,7 @@
   .gn .gn-br~li a{font-size:12.5px;font-weight:400;color:var(--mute);padding:5px 7px}
   .gn .gn-br~li a:hover,.gn .gn-br~li a:focus-visible{color:var(--pri)}
 }
+
+/* Clarity「反応しない所」対策（2026-12-18）：ヒーロー写真をリンクに（枠は変えない）・カレンダー下の予約ボタン */
+.phl{display:contents}
+.cal-go{margin:16px 0 4px;text-align:center}
