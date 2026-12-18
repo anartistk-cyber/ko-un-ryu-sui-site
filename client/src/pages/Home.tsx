@@ -3,6 +3,7 @@ import { TBD } from "../components/Pending";
 import { faqItems } from "../data/faq";
 import { wordItems } from "../data/words";
 import { ContactForm } from "../components/ContactForm";
+import { YearEndNotice } from "../components/YearEndNotice";
 import { track, trackClick } from "../lib/track";
 import { MATCH_ENTRY } from "../lib/match";
 import { BOOK_ENTRY } from "../lib/book";
@@ -495,6 +496,7 @@ export default function Home() {
             ))}
           </div>
           <p className="data-note"><Check size={15} aria-hidden="true" /> 説明会・採用試験は体験会に参加された方が対象です。日程はLINEまたはフォームでお問い合わせください。</p>
+          <YearEndNotice left />
           <p className="experience-cta"><a className="button button-primary" href={lineHref} target="_blank" rel="noreferrer">公式LINEで体験会を予約する <ArrowUpRight size={17} aria-hidden="true" /></a></p>
         </section>
 
@@ -902,6 +904,7 @@ export default function Home() {
             <h2 id="contact-title">まずは、<br className="sp-only" />気になることから。</h2>
             <p>サロン見学、働き方の相談、求人への応募はこちらから。求人票だけではわからないことを、見学や相談で確かめてください。見学・体験の内容、費用、選考との関係は、お申し込み前にご案内します。</p>
           </div>
+          <YearEndNotice />
           <div className="contact-choices">
             <a className="choice choice-line" href={lineHref} target="_blank" rel="noreferrer" data-track="line" data-placement="contact">
               <span className="choice-tag">いちばん手軽</span>

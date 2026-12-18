@@ -1454,3 +1454,7 @@ html.cv-off main>:is(.worry-section,.who-section,.statement-section,.vision-sect
 .words-list dd { margin: 6px 0 0; color: #526a6b; font-size: 14.5px; line-height: 1.95; }
 .words-section .faq-heading > p:not(.eyebrow) { max-width: 640px; margin: 14px 0 0; color: #526a6b; font-size: 14.5px; line-height: 1.9; }
 @media (min-width: 821px) { .words-list { grid-template-columns: 1fr 1fr; gap: 14px; } }
+/* 年末年始のお知らせ（期間限定・components/YearEndNotice.tsx。1/6 に外す） */
+.yearend-notice { display: block; max-width: 640px; margin: 18px auto 0; padding: 12px 18px; border-radius: 14px; background: var(--butter, #fff3c4); color: var(--ink, #1f3435); font-size: 14px; font-weight: 700; line-height: 1.8; text-align: left; }
+.yearend-notice strong { display: block; margin-bottom: 2px; font-size: 13px; letter-spacing: .04em; }
+.yearend-notice.is-left { margin-left: 0; margin-right: 0; }
