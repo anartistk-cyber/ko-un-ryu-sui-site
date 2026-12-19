@@ -2,7 +2,7 @@
  "files": [
   {
    "path": "404.html",
-   "sha256": "eb10322af0d49fcf3ce820eacc76ed7bcd790e11caf69eb6a9554cfada272e91"
+   "sha256": "5ec1526287a54dfa9c455a0e18018b33a2dae83c53c020c616be7cc1949a3616"
   },
   {
    "path": "9542d375a4b17cd25d7be464f9d4955a.txt",
@@ -14,183 +14,187 @@
   },
   {
    "path": "area.html",
-   "sha256": "3bf1d5cc7f5d31b7296617de8a1d4cdbf4e92959184edc7d0a7812dc635b286c"
+   "sha256": "76b51da0f93c3295c4942800f14751d7fa4ba969c6c9e7d625efa4773ba786b2"
+  },
+  {
+   "path": "assets/index-BUffB7om.js",
+   "sha256": "3cb01e8b6f85c98d20e42b078354113c42cb945063802bd4d5535928c8323ade"
   },
   {
    "path": "assets/index-DiY2zC2t.css",
    "sha256": "b3ecb522d60ded6f91d97a9cfaea548c5e1fac0f8a8f2bc3594bcfb7de8b729c"
   },
   {
-   "path": "assets/index-gmiM473l.js",
-   "sha256": "16c7666501d44a50b719275ad4504046c4c755deb32a5889a20a16d8af0a9301"
-  },
-  {
    "path": "blog/cast-taiken-1jikan-minikata.html",
-   "sha256": "c6537874f81ee25ae910a5809753b4e406347a6f9cc82729cbb3e2cddcf3864c"
+   "sha256": "e259b428cd62e144d0c12f8123ba8437a8c5cca6a92cb84925a448a96cdb2e95"
   },
   {
    "path": "blog/chuto-stylist-gekkyu-kubun-teate-minikata.html",
-   "sha256": "712f2a632f99b85f3a2a52de68f8a71a9ca59b5278d481f66e84eee70b057e69"
+   "sha256": "1b3810a6fdd3df238907f543fd4e74c2a137ea6dfd3a89d32974ecd58dcd6cce"
   },
   {
    "path": "blog/ekikara-kengaku-ikikata-shitashirabe.html",
-   "sha256": "1b2ce4ded482397c8d130459df6deae2ff574741a618054120c3311a9eb72539"
+   "sha256": "e895cdbdec8cc86bfc04177f7c06efe1f60f63fb217379361e9b8fdb4302f4f2"
   },
   {
    "path": "blog/fukushoku-salon-erabi.html",
-   "sha256": "5257b3f86ee8c992594667d21f99d1050e1d0c6d959fa0bcc0c0bfde06c12562"
+   "sha256": "6bd8b63b0c8a4427bf5691609d420bc74c7f49326821b2fe8690a6edcaea5699"
   },
   {
    "path": "blog/fuyu-cut-wig-renshu-minikata.html",
-   "sha256": "70b6e68ae004e55be7de4959f503f300d37f277ab041edfd13084f83b8b4c56c"
+   "sha256": "4b22c021c7b4358f444e45464d9bdaeccda37faa1ad15e0f6816216dbc2356c6"
   },
   {
    "path": "blog/fuyuyasumi-shuukatsu-junbi-rirekisho-minikata.html",
-   "sha256": "a49f6cc0fe0d08140546d91ae5e1f783f00e02ddd850cce8c4c3e7adb436cc81"
+   "sha256": "4e6c15478bbffd4bdcd591c14676635c3bbe88972fe38e99fa8652bd95d2715b"
+  },
+  {
+   "path": "blog/fuyuyasumi-taiken-kengaku-nenmatsunenshi-minikata.html",
+   "sha256": "ddbdf841d87d24107d64668e4e8d24ae4df20142078a32864771155d20ba078f"
   },
   {
    "path": "blog/gakusei-kengaku-kakunin.html",
-   "sha256": "95093b2b90cb40c8ebcc58bcbafd05378b3f2e67138dbfef1a4a3371da677364"
+   "sha256": "57c8f4f6d9549f409f758bc9403739e7b48f0321db63f8baf0eb30998289c380"
   },
   {
    "path": "blog/getsuyou-kayou-teikyu-kurashi-minikata.html",
-   "sha256": "2718e2e5db7157dbccffd05dd00b305211f9cedcdacc121ed5a710a0a48d29d5"
+   "sha256": "2340e6773f5f2675c706729616aaa61257efeb0f97070116af37d181bae6fb38"
   },
   {
    "path": "blog/guest-taiken-okyakusama-no-tachiba-minikata.html",
-   "sha256": "9d9ff7c6300b7e7a4c8d3bc2a77406b6b43ae7fadab0ff8fc3248f2609d17cb4"
+   "sha256": "f2137e61827316af3a7dc6aeaa031a8cd3b9fe7082e8f577836677ae8983335c"
   },
   {
    "path": "blog/hayaban-osoban.html",
-   "sha256": "5113646b9361067704586c3ad87acebd1ea7cf075d797d7e37f6aee870890bdd"
+   "sha256": "745e6e51a1ab3992a1a381933b0865ea629372a24b8cd5e0be29290bf63807d7"
   },
   {
    "path": "blog/hogosha-biyoushi-shuushoku-shinpai.html",
-   "sha256": "098a298e108dfd4324a24eda92ca68c01e2d14315ef4f279c39433947cf2df56"
+   "sha256": "c4af0f74a90dc74a7bae5a940ad7feb2870126fd9ae4f2b442fe6a2c5271960d"
   },
   {
    "path": "blog/index.html",
-   "sha256": "2c0fbbc8b246fc2d4d339b9b5a3bb8f61a731eda033d9b19573d84fa9bc8c21b"
+   "sha256": "31df28838d9d2a590010d06808c1ec583ce44f3598def15fc42e602ad063d0e5"
   },
   {
    "path": "blog/izumiotsu-kurashi-hataraku-minikata.html",
-   "sha256": "7c287faeb46e261e8139456de0935730c629fcc5847f18ca9e4360ea5cdbf3cd"
+   "sha256": "d0da06b85ccf73361a6b1203e47efdffc6b00a7adca6ba505dd822745f14c15b"
   },
   {
    "path": "blog/kengaku-hikaku-memo-minikata.html",
-   "sha256": "0adfacb106d22987cb6f70a572300f7d9d2d0f9547e654014fa2b4e944433550"
+   "sha256": "f567724057af559c0533dc67780012dcae82ae282e4a94f176e55f1de45d1855"
   },
   {
    "path": "blog/kotei-zangyo-minikata.html",
-   "sha256": "8e86c9032c07b6c108f8f9e303d0fb8d4246dea8a6796e6ded38cc48e4c53b40"
+   "sha256": "358058abad99a2e8a5b842c1300dfd7f336f2cc6a7ae572dfa24118f307fb966"
   },
   {
    "path": "blog/koukousei-biyoushi-susumikata.html",
-   "sha256": "7fa7df155c73d692d83baa5843ccb30c37ee25f706ab77a695050927822d7a5d"
+   "sha256": "d679cf30421c30fd2f820b2afd59ada5e6fbb68f87432265963583a392e31fa7"
   },
   {
    "path": "blog/kurashikata-kotsuhi-yachin-hojo-minikata.html",
-   "sha256": "0a4822cba4c12a23952cd3c68d96698302e1152492dd3b56ceb805d54d8212b6"
+   "sha256": "c97d6d7138d3d6f00ee0a704d708933582e257dc75988b4289701a6a17bd0281"
   },
   {
    "path": "blog/kyoiku-hiyo-koshuhi-minikata.html",
-   "sha256": "41b36f23a05ca8cbaf9910824408fa14fe3d8aa5c2f422e3d2a0dcf28448c1f4"
+   "sha256": "6bfc3433c85836bc682c0b20f107c8046e83947f431be4329fc94ddb930b574c"
   },
   {
    "path": "blog/kyujitsu-yukyu-minikata.html",
-   "sha256": "d69737eb6ebc0c9fb1974f2a8f664a82867cb7f9d3959f1efe05e92f3ff785ea"
+   "sha256": "3d86808e37443e20233f31ae8aa3179c697f41cac7f480582de43827477e49c8"
   },
   {
    "path": "blog/lesson-taiken-yoru-minikata.html",
-   "sha256": "11d36447712e368339ec17ff3759dc3cc0fda74bd37d4690f00743e72d9925a0"
+   "sha256": "a170aa99b1a90a2489f0831641b06a32169db38fd4caeb9bf904eea9e99d7066"
   },
   {
    "path": "blog/menkyo-shutoku-mikomi-shuukatsu-minikata.html",
-   "sha256": "039c334e0c53a80c81f7cef1e03b7a306d309ca395d59218fcec966f10e1cfb2"
+   "sha256": "f89ecd892c1bc3b97592433e7f7a56e26752451575115238417f7ebfe18b9564"
   },
   {
    "path": "blog/nenmatsu-hataraku-kakunin-minikata.html",
-   "sha256": "14a8aae6af558ef086f24740e4274f6fd2f7b310fc3336c2f94f024d754c4de7"
+   "sha256": "8fe84c334a194c272b8a6d0023500149117fbcd798950cfe9c60aa3882bfe402"
   },
   {
    "path": "blog/nenme-wig-60-monitor-80-minikata.html",
-   "sha256": "b8d749b319d6d5b8eb4bed1d3868781b57e4b847defcfb6f0e76f5033de95dd7"
+   "sha256": "2eb3e7dca6aa14eeb9be673926035205fca7b0ead6e6dfe8b70e2084eb0be90a"
   },
   {
    "path": "blog/nyusha-1nenme-haru-natsu-color-iron-minikata.html",
-   "sha256": "0cb88ed362aafe07d4a3b29b7212a16e840425807da16cffc7354ad5370da094"
+   "sha256": "17018e48b6d69c02bffb11b073e018ca050553aae0fcfb0a5a3983dc28568fa5"
   },
   {
    "path": "blog/one-year-debut-curriculum.html",
-   "sha256": "ead3e146c0ab6a6c810bc2210b9b7c4909ab82d5bf5f2efd5a9d184493c1cc07"
+   "sha256": "5093b6c57841ad9026944dd1f3c894f894713a6dbe7fe7cbd6c768df29af7ca7"
   },
   {
    "path": "blog/part-biyoushi-jikyu-minikata.html",
-   "sha256": "fbabc0ba2d63fe7c5f4dc5d41f621107e5417579a6f29909eae2c6b7189ceecd"
+   "sha256": "4c2b116b6ffe947bac73e5a8539b51fdc51f1798b70a14dc707c8f5708f876fb"
   },
   {
    "path": "blog/part-biyoushi-shuu3nichi-heijitsu-minikata.html",
-   "sha256": "1d9732828eaf071767619bb80d4f73785b55cfcd117ac3deba07dfc24f2aca4d"
+   "sha256": "3f420524fc208dca099bda645160510ec2d03eefe151666b07ed9e5b28412e4e"
   },
   {
    "path": "blog/salon-erabi-checklist.html",
-   "sha256": "eac499125e56be33d84c85f394ef6313a1b7543a4e3b225d30a4657f775e7d5a"
+   "sha256": "ee7fdaf42bb973b8ee23a8e6e9cd7ce91d257141017a77700548f206c02ce965"
   },
   {
    "path": "blog/salon-ninzu-funiki-minikata.html",
-   "sha256": "4a1e52f18795ef0bc1b91912ffc01aa3bf66cb17ef127a253d7267cb968920f7"
+   "sha256": "d9cf7a0ec2610bde8356fa906a4beb41f18de69e381d3c33968669a494b51dba"
   },
   {
    "path": "blog/shoninkyu-teate.html",
-   "sha256": "013ad4d10fd1c82e9e75ca139a791714ec2c5f86a45c406421d0d9367ccb294e"
+   "sha256": "7642748bd3c6ef5e8365e77771087f17fa4eb1786a8f795389fb6b4316c91789"
   },
   {
    "path": "blog/shougakukin-hensai-salon-erabi.html",
-   "sha256": "eb2e3993958b4cd6593dd0dba9166be2aca639f1c510d58a96e261b117acd66e"
+   "sha256": "754bef19d02f26f4fa591c18cb35206527b7f27feaeaa6d10ddb3d4d9507c356"
   },
   {
    "path": "blog/shouyo-minikata-biyoushi.html",
-   "sha256": "feff60855c98d1376ec9654a382cde0adda5a2677f2ca60ec17798d1be26cbd3"
+   "sha256": "bb9bc0dc2b03617ccb0b35aedba1b5cb728721ba138ac8bfeddd7dd519a1eab0"
   },
   {
    "path": "blog/shuukatsu-nagare-jiki-minikata.html",
-   "sha256": "ad8768ae75ec62842b110297538ac3929b14eb98f2b8cc483be818905e8006c9"
+   "sha256": "c31dfe1d313db9962e67b145ef3dcfe1bf91aa212373837cadf387ed406d94eb"
   },
   {
    "path": "blog/student-baito.html",
-   "sha256": "2ab6ddcb037169f202a4cc5c120f4cecc5e4bfc5bf545f9fa26517039e021650"
+   "sha256": "763a6d7074299dca20c0c40349d67285ef0162eb6a0e78cf85084e453fd9cca6"
   },
   {
    "path": "blog/taiken-guide.html",
-   "sha256": "913d5bd206c726c7fa42f1a3d2767861537d7888f41cb787aab50a35e1a33ccc"
+   "sha256": "dcfbb8433a93f50a8b222a8b361b2069de7049793f188155cced70fb866fc129"
   },
   {
    "path": "blog/taiken-kengaku-nittei-erabikata.html",
-   "sha256": "21a6f27df902c072dc8c7e202cf7f579c687dea27cf48105689f308cb2d2e17f"
+   "sha256": "23947737bbcf36905ecb7ae7335452d36f31cdc1ed065bc0ef2d1be1cd03fe7c"
   },
   {
    "path": "blog/teate-9kirei-gekkyu-minikata.html",
-   "sha256": "46afa966531e155844ad8a35960685488a233771bb87a0731e4b5185064fa52a"
+   "sha256": "3d9a3b523dfda7f1c65c44d34f36df3d25f0341afab6f1f21460116475a8bacd"
   },
   {
    "path": "blog/tenshoku-point.html",
-   "sha256": "a268155b0b092cb8b8dfeb4401e29ae90e651df6ec6e0fa9136d1ab95066161a"
+   "sha256": "006d9931747f60961f7a0cbd1b456922d4805bfa9cdbefdf15959bf572fd0d58"
   },
   {
    "path": "blog/tsukin-kishiwada-izumi-sakai.html",
-   "sha256": "78b4d9481a33aaa74d98232e62c0287f09d81c5bc7518f0b7deb71f7656ff01e"
+   "sha256": "3e16c3738ecdf391eb013b242a3fa5714eb3737bd87fb3ed8c4eb21bbf1a5125"
   },
   {
    "path": "blog/yuki-koyo-shiyo-kikan-minikata.html",
-   "sha256": "fcda1a120faa41effc095c10cfd9fd6a15a533328e7f6bfbe988957699eaf017"
+   "sha256": "e7ba72304970c9c566d8d86d4d22258ed9050fd33574eb145090c8847eaeed7b"
   },
   {
    "path": "book/index.html",
-   "sha256": "d03e1fb21e05049fb35998f67f88c49c7e6aed45bc25c1f61a72a90b7f28b458"
+   "sha256": "f9114147fc2df939b16a4bfc233ae5933111c0227b908f0709a787f3dc9d77f2"
   },
   {
    "path": "faq.html",
-   "sha256": "9cfd38b46aa02994168423598031a82ff24f5ac78949abf492f43e621f38d5f0"
+   "sha256": "a520213369e45fe117b3cc36fdce761a6c7f8c5aba87c69e52806b3e0af3b40f"
   },
   {
    "path": "favicon-32.png",
@@ -271,6 +275,18 @@
   {
    "path": "images/blog/fuyuyasumi-shuukatsu-junbi-rirekisho-minikata.mp4",
    "sha256": "5653069aabb9692470396460e95f449bbc57d7481d1c43d2555f4460f6f31c39"
+  },
+  {
+   "path": "images/blog/fuyuyasumi-taiken-kengaku-nenmatsunenshi-minikata-poster.jpg",
+   "sha256": "91a6a2dbe871440760e30a9cb4a292ab059b20341555a7fe5f1de24a7ab4d226"
+  },
+  {
+   "path": "images/blog/fuyuyasumi-taiken-kengaku-nenmatsunenshi-minikata.jpg",
+   "sha256": "6d956500d3419c5a4f7c041b11e324f5f516a30bf1bc8eee353755284d91d960"
+  },
+  {
+   "path": "images/blog/fuyuyasumi-taiken-kengaku-nenmatsunenshi-minikata.mp4",
+   "sha256": "8319617d3655bfef3b7c206dc22a25c480f1956e23b6e301e12d98d6c865d5bf"
   },
   {
    "path": "images/blog/gakusei-kengaku-kakunin.jpg",
@@ -674,31 +690,31 @@
   },
   {
    "path": "index.html",
-   "sha256": "a258946ecbc5163e7e4959d95aa2c08d454ecf28ed8ca7e6957a8254cdf27f19"
+   "sha256": "dcf24dfd9713439a6897e15f35e4ac1d1e9a814663c8c42225c5da6c63ea492e"
   },
   {
    "path": "jobs/assistant.html",
-   "sha256": "4c6a7475d7e589db6fdb3729fd707b52af3b0096a9111f2359b587a7809e5c66"
+   "sha256": "736a75e57d5ab9adf7d4c8210471479ff6a558f041b469175731fa4bf2f8dc66"
   },
   {
    "path": "jobs/index.html",
-   "sha256": "b4812ad96e580c5885e5145fc4fae139af1b82e633edeea14d73e1bb1cb38a67"
+   "sha256": "95fe685ee3122b34e8d3a52b16a25f997ed712f51674d5f1c34df413b9b1ff99"
   },
   {
    "path": "jobs/part.html",
-   "sha256": "87b6f5181e45d78decacc6ce0611bb84736fd5c568dffd710e24ce07978dd30f"
+   "sha256": "2de0058b946ca0d6bbe429954715370ba0b941adad22084949663c7378582b46"
   },
   {
    "path": "jobs/student.html",
-   "sha256": "955aed02638b1d9cc758f5ea22b6cc1bc5789366600b481d4e59527724a86ce0"
+   "sha256": "f4c13d78b4ead6edbd8b40e5e2a13ee843827889985c646728185dbe3e318cc8"
   },
   {
    "path": "jobs/stylist.html",
-   "sha256": "475dfa3bbd99e40a695f88529c92e4d76747435e819cc350f83b8d43b4b6ad0a"
+   "sha256": "dc32cf3297ef4f718d340db7026c2d24b6df175bdd2999386e0c5dd5993841bc"
   },
   {
    "path": "llms-full.txt",
-   "sha256": "234f94e127c2fe9077afbc3ed42322540a265bc84c72b84169900d29563f16c1"
+   "sha256": "212e1cd97c263d4464766d22f8664fc641b5ea824836d01936fc475470368efb"
   },
   {
    "path": "llms.txt",
@@ -706,27 +722,27 @@
   },
   {
    "path": "match/index.html",
-   "sha256": "74f06f1dacc790f1893fb394021de5ba131d808ccf6ef10233e9de781fe868ff"
+   "sha256": "27a21c314b16c54fc89b705ed43bdb0c9590fc3a05a392ccde508d49c70b85fd"
   },
   {
    "path": "privacy.html",
-   "sha256": "97e8f2613da959d8cbc2f8f4b0b48b9ff0b7dde1b4902620aee9b4b56e15b5e8"
+   "sha256": "27175f00fdefb368331983263057f0b9ac103d34d001024feacf9ea65b56c67d"
   },
   {
    "path": "recruit/career.html",
-   "sha256": "c19c58244e1868f0b87580dbec1fe7029f2ff4ef13bb338822775389c99088c5"
+   "sha256": "8435453fe17d1981f24983f75e9814609cb4de16e696a0219caf66bf689f1660"
   },
   {
    "path": "recruit/index.html",
-   "sha256": "b4812ad96e580c5885e5145fc4fae139af1b82e633edeea14d73e1bb1cb38a67"
+   "sha256": "95fe685ee3122b34e8d3a52b16a25f997ed712f51674d5f1c34df413b9b1ff99"
   },
   {
    "path": "recruit/newgrad.html",
-   "sha256": "dbda37e7fc975caa96943b5830f2492207cf051678a316b01c290714e24bb07c"
+   "sha256": "ec1a5d0cbac100f85200087c472f659b4d8cdbdc636b0863d8e74c23082bc702"
   },
   {
    "path": "recruit/student.html",
-   "sha256": "450db630fd44f6b5074df5afa87f8a8800b1d7bcba718c73356027e63d6f02bf"
+   "sha256": "de54d6603e340a2f16e3addb7d071e7ec7ad9ac5c146b17a2b569899fc360729"
   },
   {
    "path": "robots.txt",
@@ -734,11 +750,11 @@
   },
   {
    "path": "school.html",
-   "sha256": "fd21dac354a18e2ed07d16db0c55eea041b79ec5e19ad6f1e93a183172063946"
+   "sha256": "6fe9640140bea1fd29631b2c36e2015001ef0702eeee4aee640a6c33ba0400c0"
   },
   {
    "path": "sitemap.xml",
-   "sha256": "0c6aa9646c3b86d91ea0a37c16a32961c106a0bf9db0ef17e0beba1bdcd894ef"
+   "sha256": "becc740b4eab01983dc644ae025e27f6154161a1fb45e19024d040e01e80af38"
   },
   {
    "path": "type-shindan/index.html",
@@ -886,11 +902,11 @@
   },
   {
    "path": "visit.html",
-   "sha256": "aa9f47d9e677e4c2b86ef6c38d0a2958ade4ebc4957962c9d74e195d5239541e"
+   "sha256": "95f8130d3a99ea0b942b460930fe19dc316988a3f42df9c155fded770171481f"
   },
   {
    "path": "workstyle.html",
-   "sha256": "49336b86c3a8de5907942c9412d95929fbe2a5f5e19e34df51d1e7610765b476"
+   "sha256": "9d440a258fe5c9bb901a7d5fd6baf5b7d9f916ce1bafddf20df55a7611cdba6a"
   }
  ]
 }
