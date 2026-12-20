@@ -419,3 +419,22 @@
 - 検証: sitemap 58URL／vite build／prerender／publish-gate すべて通過。
 - 数字（Search Console・GA4）は未取得（クラウドのみの実行）。推測しない。
 - 次回: 日曜は地域・暮らし＋週次レビュー。
+
+## 実行ログ 2026-12-20（日・自動実行）
+- 曜日／テーマ：日＝地域・暮らし／泉大津へ通える範囲（泉州・南大阪のどこから通うか。確かめる3つ＝経路・早番遅番・交通費または家賃補助）。tsukin-kishiwada-izumi-sakai・izumiotsu-kurashi-hataraku-minikata・ekikara-kengaku-ikikata-shitashirabe と被らないよう「通える範囲の考え方と見学前の確認」に絞った。保護者目線も1節。
+- 準備: main に切り替え・origin/main と同じ。add_repo/register_repo_rootのツールは無く、スコープ済みのままclone済み。
+- 調査: WebSearchはこの回は未実施（無人実行・既存の調査結果を踏襲）。
+- 記事追加: tsukin-hanni-izumi-nankai-erabikata ／ 狙い: 泉大津 通える範囲 泉州 南大阪 美容師 通勤 保護者 ／ 事実はFACTS.mdのみ（来てもらえる地域の並び〔12/15 藤津さん〕・和泉大宮は南海本線の駅・FLOWCLOUD徒歩約3分／glow東口徒歩約1分・早番8:30〜17:30/遅番11:30〜20:30・営業9:00〜20:00・定休月火不定休・交通費または家賃補助1万円〔新卒〕・パート/学生アルバイトの交通費は通勤圏外のみ上限10,000円・FLOWCLOUD駐車場4台/glowアルザ地下駐車場・選考 見学→面接→採用・キャスト体験5時間/謝礼5,000円）。各駅からの所要時間・乗り換え・路線の細部は未確認のため書かず「地図アプリで確認／見学・相談時にご案内」とした。
+- タグ: 行雲流水／美容師求人／泉大津／泉州／南大阪／通勤／保護者（7個）。
+- 画像・動画: バナー（make-banner）＋本文写真2枚（glow受付・FLOWCLOUD夜の外観）＋動画1本（FLOWCLOUD外観・glow受付・夜の外観の写真から約15秒・272KB・AI生成なし）。
+- カバー済みテーマに追加: tsukin-hanni-izumi-nankai-erabikata（地域・暮らし／泉大津へ通える範囲と確かめる3つ）
+- 週次レビュー（既存記事の改善）: ①tsukin-kishiwada-izumi-sakai ②izumiotsu-kurashi-hataraku-minikata のctasに新記事を追加（内部リンク）。FACTSとの照合：基本給・固定残業代・歩合手当などの古い表記は posts.ts に該当なし（grep）。学生アルバイトの「時給1,300円〜」はサイト（JobPosting.tsx・Home.tsx）と記事で一致しているが FACTS.md に無い → 引き続き藤津さんに確認が必要（直していない）。
+- EFFECT_CHECKS: 判定日が来た行はあるが、Search Console・GA4の数字がクラウド実行では取れないため判定せず（判断保留・推測しない）。Chrome接続の回で取り直す。同表に新記事の1行は足さない（記事追加のみで改善施策ではないため）。
+- 要注意（藤津さんの操作）: 旧ドメイン ko-unryu-sui.com の Manus 解約は 12/24 までに藤津さんが行う（EFFECT_CHECKS 12/18行）。この回では済んだか確認できない。
+- Instagram投稿・下書きは作らない（11/22指示）。本文で採用Instagram（@ko_un_ryu_sui.recruit）を案内。
+- 検証: sitemap 59URL／vite build／prerender／publish-gate すべて通過。
+- 数字（Search Console・GA4）は未取得（クラウドのみの実行）。
+
+### 今週の振り返り（12/14〜12/20）
+- 追加記事: fuyuyasumi-shuukatsu-junbi-rirekisho-minikata（月）／nyusha-1nenme-haru-natsu-color-iron-minikata（火）／chuto-stylist-gekkyu-kubun-teate-minikata（木）／fuyuyasumi-taiken-kengaku-nenmatsunenshi-minikata（土）／tsukin-hanni-izumi-nankai-erabikata（日）の計5本。毎回 画像＋動画（日曜は写真2＋動画1）。
+- 来週（12/21〜）の改善案: ①12/31〜1/5の休み前後の記事は重ねない ②FAQに「通える範囲」の記事リンク ③Chrome接続時に SC・GA4 を曜日テーマ別に集計し、EFFECT_CHECKS の判定日が来た行を判定 ④学生アルバイト時給の確認。
