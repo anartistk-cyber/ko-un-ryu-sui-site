@@ -438,3 +438,4 @@
 ### 今週の振り返り（12/14〜12/20）
 - 追加記事: fuyuyasumi-shuukatsu-junbi-rirekisho-minikata（月）／nyusha-1nenme-haru-natsu-color-iron-minikata（火）／chuto-stylist-gekkyu-kubun-teate-minikata（木）／fuyuyasumi-taiken-kengaku-nenmatsunenshi-minikata（土）／tsukin-hanni-izumi-nankai-erabikata（日）の計5本。毎回 画像＋動画（日曜は写真2＋動画1）。
 - 来週（12/21〜）の改善案: ①12/31〜1/5の休み前後の記事は重ねない ②FAQに「通える範囲」の記事リンク ③Chrome接続時に SC・GA4 を曜日テーマ別に集計し、EFFECT_CHECKS の判定日が来た行を判定 ④学生アルバイト時給の確認。
+- 追記 2026-12-20：藤津さんが「学生アルバイトの時給1,300円〜はあってる」と確認。FACTS.md に反映済み（記事・サイトの修正は不要）。
