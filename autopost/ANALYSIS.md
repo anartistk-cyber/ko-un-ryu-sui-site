@@ -439,3 +439,14 @@
 - 追加記事: fuyuyasumi-shuukatsu-junbi-rirekisho-minikata（月）／nyusha-1nenme-haru-natsu-color-iron-minikata（火）／chuto-stylist-gekkyu-kubun-teate-minikata（木）／fuyuyasumi-taiken-kengaku-nenmatsunenshi-minikata（土）／tsukin-hanni-izumi-nankai-erabikata（日）の計5本。毎回 画像＋動画（日曜は写真2＋動画1）。
 - 来週（12/21〜）の改善案: ①12/31〜1/5の休み前後の記事は重ねない ②FAQに「通える範囲」の記事リンク ③Chrome接続時に SC・GA4 を曜日テーマ別に集計し、EFFECT_CHECKS の判定日が来た行を判定 ④学生アルバイト時給の確認。
 - 追記 2026-12-20：藤津さんが「学生アルバイトの時給1,300円〜はあってる」と確認。FACTS.md に反映済み（記事・サイトの修正は不要）。
+
+## 実行ログ 2026-12-21（月・自動実行）
+- 曜日／テーマ：月＝就職活動の見方／サロン見学の申し込みで伝えること（公式LINE・フォームの書き方）。今週の軸「年内の締めくくりと新年の予定づくり」を BLOG_NETWORK.md に追加。冬休み履歴書・見学で確認する6項目・日程の選び方と被らないよう「最初の連絡の書き方」に絞った。
+- 調査（WebSearch standard）：「サロン見学 申し込み 美容学生 LINE 例文」はサロンの集客向けLINE解説が中心。「泉大津 美容師 求人 新卒 美容学生 サロン見学」は求人媒体（job-medley・careermap）が中心で、ko-un-ryu-sui.com は返った結果に無い。
+- 記事追加: kengaku-moushikomi-tsutaeru-koto-minikata ／ 狙い: サロン見学 申し込み LINE 書き方 美容学生 ／ 事実は FACTS.md と、サイトの申し込みフォーム（client/src/components/ContactForm.tsx）の実際の項目。LINEの文は「書き方の例」として〇の穴埋めで掲載（体験談・発言ではない）。
+- タグ: 行雲流水／美容師求人／美容学生／就活／サロン見学／見学の申し込み／公式LINE（7個）。
+- 画像・動画: バナー（make-banner）＋本文写真2枚（FLOWCLOUD店内・glow受付）＋動画1本（FLOWCLOUD店内・glow受付・ミーティングの写真から約15秒・247KB・AI生成なし）。
+- カバー済みテーマに追加: kengaku-moushikomi-tsutaeru-koto-minikata（就職活動／見学の申し込みの書き方）
+- 既存記事改善: gakusei-kengaku-kakunin の ctas に新記事へのリンクを追加。
+- EFFECT_CHECKS: この回はブログ投稿のため判定なし。Instagram投稿・下書きは作らない（11/22指示）。
+- 検証: sitemap 60URL／vite build／prerender／publish-gate すべて通過。
